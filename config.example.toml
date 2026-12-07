@@ -1,0 +1,15 @@
+hero = "YourScreenName"
+hh_dir = "~/Downloads/AmericasCardroom/handHistory/YourScreenName"
+db_path = "~/.pokerlab/pokerlab.db"
+out_dir = "~/PokerLab"            # dashboard.html and review packets go here
+acr_process_names = ["ACR", "AmericasCardroom", "ACR Poker"]   # verify with `ps aux | grep -i acr` while ACR is open
+currency = "USD"
+
+[targets]          # ranges shown as green/amber/red on the Leaks page; editable
+vpip_9max = [16, 22]
+pfr_9max  = [13, 18]
+vpip_6max = [21, 27]
+pfr_6max  = [17, 22]
+threebet  = [6, 10]
+cbet      = [55, 70]
+wsd       = [48, 100]

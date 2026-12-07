@@ -1,0 +1,1894 @@
+Hand #2800000049 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:41:45 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($8.90)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($10.43)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($32.36)
+Seat 6: Villain018 ($11.28)
+Villain045 posts the small blind $0.05
+Villain008 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [9s 8c]
+Villain066 folds
+Villain044 raises $0.25 to $0.25
+Villain018 folds
+Hero folds
+Villain045 calls $0.20
+Villain008 calls $0.15
+*** FLOP *** [5h Ts Tc]
+Main pot $0.72 | Rake $0.03
+Villain045 checks
+Villain008 bets $0.49
+Villain044 folds
+Villain045 folds
+Uncalled bet ($0.49) returned to Villain008
+Villain008 does not show
+*** SUMMARY ***
+Total pot $0.72 | Rake $0.03
+Board [5h Ts Tc]
+Seat 1: Hero (button) folded on the Pre-Flop
+Seat 2: Villain045 (small blind) folded on the Flop
+Seat 3: Villain008 did not show and won $0.72
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Flop
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000048 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:41:11 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($8.95)
+Seat 2: Villain045 ($10.10)
+Seat 3: Villain008 ($10.43)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($32.36)
+Seat 6: Villain018 ($11.13)
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Kc 9h]
+Villain008 folds
+Villain066 folds
+Villain044 folds
+Villain018 raises $0.25 to $0.25
+Hero folds
+Villain045 folds
+Uncalled bet ($0.15) returned to Villain018
+Villain018 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded on the Pre-Flop
+Seat 2: Villain045 (big blind) folded on the Pre-Flop
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 did not show and won $0.25
+
+Hand #2800000052 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:43:02 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($8.90)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($10.85)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($32.01)
+Seat 6: Villain018 ($11.43)
+Villain044 posts the small blind $0.05
+Villain018 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2h 9c]
+Hero folds
+Villain045 folds
+Villain008 raises $0.20 to $0.20
+Villain066 calls $0.20
+Villain044 folds
+Villain018 folds
+*** FLOP *** [2c 7c Ah]
+Main pot $0.53 | Rake $0.02
+Villain008 bets $0.36
+Villain066 calls $0.36
+*** TURN *** [2c 7c Ah] [Kh]
+Main pot $1.21 | Rake $0.06
+Villain008 checks
+Villain066 bets $0.63
+Villain008 calls $0.63
+*** RIVER *** [2c 7c Ah Kh] [Kd]
+Main pot $2.41 | Rake $0.12
+Villain008 bets $1.26
+Villain066 folds
+Uncalled bet ($1.26) returned to Villain008
+Villain008 does not show
+*** SUMMARY ***
+Total pot $2.41 | Rake $0.08 | JP Fee $0.04
+Board [2c 7c Ah Kh Kd]
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 did not show and won $2.41
+Seat 4: Villain066 (button) folded on the River
+Seat 5: Villain044 (small blind) folded on the Pre-Flop
+Seat 6: Villain018 (big blind) folded on the Pre-Flop
+
+Hand #2800000053 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:44:38 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($8.90)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($12.07)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.96)
+Seat 6: Villain018 ($11.33)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jd 2h]
+Villain045 folds
+Villain008 folds
+Villain066 raises $0.30 to $0.30
+Villain044 folds
+Villain018 folds
+Hero folds
+Uncalled bet ($0.20) returned to Villain066
+Villain066 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (big blind) folded on the Pre-Flop
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 did not show and won $0.25
+Seat 5: Villain044 (button) folded on the Pre-Flop
+Seat 6: Villain018 (small blind) folded on the Pre-Flop
+
+Hand #2800000047 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:39:53 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($10.00)
+Seat 2: Villain045 ($10.10)
+Seat 3: Villain008 ($10.43)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.08)
+Seat 6: Villain018 ($11.18)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jd Ac]
+Villain045 folds
+Villain008 folds
+Villain066 raises $0.30 to $0.30
+Villain044 raises $1.05 to $1.05
+Villain018 folds
+Hero calls $0.95
+Villain066 folds
+*** FLOP *** [7d 7c 3h]
+Main pot $2.33 | Rake $0.12
+Hero checks
+Villain044 bets $1.22
+Hero folds
+Uncalled bet ($1.22) returned to Villain044
+Villain044 does not show
+*** SUMMARY ***
+Total pot $2.33 | Rake $0.08 | JP Fee $0.04
+Board [7d 7c 3h]
+Seat 1: Hero (big blind) folded on the Flop
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 did not show and won $2.33
+Seat 6: Villain018 (small blind) folded on the Pre-Flop
+
+Hand #2800000051 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:42:48 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($8.90)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($10.85)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($32.11)
+Seat 6: Villain018 ($11.28)
+Villain066 posts the small blind $0.05
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Th 8d]
+Villain018 raises $0.25 to $0.25
+Hero folds
+Villain045 folds
+Villain008 folds
+Villain066 folds
+Villain044 folds
+Uncalled bet ($0.15) returned to Villain018
+Villain018 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 (button) folded on the Pre-Flop
+Seat 4: Villain066 (small blind) folded on the Pre-Flop
+Seat 5: Villain044 (big blind) folded on the Pre-Flop
+Seat 6: Villain018 did not show and won $0.25
+
+Hand #2800000050 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:42:23 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($8.90)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($10.90)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($32.11)
+Seat 6: Villain018 ($11.28)
+Villain008 posts the small blind $0.05
+Villain066 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jd 3s]
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain045 raises $0.24 to $0.24
+Villain008 folds
+Villain066 folds
+Uncalled bet ($0.14) returned to Villain045
+Villain045 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 did not show and won $0.25
+Seat 3: Villain008 (small blind) folded on the Pre-Flop
+Seat 4: Villain066 (big blind) folded on the Pre-Flop
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000054 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:44:56 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($8.80)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($12.07)
+Seat 4: Villain066 ($10.15)
+Seat 5: Villain044 ($31.96)
+Seat 6: Villain018 ($11.28)
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5c Jh]
+Villain008 folds
+Villain066 folds
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain045 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Hero (small blind) folded on the Pre-Flop
+Seat 2: Villain045 did not show and won $0.15
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 (button) folded on the Pre-Flop
+
+Hand #2800000055 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:45:09 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($8.75)
+Seat 2: Villain045 ($10.20)
+Seat 3: Villain008 ($12.07)
+Seat 4: Villain066 ($10.15)
+Seat 5: Villain044 ($31.96)
+Seat 6: Villain018 ($11.28)
+Villain045 posts the small blind $0.05
+Villain008 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qh 9d]
+Villain066 folds
+Villain044 folds
+Villain018 folds
+Hero calls $0.10
+Villain045 folds
+Villain008 checks
+*** FLOP *** [Kh 8h 7c]
+Main pot $0.24 | Rake $0.01
+Villain008 checks
+Hero checks
+*** TURN *** [Kh 8h 7c] [7s]
+Main pot $0.24 | Rake $0.01
+Villain008 bets $0.25
+Hero folds
+Uncalled bet ($0.25) returned to Villain008
+Villain008 does not show
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Board [Kh 8h 7c 7s]
+Seat 1: Hero (button) folded on the Turn
+Seat 2: Villain045 (small blind) folded on the Pre-Flop
+Seat 3: Villain008 did not show and won $0.24
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000057 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:46:20 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($8.65)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($12.31)
+Seat 4: Villain066 ($10.05)
+Seat 5: Villain044 ($31.96)
+Seat 6: Villain018 ($11.28)
+Villain066 posts the small blind $0.05
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5h 9c]
+Villain018 folds
+Hero folds
+Villain045 raises $0.24 to $0.24
+Villain008 folds
+Villain066 folds
+Villain044 folds
+Uncalled bet ($0.14) returned to Villain045
+Villain045 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 did not show and won $0.25
+Seat 3: Villain008 (button) folded on the Pre-Flop
+Seat 4: Villain066 (small blind) folded on the Pre-Flop
+Seat 5: Villain044 (big blind) folded on the Pre-Flop
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000061 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:49:29 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($8.25)
+Seat 2: Villain045 ($10.20)
+Seat 3: Villain008 ($12.80)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($11.28)
+Villain045 posts the small blind $0.05
+Villain008 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [6h Td]
+Villain066 folds
+Villain044 folds
+Villain018 raises $0.25 to $0.25
+Hero folds
+Villain045 folds
+Villain008 calls $0.15
+*** FLOP *** [9h 6s Js]
+Main pot $0.53 | Rake $0.02
+Villain008 checks
+Villain018 checks
+*** TURN *** [9h 6s Js] [2d]
+Main pot $0.53 | Rake $0.02
+Villain008 bets $0.55
+Villain018 calls $0.55
+*** RIVER *** [9h 6s Js 2d] [Ac]
+Main pot $1.57 | Rake $0.08
+Villain008 checks
+Villain018 checks
+*** SHOW DOWN ***
+Main pot $1.57 | Rake $0.08
+Villain008 shows [Kd Tc] (a high card, Ace high [Ac Kd Js Tc 9h])
+Villain018 shows [Ts 9s] (a pair of Nines [9s 9h Ac Js Ts])
+Villain018 collected $1.57 from main pot
+*** SUMMARY ***
+Total pot $1.57 | Rake $0.06 | JP Fee $0.02
+Board [9h 6s Js 2d Ac]
+Seat 1: Hero (button) folded on the Pre-Flop
+Seat 2: Villain045 (small blind) folded on the Pre-Flop
+Seat 3: Villain008 (big blind) showed [Kd Tc] and lost with a high card, Ace high [Ac Kd Js Tc 9h]
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 showed [Ts 9s] and won $1.57 with a pair of Nines [9s 9h Ac Js Ts]
+
+Hand #2800000062 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:50:25 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($8.25)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($12.00)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($12.05)
+Villain008 posts the small blind $0.05
+Villain066 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jc 7c]
+Villain044 folds
+Villain018 folds
+Hero calls $0.10
+Villain045 folds
+Villain008 folds
+Villain066 checks
+*** FLOP *** [6h 2h 9s]
+Main pot $0.24 | Rake $0.01
+Villain066 checks
+Hero checks
+*** TURN *** [6h 2h 9s] [5h]
+Main pot $0.24 | Rake $0.01
+Villain066 checks
+Hero checks
+*** RIVER *** [6h 2h 9s 5h] [8c]
+Main pot $0.24 | Rake $0.01
+Villain066 checks
+Hero bets $0.25
+Villain066 folds
+Uncalled bet ($0.25) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Board [6h 2h 9s 5h 8c]
+Seat 1: Hero did not show and won $0.24
+Seat 2: Villain045 (button) folded on the Pre-Flop
+Seat 3: Villain008 (small blind) folded on the Pre-Flop
+Seat 4: Villain066 (big blind) folded on the River
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000063 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:51:32 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($8.39)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($11.95)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($12.05)
+Villain066 posts the small blind $0.05
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qd 3h]
+Villain018 folds
+Hero folds
+Villain045 folds
+Villain008 folds
+Villain066 folds
+Villain044 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 (button) folded on the Pre-Flop
+Seat 4: Villain066 (small blind) folded on the Pre-Flop
+Seat 5: Villain044 did not show and won $0.15
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000064 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:51:52 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($8.39)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($11.95)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.86)
+Seat 6: Villain018 ($12.05)
+Villain044 posts the small blind $0.05
+Villain018 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jc Jh]
+Hero raises $0.22 to $0.22
+Villain045 folds
+Villain008 folds
+Villain066 folds
+Villain044 folds
+Villain018 calls $0.12
+*** FLOP *** [6c 8d 2d]
+Main pot $0.47 | Rake $0.02
+Villain018 checks
+Hero bets $0.24
+Villain018 folds
+Uncalled bet ($0.24) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.47 | Rake $0.02
+Board [6c 8d 2d]
+Seat 1: Hero did not show and won $0.47
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 (button) folded on the Pre-Flop
+Seat 5: Villain044 (small blind) folded on the Pre-Flop
+Seat 6: Villain018 (big blind) folded on the Flop
+
+Hand #2800000065 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:52:26 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($8.64)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($11.95)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($11.83)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qd 9c]
+Villain045 folds
+Villain008 folds
+Villain066 folds
+Villain044 folds
+Villain018 raises $0.25 to $0.30
+Hero calls $0.20
+*** FLOP *** [Jc Kd 3s]
+Main pot $0.57 | Rake $0.03
+Villain018 checks
+Hero bets $0.15
+Villain018 calls $0.15
+*** TURN *** [Jc Kd 3s] [4h]
+Main pot $0.86 | Rake $0.04
+Villain018 checks
+Hero bets $0.45
+Villain018 calls $0.45
+*** RIVER *** [Jc Kd 3s 4h] [Ac]
+Main pot $1.71 | Rake $0.09
+Villain018 checks
+Hero bets $0.90
+Villain018 calls $0.90
+*** SHOW DOWN ***
+Main pot $3.42 | Rake $0.18
+Hero shows [Qd 9c] (a high card, Ace high [Ac Kd Qd Jc 9c])
+Villain018 shows [Js 6s] (a pair of Jacks [Js Jc Ac Kd 6s])
+Villain018 collected $3.42 from main pot
+*** SUMMARY ***
+Total pot $3.42 | Rake $0.12 | JP Fee $0.06
+Board [Jc Kd 3s 4h Ac]
+Seat 1: Hero (big blind) showed [Qd 9c] and lost with a high card, Ace high [Ac Kd Qd Jc 9c]
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 (button) folded on the Pre-Flop
+Seat 6: Villain018 (small blind) showed [Js 6s] and won $3.42 with a pair of Jacks [Js Jc Ac Kd 6s]
+
+Hand #2800000056 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:45:53 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($8.65)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($12.21)
+Seat 4: Villain066 ($10.15)
+Seat 5: Villain044 ($31.96)
+Seat 6: Villain018 ($11.28)
+Villain008 posts the small blind $0.05
+Villain066 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [8c Kh]
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain045 folds
+Villain008 raises $0.25 to $0.30
+Villain066 folds
+Uncalled bet ($0.20) returned to Villain008
+Villain008 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 (button) folded on the Pre-Flop
+Seat 3: Villain008 did not show and won $0.20
+Seat 4: Villain066 (big blind) folded on the Pre-Flop
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000066 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:53:13 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($6.84)
+Seat 2: Villain045 ($10.15)
+Seat 3: Villain008 ($11.95)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($13.45)
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [4c 6h]
+Villain008 folds
+Villain066 raises $0.25 to $0.25
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain045 folds
+Uncalled bet ($0.15) returned to Villain066
+Villain066 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded on the Pre-Flop
+Seat 2: Villain045 (big blind) folded on the Pre-Flop
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 did not show and won $0.25
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 (button) folded on the Pre-Flop
+
+Hand #2800000067 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:53:32 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($6.79)
+Seat 2: Villain045 ($10.05)
+Seat 3: Villain008 ($11.95)
+Seat 4: Villain066 ($10.15)
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($13.45)
+Villain045 posts the small blind $0.05
+Villain008 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jc 3c]
+Villain066 folds
+Villain044 folds
+Villain018 folds
+Hero raises $0.20 to $0.20
+Villain045 raises $0.65 to $0.70
+Villain008 folds
+Hero calls $0.50
+*** FLOP *** [2h Kh Js]
+Main pot $1.43 | Rake $0.07
+Villain045 checks
+Hero bets $0.75
+Villain045 folds
+Uncalled bet ($0.75) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $1.43 | Rake $0.05 | JP Fee $0.02
+Board [2h Kh Js]
+Seat 1: Hero did not show and won $1.43
+Seat 2: Villain045 (small blind) folded on the Flop
+Seat 3: Villain008 (big blind) folded on the Pre-Flop
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000068 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:54:11 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($7.52)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($11.85)
+Seat 4: Villain066 ($10.15)
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($13.45)
+Villain008 posts the small blind $0.05
+Villain066 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [8h 9c]
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain045 folds
+Villain008 raises $0.25 to $0.30
+Villain066 raises $0.80 to $0.90
+Villain008 folds
+Uncalled bet ($0.60) returned to Villain066
+Villain066 does not show
+*** SUMMARY ***
+Total pot $0.60
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 (button) folded on the Pre-Flop
+Seat 3: Villain008 (small blind) folded on the Pre-Flop
+Seat 4: Villain066 did not show and won $0.60
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000069 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:54:39 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($7.52)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($11.55)
+Seat 4: Villain066 ($10.45) is sitting out
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($13.45)
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qd 6h]
+Villain018 folds
+Hero folds
+Villain045 raises $0.24 to $0.24
+Villain008 folds
+Villain044 folds
+Uncalled bet ($0.14) returned to Villain045
+Villain045 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 did not show and won $0.20
+Seat 3: Villain008 (button) folded on the Pre-Flop
+Seat 5: Villain044 (big blind) folded on the Pre-Flop
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000070 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:54:56 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($7.52)
+Seat 2: Villain045 ($10.10)
+Seat 3: Villain008 ($11.55)
+Seat 4: Villain021 will be allowed to play after the button
+Seat 5: Villain044 ($31.71)
+Seat 6: Villain018 ($13.45)
+Villain044 posts the small blind $0.05
+Villain018 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [8c As]
+Hero calls $0.10
+Villain045 folds
+Villain008 folds
+Villain044 folds
+Villain018 checks
+*** FLOP *** [Ac 6s Js]
+Main pot $0.24 | Rake $0.01
+Villain018 checks
+Hero bets $0.12
+Villain018 folds
+Uncalled bet ($0.12) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Board [Ac 6s Js]
+Seat 1: Hero did not show and won $0.24
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 (small blind) folded on the Pre-Flop
+Seat 6: Villain018 (big blind) folded on the Flop
+
+Hand #2800000071 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:55:23 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($7.66)
+Seat 2: Villain045 ($10.10)
+Seat 3: Villain008 ($11.55)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($31.66)
+Seat 6: Villain018 ($13.35)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+Villain021 posts $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Kd 7h]
+Villain045 folds
+Villain008 folds
+Villain021 checks
+Villain044 folds
+Villain018 folds
+Hero checks
+*** FLOP *** [Ad Ks 4c]
+Main pot $0.24 | Rake $0.01
+Hero bets $0.12
+Villain021 folds
+Uncalled bet ($0.12) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Board [Ad Ks 4c]
+Seat 1: Hero did not show and won $0.24
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain021 folded on the Flop
+Seat 5: Villain044 (button) folded on the Pre-Flop
+Seat 6: Villain018 (small blind) folded on the Pre-Flop
+
+Hand #2800000072 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:55:51 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($7.80)
+Seat 2: Villain045 ($10.10)
+Seat 3: Villain008 ($11.55)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($31.66)
+Seat 6: Villain018 ($13.30)
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5d Kd]
+Villain008 folds
+Villain021 raises $0.28 to $0.28
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain045 folds
+Uncalled bet ($0.18) returned to Villain021
+Villain021 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded on the Pre-Flop
+Seat 2: Villain045 (big blind) folded on the Pre-Flop
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain021 did not show and won $0.25
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 (button) folded on the Pre-Flop
+
+Hand #2800000073 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:56:13 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($7.75)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($11.55)
+Seat 4: Villain021 ($10.15)
+Seat 5: Villain044 ($31.66)
+Seat 6: Villain018 ($13.30)
+Villain045 posts the small blind $0.05
+Villain008 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jh 9h]
+Villain021 folds
+Villain044 folds
+Villain018 folds
+Hero calls $0.10
+Villain045 folds
+Villain008 raises $0.40 to $0.50
+Hero calls $0.40
+*** FLOP *** [Jd Qh Qc]
+Main pot $1.00 | Rake $0.05
+Villain008 bets $0.78
+Hero folds
+Uncalled bet ($0.78) returned to Villain008
+Villain008 does not show
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.05
+Board [Jd Qh Qc]
+Seat 1: Hero (button) folded on the Flop
+Seat 2: Villain045 (small blind) folded on the Pre-Flop
+Seat 3: Villain008 did not show and won $1.00
+Seat 4: Villain021 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000074 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:56:55 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($7.25)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($12.05)
+Seat 4: Villain021 ($10.15)
+Seat 5: Villain044 ($31.66)
+Seat 6: Villain018 ($13.30)
+Villain008 posts the small blind $0.05
+Villain021 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [7c Th]
+Villain044 folds
+Villain018 raises $0.25 to $0.25
+Hero folds
+Villain045 folds
+Villain008 folds
+Villain021 raises $1.10 to $1.20
+Villain018 raises $2.35 to $2.60
+Villain021 raises $8.95 to $10.15 and is all-in
+Villain018 calls $7.55
+*** FLOP *** [Td 3d Jc]
+Main pot $19.35 | Rake $1.00
+*** TURN *** [Td 3d Jc] [4c]
+Main pot $19.35 | Rake $1.00
+*** RIVER *** [Td 3d Jc 4c] [Kh]
+Main pot $19.35 | Rake $1.00
+*** SHOW DOWN ***
+Main pot $19.35 | Rake $1.00
+Villain021 shows [Js Jh] (three of a kind, Set of Jacks [Js Jh Jc Kh Td])
+Villain018 shows [Qh Ac] (a straight, Ace high [Ac Kh Qh Jc Td])
+Villain018 collected $19.35 from main pot
+*** SUMMARY ***
+Total pot $19.35 | Rake $0.76 | JP Fee $0.24
+Board [Td 3d Jc 4c Kh]
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 (button) folded on the Pre-Flop
+Seat 3: Villain008 (small blind) folded on the Pre-Flop
+Seat 4: Villain021 (big blind) showed [Js Jh] and lost with three of a kind, Set of Jacks [Js Jh Jc Kh Td]
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 showed [Qh Ac] and won $19.35 with a straight, Ace high [Ac Kh Qh Jc Td]
+
+Hand #2800000075 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:57:41 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($7.25)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($12.00)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($31.66)
+Seat 6: Villain018 ($22.50)
+Villain021 posts the small blind $0.05
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2c 5d]
+Villain018 folds
+Hero folds
+Villain045 raises $0.24 to $0.24
+Villain008 folds
+Villain021 calls $0.19
+Villain044 raises $0.86 to $0.96
+Villain045 raises $1.96 to $2.20
+Villain021 folds
+Villain044 calls $1.24
+*** FLOP *** [6c 7c Th]
+Main pot $4.41 | Rake $0.23
+Villain044 checks
+Villain045 checks
+*** TURN *** [6c 7c Th] [Ac]
+Main pot $4.41 | Rake $0.23
+Villain044 checks
+Villain045 bets $1.50
+Villain044 calls $1.50
+*** RIVER *** [6c 7c Th Ac] [3c]
+Main pot $7.26 | Rake $0.38
+Villain044 bets $3.82
+Villain045 folds
+Uncalled bet ($3.82) returned to Villain044
+Villain044 does not show
+*** SUMMARY ***
+Total pot $7.26 | Rake $0.26 | JP Fee $0.12
+Board [6c 7c Th Ac 3c]
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the River
+Seat 3: Villain008 (button) folded on the Pre-Flop
+Seat 4: Villain021 (small blind) folded on the Pre-Flop
+Seat 5: Villain044 did not show and won $7.26
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000076 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:59:15 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($7.25)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($12.00)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($35.22)
+Seat 6: Villain018 ($22.50)
+Villain044 posts the small blind $0.05
+Villain018 sits out
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Kh 9d]
+Villain045 folds
+Villain008 folds
+Villain021 folds
+Villain044 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Hero did not show and won $0.15
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain021 (button) folded on the Pre-Flop
+Seat 5: Villain044 (small blind) folded on the Pre-Flop
+
+Hand #2800000077 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:59:34 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($7.30)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($12.00)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($35.17)
+Seat 6: Villain018 will be allowed to play after the button
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Kc Qd]
+Villain008 folds
+Villain021 raises $0.22 to $0.22
+Villain044 folds
+Hero calls $0.17
+Villain045 calls $0.12
+*** FLOP *** [Ks 3h 5c]
+Main pot $0.63 | Rake $0.03
+Hero bets $0.33
+Villain045 folds
+Villain021 raises $1.32 to $1.32
+Hero calls $0.99
+*** TURN *** [Ks 3h 5c] [Qh]
+Main pot $3.14 | Rake $0.16
+Hero bets $2.47
+Villain021 calls $2.47
+*** RIVER *** [Ks 3h 5c Qh] [8c]
+Main pot $7.83 | Rake $0.41
+Hero bets $3.29 and is all-in
+Villain021 folds
+Uncalled bet ($3.29) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $7.83 | Rake $0.29 | JP Fee $0.12
+Board [Ks 3h 5c Qh 8c]
+Seat 1: Hero did not show and won $7.83
+Seat 2: Villain045 (big blind) folded on the Flop
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain021 folded on the River
+Seat 5: Villain044 (button) folded on the Pre-Flop
+
+Hand #2800000078 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:00:41 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($11.12)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain008 ($12.00)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($35.17)
+Seat 6: Villain018 ($22.50)
+Villain045 posts the small blind $0.05
+Villain008 sits out
+Villain021 posts the big blind $0.10
+Villain018 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [Ad 2h]
+Villain044 folds
+Hero calls $0.10
+Villain045 folds
+Villain021 raises $0.25 to $0.35
+Hero calls $0.25
+*** FLOP *** [5d 6d 9s]
+Main pot $0.72 | Rake $0.03
+Villain021 bets $0.75
+Hero folds
+Uncalled bet ($0.75) returned to Villain021
+Villain021 does not show
+*** SUMMARY ***
+Total pot $0.72 | Rake $0.03
+Board [5d 6d 9s]
+Seat 1: Hero (button) folded on the Flop
+Seat 2: Villain045 (small blind) folded on the Pre-Flop
+Seat 4: Villain021 did not show and won $0.72
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+
+Hand #2800000079 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:01:07 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($10.77)
+Seat 2: Villain045 ($10.00)
+Seat 4: Villain021 ($10.37)
+Seat 5: Villain044 ($35.17)
+Seat 6: Villain018 ($22.50)
+Villain021 posts the small blind $0.05
+Villain044 posts the big blind $0.10
+Villain018 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [Qs Qc]
+Hero raises $0.28 to $0.28
+Villain045 folds
+Villain021 raises $0.89 to $0.94
+Villain044 folds
+Hero raises $10.49 to $10.77 and is all-in
+Villain021 folds
+Uncalled bet ($9.83) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $1.98
+Seat 1: Hero did not show and won $1.98
+Seat 2: Villain045 (button) folded on the Pre-Flop
+Seat 4: Villain021 (small blind) folded on the Pre-Flop
+Seat 5: Villain044 (big blind) folded on the Pre-Flop
+
+Hand #2800000080 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:01:44 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($11.81)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($10.00)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($35.07)
+Seat 6: Villain018 ($22.50)
+Villain044 posts the small blind $0.05
+Villain018 posts the big blind $0.10
+Villain060 posts $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qd 8c]
+Hero folds
+Villain045 folds
+Villain060 raises $0.15 to $0.25
+Villain021 folds
+Villain044 folds
+Villain018 folds
+Uncalled bet ($0.15) returned to Villain060
+Villain060 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain060 did not show and won $0.25
+Seat 4: Villain021 (button) folded on the Pre-Flop
+Seat 5: Villain044 (small blind) folded on the Pre-Flop
+Seat 6: Villain018 (big blind) folded on the Pre-Flop
+
+Hand #2800000081 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:02:10 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($11.81)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($10.15)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($35.02)
+Seat 6: Villain018 ($22.40)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Ah 6s]
+Villain045 folds
+Villain060 folds
+Villain021 folds
+Villain044 raises $0.20 to $0.20
+Villain018 folds
+Hero calls $0.10
+*** FLOP *** [7c 4h 3h]
+Main pot $0.43 | Rake $0.02
+Hero checks
+Villain044 bets $0.22
+Hero calls $0.22
+*** TURN *** [7c 4h 3h] [6h]
+Main pot $0.85 | Rake $0.04
+Hero checks
+Villain044 bets $0.44
+Hero calls $0.44
+*** RIVER *** [7c 4h 3h 6h] [8d]
+Main pot $1.69 | Rake $0.08
+Hero checks
+Villain044 checks
+*** SHOW DOWN ***
+Main pot $1.69 | Rake $0.08
+Hero shows [Ah 6s] (a pair of Sixs [6s 6h Ah 8d 7c])
+Villain044 shows [Ac Ts] (a high card, Ace high [Ac Ts 8d 7c 6h])
+Hero collected $1.69 from main pot
+*** SUMMARY ***
+Total pot $1.69 | Rake $0.06 | JP Fee $0.02
+Board [7c 4h 3h 6h 8d]
+Seat 1: Hero (big blind) showed [Ah 6s] and won $1.69 with a pair of Sixs [6s 6h Ah 8d 7c]
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain060 folded on the Pre-Flop and did not bet
+Seat 4: Villain021 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 (button) showed [Ac Ts] and lost with a high card, Ace high [Ac Ts 8d 7c 6h]
+Seat 6: Villain018 (small blind) folded on the Pre-Flop
+
+Hand #2800000060 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:48:51 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($8.16)
+Seat 2: Villain045 ($10.30)
+Seat 3: Villain008 ($12.80)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($11.28)
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qs 6h]
+Villain008 folds
+Villain066 folds
+Villain044 folds
+Villain018 folds
+Hero calls $0.05
+Villain045 checks
+*** FLOP *** [4c 6s 4s]
+Main pot $0.19 | Rake $0.01
+Hero bets $0.15
+Villain045 folds
+Uncalled bet ($0.15) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.19 | Rake $0.01
+Board [4c 6s 4s]
+Seat 1: Hero did not show and won $0.19
+Seat 2: Villain045 (big blind) folded on the Flop
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 (button) folded on the Pre-Flop
+
+Hand #2800000082 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:02:56 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($12.64)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($10.15)
+Seat 4: Villain021 ($10.00)
+Seat 5: Villain044 ($34.16)
+Seat 6: Villain018 ($22.35)
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qs 2h]
+Villain060 raises $0.25 to $0.25
+Villain021 raises $0.73 to $0.73
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain045 folds
+Villain060 calls $0.48
+*** FLOP *** [8h 5d Th]
+Main pot $1.53 | Rake $0.08
+Villain060 checks
+Villain021 bets $0.80
+Villain060 calls $0.80
+*** TURN *** [8h 5d Th] [Ks]
+Main pot $3.05 | Rake $0.16
+Villain060 checks
+Villain021 bets $2.40
+Villain060 folds
+Uncalled bet ($2.40) returned to Villain021
+Villain021 does not show
+*** SUMMARY ***
+Total pot $3.05 | Rake $0.12 | JP Fee $0.04
+Board [8h 5d Th Ks]
+Seat 1: Hero (small blind) folded on the Pre-Flop
+Seat 2: Villain045 (big blind) folded on the Pre-Flop
+Seat 3: Villain060 folded on the Turn
+Seat 4: Villain021 did not show and won $3.05
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 (button) folded on the Pre-Flop
+
+Hand #2800000083 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:03:56 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($12.59)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($8.62)
+Seat 4: Villain021 ($11.52)
+Seat 5: Villain044 ($34.16)
+Seat 6: Villain018 ($22.35)
+Villain045 posts the small blind $0.05
+Villain060 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2s Th]
+Villain021 folds
+Villain044 folds
+Villain018 raises $0.25 to $0.25
+Hero folds
+Villain045 folds
+Villain060 calls $0.15
+*** FLOP *** [3c Js 3h]
+Main pot $0.53 | Rake $0.02
+Villain060 checks
+Villain018 checks
+*** TURN *** [3c Js 3h] [8c]
+Main pot $0.53 | Rake $0.02
+Villain060 bets $0.25
+Villain018 folds
+Uncalled bet ($0.25) returned to Villain060
+Villain060 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [3c Js 3h 8c]
+Seat 1: Hero (button) folded on the Pre-Flop
+Seat 2: Villain045 (small blind) folded on the Pre-Flop
+Seat 3: Villain060 did not show and won $0.53
+Seat 4: Villain021 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Turn
+
+Hand #2800000059 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:47:38 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($8.65)
+Seat 2: Villain045 ($10.30)
+Seat 3: Villain008 ($12.31)
+Seat 4: Villain066 ($10.00) is sitting out
+Seat 5: Villain044 ($31.81)
+Seat 6: Villain018 ($11.33)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [3c 4s]
+Villain045 folds
+Villain008 raises $0.20 to $0.20
+Villain044 folds
+Villain018 folds
+Hero calls $0.10
+*** FLOP *** [6h Jh 4d]
+Main pot $0.43 | Rake $0.02
+Hero checks
+Villain008 bets $0.29
+Hero calls $0.29
+*** TURN *** [6h Jh 4d] [2d]
+Main pot $0.98 | Rake $0.05
+Hero checks
+Villain008 checks
+*** RIVER *** [6h Jh 4d 2d] [Ad]
+Main pot $0.98 | Rake $0.05
+Hero checks
+Villain008 bets $1.03
+Hero folds
+Uncalled bet ($1.03) returned to Villain008
+Villain008 does not show
+*** SUMMARY ***
+Total pot $0.98 | Rake $0.05
+Board [6h Jh 4d 2d Ad]
+Seat 1: Hero (big blind) folded on the River
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 did not show and won $0.98
+Seat 5: Villain044 (button) folded on the Pre-Flop
+Seat 6: Villain018 (small blind) folded on the Pre-Flop
+
+Hand #2800000084 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:04:43 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($12.59)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($8.90)
+Seat 4: Villain021 ($11.52)
+Seat 5: Villain044 ($34.16)
+Seat 6: Villain018 ($22.10)
+Villain060 posts the small blind $0.05
+Villain021 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [3c 8s]
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain045 folds
+Villain060 raises $8.85 to $8.90 and is all-in
+Villain021 folds
+Uncalled bet ($8.80) returned to Villain060
+Villain060 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 (button) folded on the Pre-Flop
+Seat 3: Villain060 did not show and won $0.20
+Seat 4: Villain021 (big blind) folded on the Pre-Flop
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000085 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:05:12 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($12.59)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.00)
+Seat 5: Villain044 ($34.16)
+Seat 6: Villain018 ($22.10)
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [6c 3d]
+Villain018 raises $0.25 to $0.25
+Hero folds
+Villain045 folds
+Villain060 raises $0.60 to $0.60
+Villain044 folds
+Villain018 folds
+Uncalled bet ($0.35) returned to Villain060
+Villain060 does not show
+*** SUMMARY ***
+Total pot $0.60
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain060 did not show and won $0.60
+Seat 5: Villain044 (big blind) folded on the Pre-Flop
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000086 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:05:44 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($12.59)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.35)
+Seat 4: Villain012 will be allowed to play after the button
+Seat 5: Villain044 ($34.06)
+Seat 6: Villain018 ($21.85)
+Villain044 posts the small blind $0.05
+Villain018 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [3d 3c]
+Hero raises $0.28 to $0.28
+Villain045 folds
+Villain060 folds
+Villain044 folds
+Villain018 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero did not show and won $0.25
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain060 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 (small blind) folded on the Pre-Flop
+Seat 6: Villain018 (big blind) folded on the Pre-Flop
+
+Hand #2800000087 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:06:09 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($12.74)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.35)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($34.01)
+Seat 6: Villain018 ($21.75)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+Villain012 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [4h Qh]
+Villain045 folds
+Villain060 folds
+Villain044 folds
+Villain018 raises $0.25 to $0.30
+Hero calls $0.20
+*** FLOP *** [3h 5c Th]
+Main pot $0.57 | Rake $0.03
+Villain018 checks
+Hero bets $0.15
+Villain018 folds
+Uncalled bet ($0.15) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [3h 5c Th]
+Seat 1: Hero did not show and won $0.57
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain060 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 (button) folded on the Pre-Flop
+Seat 6: Villain018 (small blind) folded on the Flop
+
+Hand #2800000088 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:06:41 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($13.01)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.35)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($34.01)
+Seat 6: Villain018 ($21.45)
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+Villain012 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [5d 3s]
+Villain060 folds
+Villain044 folds
+Villain018 raises $0.25 to $0.25
+Hero folds
+Villain045 calls $0.15
+*** FLOP *** [Ts 3d 7h]
+Main pot $0.53 | Rake $0.02
+Villain045 checks
+Villain018 bets $0.41
+Villain045 folds
+Uncalled bet ($0.41) returned to Villain018
+Villain018 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [Ts 3d 7h]
+Seat 1: Hero (small blind) folded on the Pre-Flop
+Seat 2: Villain045 (big blind) folded on the Flop
+Seat 3: Villain060 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 did not show and won $0.53
+
+Hand #2800000089 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:07:08 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($12.96)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.35)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($34.01)
+Seat 6: Villain018 ($21.73)
+Villain045 posts the small blind $0.05
+Villain060 posts the big blind $0.10
+Villain012 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [Tc 3s]
+Villain044 raises $0.25 to $0.25
+Villain018 folds
+Hero folds
+Villain045 folds
+Villain060 folds
+Uncalled bet ($0.15) returned to Villain044
+Villain044 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) folded on the Pre-Flop
+Seat 2: Villain045 (small blind) folded on the Pre-Flop
+Seat 3: Villain060 (big blind) folded on the Pre-Flop
+Seat 5: Villain044 did not show and won $0.25
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000090 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:07:32 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($12.96)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.25)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($34.16)
+Seat 6: Villain018 ($21.73)
+Villain060 posts the small blind $0.05
+Villain012 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Ac 6c]
+Villain044 folds
+Villain018 folds
+Hero raises $0.28 to $0.28
+Villain045 folds
+Villain060 folds
+Villain012 calls $0.18
+*** FLOP *** [3d 8h Td]
+Main pot $0.58 | Rake $0.03
+Villain012 checks
+Hero checks
+*** TURN *** [3d 8h Td] [7h]
+Main pot $0.58 | Rake $0.03
+Villain012 bets $0.43
+Hero calls $0.43
+*** RIVER *** [3d 8h Td 7h] [Qc]
+Main pot $1.40 | Rake $0.07
+Villain012 checks
+Hero checks
+*** SHOW DOWN ***
+Main pot $1.40 | Rake $0.07
+Hero shows [Ac 6c] (a high card, Ace high [Ac Qc Td 8h 7h])
+Villain012 shows [7c 7d] (three of a kind, Set of Sevens [7h 7d 7c Qc Td])
+Villain012 collected $1.40 from main pot
+*** SUMMARY ***
+Total pot $1.40 | Rake $0.05 | JP Fee $0.02
+Board [3d 8h Td 7h Qc]
+Seat 1: Hero showed [Ac 6c] and lost with a high card, Ace high [Ac Qc Td 8h 7h]
+Seat 2: Villain045 (button) folded on the Pre-Flop
+Seat 3: Villain060 (small blind) folded on the Pre-Flop
+Seat 4: Villain012 (big blind) showed [7c 7d] and won $1.40 with three of a kind, Set of Sevens [7h 7d 7c Qc Td]
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000092 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:09:06 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($12.25)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.35)
+Seat 4: Villain012 ($10.64)
+Seat 5: Villain044 ($34.06)
+Seat 6: Villain018 ($21.73)
+Villain044 posts the small blind $0.05
+Villain018 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [6s Kh]
+Hero folds
+Villain045 folds
+Villain060 folds
+Villain012 raises $0.25 to $0.25
+Villain044 calls $0.20
+Villain018 folds
+*** FLOP *** [5d Kd 8d]
+Main pot $0.57 | Rake $0.03
+Villain044 checks
+Villain012 bets $0.18
+Villain044 calls $0.18
+*** TURN *** [5d Kd 8d] [3d]
+Main pot $0.92 | Rake $0.04
+Villain044 checks
+Villain012 bets $0.60
+Villain044 calls $0.60
+*** RIVER *** [5d Kd 8d 3d] [Qs]
+Main pot $2.06 | Rake $0.10
+Villain044 checks
+Villain012 checks
+*** SHOW DOWN ***
+Main pot $2.06 | Rake $0.10
+Villain012 shows [6c 9c] (a high card, King high [Kd Qs 9c 8d 6c])
+Villain044 shows [4h 4d] (a flush, King high [Kd 8d 5d 4d 3d])
+Villain044 collected $2.06 from main pot
+*** SUMMARY ***
+Total pot $2.06 | Rake $0.08 | JP Fee $0.02
+Board [5d Kd 8d 3d Qs]
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain060 folded on the Pre-Flop and did not bet
+Seat 4: Villain012 (button) showed [6c 9c] and lost with a high card, King high [Kd Qs 9c 8d 6c]
+Seat 5: Villain044 (small blind) showed [4h 4d] and won $2.06 with a flush, King high [Kd 8d 5d 4d 3d]
+Seat 6: Villain018 (big blind) folded on the Pre-Flop
+
+Hand #2800000091 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:08:42 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($12.25)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.20)
+Seat 4: Villain012 ($10.69)
+Seat 5: Villain044 ($34.16)
+Seat 6: Villain018 ($21.73)
+Villain012 posts the small blind $0.05
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [9h 2s]
+Villain018 folds
+Hero folds
+Villain045 folds
+Villain060 raises $0.30 to $0.30
+Villain012 folds
+Villain044 folds
+Uncalled bet ($0.20) returned to Villain060
+Villain060 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain060 did not show and won $0.25
+Seat 4: Villain012 (small blind) folded on the Pre-Flop
+Seat 5: Villain044 (big blind) folded on the Pre-Flop
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000093 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:10:13 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($12.25)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.35)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($35.09)
+Seat 6: Villain018 ($21.63)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [4d 6s]
+Villain045 raises $0.24 to $0.24
+Villain060 folds
+Villain012 folds
+Villain044 calls $0.24
+Villain018 folds
+Hero folds
+*** FLOP *** [6c Kc Jd]
+Main pot $0.60 | Rake $0.03
+Villain045 bets $0.30
+Villain044 folds
+Uncalled bet ($0.30) returned to Villain045
+Villain045 does not show
+*** SUMMARY ***
+Total pot $0.60 | Rake $0.03
+Board [6c Kc Jd]
+Seat 1: Hero (big blind) folded on the Pre-Flop
+Seat 2: Villain045 did not show and won $0.60
+Seat 3: Villain060 folded on the Pre-Flop and did not bet
+Seat 4: Villain012 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 (button) folded on the Flop
+Seat 6: Villain018 (small blind) folded on the Pre-Flop
+
+Hand #2800000094 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:10:45 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($12.15)
+Seat 2: Villain045 ($10.36)
+Seat 3: Villain060 ($9.35)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($34.85)
+Seat 6: Villain018 ($21.58)
+Hero posts the small blind $0.05
+Villain045 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [6h 4d]
+Villain060 folds
+Villain012 folds
+Villain044 raises $0.25 to $0.25
+Villain018 folds
+Hero folds
+Villain045 calls $0.15
+*** FLOP *** [3d Ad 2d]
+Main pot $0.53 | Rake $0.02
+Villain045 checks
+Villain044 bets $0.41
+Villain045 calls $0.41
+*** TURN *** [3d Ad 2d] [Kd]
+Main pot $1.31 | Rake $0.06
+Villain045 checks
+Villain044 bets $1.02
+Villain045 folds
+Uncalled bet ($1.02) returned to Villain044
+Villain044 does not show
+*** SUMMARY ***
+Total pot $1.31 | Rake $0.04 | JP Fee $0.02
+Board [3d Ad 2d Kd]
+Seat 1: Hero (small blind) folded on the Pre-Flop
+Seat 2: Villain045 (big blind) folded on the Turn
+Seat 3: Villain060 folded on the Pre-Flop and did not bet
+Seat 4: Villain012 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 did not show and won $1.31
+Seat 6: Villain018 (button) folded on the Pre-Flop
+
+Hand #2800000095 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:11:38 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($12.10)
+Seat 2: Villain045 ($10.00)
+Seat 3: Villain060 ($9.35)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($35.50)
+Seat 6: Villain018 ($21.58)
+Villain045 posts the small blind $0.05
+Villain060 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qd 9h]
+Villain012 raises $0.25 to $0.25
+Villain044 folds
+Villain018 folds
+Hero calls $0.25
+Villain045 folds
+Villain060 calls $0.15
+*** FLOP *** [9s 2h 8h]
+Main pot $0.76 | Rake $0.04
+Villain060 bets $0.25
+Villain012 folds
+Hero calls $0.25
+*** TURN *** [9s 2h 8h] [Jh]
+Main pot $1.24 | Rake $0.06
+Villain060 bets $0.65
+Hero folds
+Uncalled bet ($0.65) returned to Villain060
+Villain060 does not show
+*** SUMMARY ***
+Total pot $1.24 | Rake $0.04 | JP Fee $0.02
+Board [9s 2h 8h Jh]
+Seat 1: Hero (button) folded on the Turn
+Seat 2: Villain045 (small blind) folded on the Pre-Flop
+Seat 3: Villain060 did not show and won $1.24
+Seat 4: Villain012 folded on the Flop
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000096 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:12:55 UTC
+Nahunta 6-max Seat #2 is the button
+Seat 1: Hero ($11.60)
+Seat 3: Villain060 ($10.09)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($35.50)
+Seat 6: Villain018 ($21.58)
+Villain060 posts the small blind $0.05
+Villain012 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [3c 4c]
+Villain044 folds
+Villain018 folds
+Hero calls $0.10
+Villain060 calls $0.05
+Villain012 checks
+*** FLOP *** [6c Qd 6d]
+Main pot $0.29 | Rake $0.01
+Villain060 checks
+Villain012 checks
+Hero checks
+*** TURN *** [6c Qd 6d] [2d]
+Main pot $0.29 | Rake $0.01
+Villain060 checks
+Villain012 checks
+Hero checks
+*** RIVER *** [6c Qd 6d 2d] [Jh]
+Main pot $0.29 | Rake $0.01
+Villain060 checks
+Villain012 checks
+Hero checks
+*** SHOW DOWN ***
+Main pot $0.29 | Rake $0.01
+Hero shows [3c 4c] (a pair of Sixs [6d 6c Qd Jh 4c])
+Villain060 shows [As 5c] (a pair of Sixs [6d 6c As Qd Jh])
+Villain012 shows [4d 3h] (a pair of Sixs [6d 6c Qd Jh 4d])
+Villain060 collected $0.29 from main pot
+*** SUMMARY ***
+Total pot $0.29 | Rake $0.01
+Board [6c Qd 6d 2d Jh]
+Seat 1: Hero showed [3c 4c] and lost with a pair of Sixs [6d 6c Qd Jh 4c]
+Seat 3: Villain060 (small blind) showed [As 5c] and won $0.29 with a pair of Sixs [6d 6c As Qd Jh] with the kicker Ace
+Seat 4: Villain012 (big blind) showed [4d 3h] and lost with a pair of Sixs [6d 6c Qd Jh 4d]
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000098 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:14:39 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($11.65)
+Seat 3: Villain060 ($10.28)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($35.40)
+Seat 6: Villain018 ($21.58)
+Villain044 posts the small blind $0.05
+Villain018 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [3h 5h]
+Hero folds
+Villain060 raises $0.25 to $0.25
+Villain012 folds
+Villain044 folds
+Villain018 calls $0.15
+*** FLOP *** [Kh Td Qs]
+Main pot $0.53 | Rake $0.02
+Villain018 checks
+Villain060 checks
+*** TURN *** [Kh Td Qs] [7h]
+Main pot $0.53 | Rake $0.02
+Villain018 bets $0.41
+Villain060 folds
+Uncalled bet ($0.41) returned to Villain018
+Villain018 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [Kh Td Qs 7h]
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 3: Villain060 folded on the Turn
+Seat 4: Villain012 (button) folded on the Pre-Flop
+Seat 5: Villain044 (small blind) folded on the Pre-Flop
+Seat 6: Villain018 did not show and won $0.53
+
+Hand #2800000099 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:15:29 UTC
+Nahunta 6-max Seat #5 is the button
+Seat 1: Hero ($11.65)
+Seat 3: Villain060 ($10.03)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($35.35)
+Seat 6: Villain018 ($21.86)
+Villain018 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5d As]
+Villain060 folds
+Villain012 folds
+Villain044 folds
+Villain018 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Hero did not show and won $0.15
+Seat 3: Villain060 folded on the Pre-Flop and did not bet
+Seat 4: Villain012 folded on the Pre-Flop and did not bet
+Seat 5: Villain044 (button) folded on the Pre-Flop
+Seat 6: Villain018 (small blind) folded on the Pre-Flop
+
+Hand #2800000100 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:15:55 UTC
+Nahunta 6-max Seat #6 is the button
+Seat 1: Hero ($11.70)
+Seat 3: Villain060 ($10.03)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($35.35)
+Seat 6: Villain018 ($21.81)
+Hero posts the small blind $0.05
+Villain060 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2h 5s]
+Villain012 raises $0.25 to $0.25
+Villain044 folds
+Villain018 folds
+Hero folds
+Villain060 folds
+Uncalled bet ($0.15) returned to Villain012
+Villain012 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded on the Pre-Flop
+Seat 3: Villain060 (big blind) folded on the Pre-Flop
+Seat 4: Villain012 did not show and won $0.25
+Seat 5: Villain044 folded on the Pre-Flop and did not bet
+Seat 6: Villain018 (button) folded on the Pre-Flop
+
+Hand #2800000102 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:17:32 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($11.65)
+Seat 4: Villain012 ($10.05)
+Seat 5: Villain044 ($35.45)
+Seat 6: Villain018 ($21.81)
+Villain012 posts the small blind $0.05
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5h Ad]
+Villain018 folds
+Hero raises $0.28 to $0.28
+Villain012 folds
+Villain044 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero did not show and won $0.25
+Seat 4: Villain012 (small blind) folded on the Pre-Flop
+Seat 5: Villain044 (big blind) folded on the Pre-Flop
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000101 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:16:26 UTC
+Nahunta 6-max Seat #1 is the button
+Seat 1: Hero ($11.65)
+Seat 4: Villain012 ($10.15)
+Seat 5: Villain044 ($35.35)
+Seat 6: Villain018 ($21.81)
+Villain012 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jd 4h]
+Villain044 raises $0.30 to $0.30
+Villain018 folds
+Hero folds
+Villain012 folds
+Uncalled bet ($0.20) returned to Villain044
+Villain044 does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 1: Hero (button) folded on the Pre-Flop
+Seat 4: Villain012 (big blind) folded on the Pre-Flop
+Seat 5: Villain044 did not show and won $0.20
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+
+Hand #2800000058 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 05:47:06 UTC
+Nahunta 6-max Seat #4 is the button
+Seat 1: Hero ($8.65)
+Seat 2: Villain045 ($10.30)
+Seat 3: Villain008 ($12.31)
+Seat 4: Villain066 ($10.00)
+Seat 5: Villain044 ($31.86)
+Seat 6: Villain018 ($11.28)
+Villain044 posts the small blind $0.05
+Villain018 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Tc 6c]
+Hero folds
+Villain045 folds
+Villain008 folds
+Villain066 folds
+Villain044 folds
+Villain018 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Hero folded on the Pre-Flop and did not bet
+Seat 2: Villain045 folded on the Pre-Flop and did not bet
+Seat 3: Villain008 folded on the Pre-Flop and did not bet
+Seat 4: Villain066 (button) folded on the Pre-Flop
+Seat 5: Villain044 (small blind) folded on the Pre-Flop
+Seat 6: Villain018 did not show and won $0.15
+
+Hand #2800000097 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/14 06:14:03 UTC
+Nahunta 6-max Seat #3 is the button
+Seat 1: Hero ($11.50)
+Seat 3: Villain060 ($10.28)
+Seat 4: Villain012 ($10.00)
+Seat 5: Villain044 ($35.50)
+Seat 6: Villain018 ($21.58)
+Villain012 posts the small blind $0.05
+Villain044 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2c 2h]
+Villain018 folds
+Hero raises $0.28 to $0.28
+Villain060 folds
+Villain012 folds
+Villain044 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero did not show and won $0.25
+Seat 3: Villain060 (button) folded on the Pre-Flop
+Seat 4: Villain012 (small blind) folded on the Pre-Flop
+Seat 5: Villain044 (big blind) folded on the Pre-Flop
+Seat 6: Villain018 folded on the Pre-Flop and did not bet
+

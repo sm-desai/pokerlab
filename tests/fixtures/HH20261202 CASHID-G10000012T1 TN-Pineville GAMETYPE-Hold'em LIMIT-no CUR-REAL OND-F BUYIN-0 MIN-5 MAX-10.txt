@@ -1,0 +1,449 @@
+Hand #2800000384 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:02:45 UTC
+Pineville 6-max Seat #4 is the button
+Seat 1: Villain076 ($10.10)
+Seat 2: Villain091 ($10.00)
+Seat 3: Villain032 ($31.11)
+Seat 4: Villain057 ($16.68)
+Seat 5: Villain043 ($10.42)
+Seat 6: Hero ($10.00)
+Villain043 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [6s Qd]
+Villain076 raises $0.22 to $0.22
+Villain091 folds
+Villain032 folds
+Villain057 folds
+Villain043 folds
+Hero calls $0.12
+*** FLOP *** [6h 5c 8c]
+Main pot $0.47 | Rake $0.02
+Hero checks
+Villain076 bets $0.24
+Hero calls $0.24
+*** TURN *** [6h 5c 8c] [3h]
+Main pot $0.93 | Rake $0.04
+Hero checks
+Villain076 bets $0.24
+Hero folds
+Uncalled bet ($0.24) returned to Villain076
+Villain076 does not show
+*** SUMMARY ***
+Total pot $0.93 | Rake $0.04
+Board [6h 5c 8c 3h]
+Seat 1: Villain076 did not show and won $0.93
+Seat 2: Villain091 folded on the Pre-Flop and did not bet
+Seat 3: Villain032 folded on the Pre-Flop and did not bet
+Seat 4: Villain057 (button) folded on the Pre-Flop
+Seat 5: Villain043 (small blind) folded on the Pre-Flop
+Seat 6: Hero (big blind) folded on the Turn
+
+Hand #2800000386 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:04:48 UTC
+Pineville 6-max Seat #6 is the button
+Seat 1: Villain076 ($10.27)
+Seat 2: Villain091 ($10.00)
+Seat 3: Villain032 ($24.51)
+Seat 4: Villain057 ($16.68)
+Seat 5: Villain043 ($10.37)
+Seat 6: Hero ($15.77)
+Villain076 posts the small blind $0.05
+Villain091 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Ks Ah]
+Villain032 raises $0.30 to $0.30
+Villain057 folds
+Villain043 folds
+Hero raises $0.86 to $0.86
+Villain076 folds
+Villain091 folds
+Villain032 calls $0.56
+*** FLOP *** [Qc 2h 2d]
+Main pot $1.78 | Rake $0.09
+Villain032 checks
+Hero checks
+*** TURN *** [Qc 2h 2d] [7d]
+Main pot $1.78 | Rake $0.09
+Villain032 bets $0.93
+Hero folds
+Uncalled bet ($0.93) returned to Villain032
+Villain032 does not show
+*** SUMMARY ***
+Total pot $1.78 | Rake $0.07 | JP Fee $0.02
+Board [Qc 2h 2d 7d]
+Seat 1: Villain076 (small blind) folded on the Pre-Flop
+Seat 2: Villain091 (big blind) folded on the Pre-Flop
+Seat 3: Villain032 did not show and won $1.78
+Seat 4: Villain057 folded on the Pre-Flop and did not bet
+Seat 5: Villain043 folded on the Pre-Flop and did not bet
+Seat 6: Hero (button) folded on the Turn
+
+Hand #2800000390 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:08:34 UTC
+Pineville 6-max Seat #4 is the button
+Seat 1: Villain076 ($10.00)
+Seat 2: Villain091 ($10.00)
+Seat 3: Villain032 ($26.50)
+Seat 4: Villain057 ($16.53)
+Seat 5: Villain043 ($10.73)
+Seat 6: Hero ($14.91)
+Villain043 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5s 3c]
+Villain076 folds
+Villain091 folds
+Villain032 folds
+Villain057 folds
+Villain043 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Villain076 folded on the Pre-Flop and did not bet
+Seat 2: Villain091 folded on the Pre-Flop and did not bet
+Seat 3: Villain032 folded on the Pre-Flop and did not bet
+Seat 4: Villain057 (button) folded on the Pre-Flop
+Seat 5: Villain043 (small blind) folded on the Pre-Flop
+Seat 6: Hero did not show and won $0.15
+
+Hand #2800000391 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:09:00 UTC
+Pineville 6-max Seat #5 is the button
+Seat 1: Villain076 ($10.00)
+Seat 2: Villain091 ($10.00)
+Seat 3: Villain032 ($26.50)
+Seat 4: Villain057 ($16.53)
+Seat 5: Villain043 ($10.68)
+Seat 6: Hero ($14.96)
+Hero posts the small blind $0.05
+Villain076 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [9h 2h]
+Villain091 folds
+Villain032 folds
+Villain057 raises $0.25 to $0.25
+Villain043 raises $0.75 to $0.75
+Hero folds
+Villain076 calls $0.65
+Villain057 calls $0.50
+*** FLOP *** [2s Td 7c]
+Main pot $2.19 | Rake $0.11
+Villain076 checks
+Villain057 checks
+Villain043 checks
+*** TURN *** [2s Td 7c] [5s]
+Main pot $2.19 | Rake $0.11
+Villain076 bets $1.72
+Villain057 folds
+Villain043 folds
+Uncalled bet ($1.72) returned to Villain076
+Villain076 shows [Ks Qh]
+*** SUMMARY ***
+Total pot $2.19 | Rake $0.09 | JP Fee $0.02
+Board [2s Td 7c 5s]
+Seat 1: Villain076 (big blind) showed [Ks Qh] and won $2.19
+Seat 2: Villain091 folded on the Pre-Flop and did not bet
+Seat 3: Villain032 folded on the Pre-Flop and did not bet
+Seat 4: Villain057 folded on the Turn
+Seat 5: Villain043 (button) folded on the Turn
+Seat 6: Hero (small blind) folded on the Pre-Flop
+
+Hand #2800000389 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:07:19 UTC
+Pineville 6-max Seat #3 is the button
+Seat 1: Villain076 ($10.00)
+Seat 2: Villain091 ($10.15)
+Seat 3: Villain032 ($26.50)
+Seat 4: Villain057 ($16.58)
+Seat 5: Villain043 ($10.37)
+Seat 6: Hero ($14.91)
+Villain057 posts the small blind $0.05
+Villain043 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2s 6h]
+Hero folds
+Villain076 folds
+Villain091 raises $0.20 to $0.20
+Villain032 folds
+Villain057 folds
+Villain043 calls $0.10
+*** FLOP *** [6d 7c Ks]
+Main pot $0.43 | Rake $0.02
+Villain043 checks
+Villain091 bets $0.14
+Villain043 raises $0.63 to $0.63
+Villain091 folds
+Uncalled bet ($0.49) returned to Villain043
+Villain043 does not show
+*** SUMMARY ***
+Total pot $0.70 | Rake $0.03
+Board [6d 7c Ks]
+Seat 1: Villain076 folded on the Pre-Flop and did not bet
+Seat 2: Villain091 folded on the Flop
+Seat 3: Villain032 (button) folded on the Pre-Flop
+Seat 4: Villain057 (small blind) folded on the Pre-Flop
+Seat 5: Villain043 did not show and won $0.70
+Seat 6: Hero folded on the Pre-Flop and did not bet
+
+Hand #2800000392 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:10:10 UTC
+Pineville 6-max Seat #6 is the button
+Seat 1: Villain076 ($11.44)
+Seat 2: Villain091 ($10.00)
+Seat 3: Villain032 ($26.50)
+Seat 4: Villain057 ($15.78)
+Seat 5: Villain043 ($10.00)
+Seat 6: Hero ($14.91)
+Villain076 posts the small blind $0.05
+Villain091 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2d 3h]
+Villain032 raises $0.30 to $0.30
+Villain057 folds
+Villain043 folds
+Hero folds
+Villain076 calls $0.25
+Villain091 raises $1.40 to $1.50
+Villain032 folds
+Villain076 folds
+Uncalled bet ($1.20) returned to Villain091
+Villain091 does not show
+*** SUMMARY ***
+Total pot $0.90
+Seat 1: Villain076 (small blind) folded on the Pre-Flop
+Seat 2: Villain091 did not show and won $0.90
+Seat 3: Villain032 folded on the Pre-Flop and did not bet
+Seat 4: Villain057 folded on the Pre-Flop and did not bet
+Seat 5: Villain043 folded on the Pre-Flop and did not bet
+Seat 6: Hero (button) folded on the Pre-Flop
+
+Hand #2800000393 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:11:04 UTC
+Pineville 6-max Seat #1 is the button
+Seat 1: Villain076 ($11.14)
+Seat 2: Villain091 ($10.60)
+Seat 3: Villain032 ($26.20)
+Seat 4: Villain057 ($15.78)
+Seat 5: Villain043 ($10.00)
+Seat 6: Hero ($14.91)
+Villain091 posts the small blind $0.05
+Villain032 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5s 3s]
+Villain057 folds
+Villain043 folds
+Hero folds
+Villain076 raises $0.22 to $0.22
+Villain091 folds
+Villain032 raises $0.90 to $1.00
+Villain076 raises $1.66 to $1.88
+Villain032 folds
+Uncalled bet ($0.88) returned to Villain076
+Villain076 shows [Kh 7h]
+*** SUMMARY ***
+Total pot $2.05
+Seat 1: Villain076 (button) showed [Kh 7h] and won $2.05
+Seat 2: Villain091 (small blind) folded on the Pre-Flop
+Seat 3: Villain032 (big blind) folded on the Pre-Flop
+Seat 4: Villain057 folded on the Pre-Flop and did not bet
+Seat 5: Villain043 folded on the Pre-Flop and did not bet
+Seat 6: Hero folded on the Pre-Flop and did not bet
+
+Hand #2800000394 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:12:05 UTC
+Pineville 6-max Seat #2 is the button
+Seat 1: Villain076 ($12.19)
+Seat 2: Villain091 ($10.55)
+Seat 3: Villain032 ($25.20)
+Seat 4: Villain057 ($15.78)
+Seat 5: Villain043 ($10.00)
+Seat 6: Hero ($14.91)
+Villain032 posts the small blind $0.05
+Villain057 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Ac Kc]
+Villain043 raises $0.25 to $0.25
+Hero raises $0.90 to $0.90
+Villain076 folds
+Villain091 folds
+Villain032 folds
+Villain057 folds
+Villain043 calls $0.65
+*** FLOP *** [Td 9d 9c]
+Main pot $1.86 | Rake $0.09
+Villain043 checks
+Hero checks
+*** TURN *** [Td 9d 9c] [Ts]
+Main pot $1.86 | Rake $0.09
+Villain043 bets $0.64
+Hero calls $0.64
+*** RIVER *** [Td 9d 9c Ts] [Th]
+Main pot $3.07 | Rake $0.16
+Villain043 bets $8.46 and is all-in
+Hero calls $8.46
+*** SHOW DOWN ***
+Main pot $19.15 | Rake $1.00
+Villain043 shows [6d 7d] (a full house, Tens full of Nines [Ts Th Td 9d 9c])
+Hero shows [Ac Kc] (a full house, Tens full of Nines [Ts Th Td 9d 9c])
+Villain043 collected $9.58 from main pot
+Hero collected $9.57 from main pot
+*** SUMMARY ***
+Total pot $19.15 | Rake $0.76 | JP Fee $0.24
+Board [Td 9d 9c Ts Th]
+Seat 1: Villain076 folded on the Pre-Flop and did not bet
+Seat 2: Villain091 (button) folded on the Pre-Flop
+Seat 3: Villain032 (small blind) folded on the Pre-Flop
+Seat 4: Villain057 (big blind) folded on the Pre-Flop
+Seat 5: Villain043 showed [6d 7d] and won $9.58 with a full house, Tens full of Nines [Ts Th Td 9d 9c]
+Seat 6: Hero showed [Ac Kc] and won $9.57 with a full house, Tens full of Nines [Ts Th Td 9d 9c]
+
+Hand #2800000388 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:06:49 UTC
+Pineville 6-max Seat #2 is the button
+Seat 1: Villain076 ($10.00)
+Seat 2: Villain091 ($10.00)
+Seat 3: Villain032 ($26.55)
+Seat 4: Villain057 ($16.68)
+Seat 5: Villain043 ($10.37)
+Seat 6: Hero ($14.91)
+Villain032 posts the small blind $0.05
+Villain057 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5d Qh]
+Villain043 folds
+Hero folds
+Villain076 folds
+Villain091 raises $0.25 to $0.25
+Villain032 folds
+Villain057 folds
+Uncalled bet ($0.15) returned to Villain091
+Villain091 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Villain076 folded on the Pre-Flop and did not bet
+Seat 2: Villain091 did not show and won $0.25
+Seat 3: Villain032 (small blind) folded on the Pre-Flop
+Seat 4: Villain057 (big blind) folded on the Pre-Flop
+Seat 5: Villain043 folded on the Pre-Flop and did not bet
+Seat 6: Hero folded on the Pre-Flop and did not bet
+
+Hand #2800000387 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:06:01 UTC
+Pineville 6-max Seat #1 is the button
+Seat 1: Villain076 ($10.22)
+Seat 2: Villain091 ($10.00)
+Seat 3: Villain032 ($25.43)
+Seat 4: Villain057 ($16.68)
+Seat 5: Villain043 ($10.37)
+Seat 6: Hero ($14.91)
+Villain091 posts the small blind $0.05
+Villain032 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [9h 6d]
+Villain057 folds
+Villain043 folds
+Hero folds
+Villain076 raises $0.22 to $0.22
+Villain091 folds
+Villain032 raises $1.09 to $1.19
+Villain076 calls $0.97
+*** FLOP *** [Qd Qh 5s]
+Main pot $2.31 | Rake $0.12
+Villain032 bets $1.21
+Villain076 folds
+Uncalled bet ($1.21) returned to Villain032
+Villain032 does not show
+*** SUMMARY ***
+Total pot $2.31 | Rake $0.08 | JP Fee $0.04
+Board [Qd Qh 5s]
+Seat 1: Villain076 (button) folded on the Flop
+Seat 2: Villain091 (small blind) folded on the Pre-Flop
+Seat 3: Villain032 did not show and won $2.31
+Seat 4: Villain057 folded on the Pre-Flop and did not bet
+Seat 5: Villain043 folded on the Pre-Flop and did not bet
+Seat 6: Hero folded on the Pre-Flop and did not bet
+
+Hand #2800000395 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:13:06 UTC
+Pineville 6-max Seat #3 is the button
+Seat 1: Villain076 ($12.19)
+Seat 2: Villain091 ($10.55)
+Seat 3: Villain032 ($25.15)
+Seat 4: Villain057 ($15.68)
+Seat 5: Villain043 ($10.00)
+Seat 6: Hero ($14.48)
+Villain057 posts the small blind $0.05
+Villain043 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [7d 4c]
+Hero folds
+Villain076 raises $0.22 to $0.22
+Villain091 folds
+Villain032 raises $0.75 to $0.75
+Villain057 folds
+Villain043 folds
+Villain076 calls $0.53
+*** FLOP *** [3c Kh 2d]
+Main pot $1.57 | Rake $0.08
+Villain076 checks
+Villain032 bets $0.82
+Villain076 calls $0.82
+*** TURN *** [3c Kh 2d] [9h]
+Main pot $3.13 | Rake $0.16
+Villain076 checks
+Villain032 checks
+*** RIVER *** [3c Kh 2d 9h] [3h]
+Main pot $3.13 | Rake $0.16
+Villain076 bets $1.64
+Villain032 calls $1.64
+*** SHOW DOWN ***
+Main pot $6.25 | Rake $0.32
+Villain076 shows [Ac Jd] (a pair of Threes [3h 3c Ac Kh Jd])
+Villain032 shows [Tc Ts] (two pair, Tens and Threes [Ts Tc 3h 3c Kh])
+Villain032 collected $6.25 from main pot
+*** SUMMARY ***
+Total pot $6.25 | Rake $0.22 | JP Fee $0.10
+Board [3c Kh 2d 9h 3h]
+Seat 1: Villain076 showed [Ac Jd] and lost with a pair of Threes [3h 3c Ac Kh Jd]
+Seat 2: Villain091 folded on the Pre-Flop and did not bet
+Seat 3: Villain032 (button) showed [Tc Ts] and won $6.25 with two pair, Tens and Threes [Ts Tc 3h 3c Kh]
+Seat 4: Villain057 (small blind) folded on the Pre-Flop
+Seat 5: Villain043 (big blind) folded on the Pre-Flop
+Seat 6: Hero folded on the Pre-Flop and did not bet
+
+Hand #2800000385 - Holdem (No Limit) - $0.05/$0.10 - 2026/12/02 22:03:43 UTC
+Pineville 6-max Seat #5 is the button
+Seat 1: Villain076 ($10.57)
+Seat 2: Villain091 ($10.00)
+Seat 3: Villain032 ($31.11)
+Seat 4: Villain057 ($16.68)
+Seat 5: Villain043 ($10.37)
+Seat 6: Hero ($9.54)
+Hero posts the small blind $0.05
+Villain076 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qc Kc]
+Villain091 folds
+Villain032 raises $0.30 to $0.30
+Villain057 folds
+Villain043 folds
+Hero calls $0.25
+Villain076 calls $0.20
+*** FLOP *** [Qh Ah 2c]
+Main pot $0.86 | Rake $0.04
+Hero bets $0.45
+Villain076 folds
+Villain032 calls $0.45
+*** TURN *** [Qh Ah 2c] [Qs]
+Main pot $1.71 | Rake $0.09
+Hero bets $1.35
+Villain032 calls $1.35
+*** RIVER *** [Qh Ah 2c Qs] [Js]
+Main pot $4.28 | Rake $0.22
+Hero bets $4.50
+Villain032 calls $4.50
+*** SHOW DOWN ***
+Main pot $12.83 | Rake $0.67
+Villain032 shows [Qd 9d] (three of a kind, Set of Queens [Qs Qh Qd Ah Js])
+Hero shows [Qc Kc] (three of a kind, Set of Queens [Qs Qh Qc Ah Kc])
+Hero collected $12.83 from main pot
+*** SUMMARY ***
+Total pot $12.83 | Rake $0.45 | JP Fee $0.22
+Board [Qh Ah 2c Qs Js]
+Seat 1: Villain076 (big blind) folded on the Flop
+Seat 2: Villain091 folded on the Pre-Flop and did not bet
+Seat 3: Villain032 showed [Qd 9d] and lost with three of a kind, Set of Queens [Qs Qh Qd Ah Js]
+Seat 4: Villain057 folded on the Pre-Flop and did not bet
+Seat 5: Villain043 (button) folded on the Pre-Flop
+Seat 6: Hero (small blind) showed [Qc Kc] and won $12.83 with three of a kind, Set of Queens [Qs Qh Qc Ah Kc] with the kicker King
+

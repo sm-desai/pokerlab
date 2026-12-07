@@ -1,0 +1,1410 @@
+Hand #2800000169 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:53:31 UTC
+Wheat Ridge 9-max Seat #2 is the button
+Seat 1: Villain059 ($10.77)
+Seat 2: Villain028 ($9.70)
+Seat 3: Hero ($9.90)
+Seat 4: Villain081 ($8.86)
+Seat 5: Villain029 ($11.24)
+Seat 6: Villain003 ($11.42)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.23)
+Seat 9: Villain083 ($16.89)
+Hero posts the small blind $0.05
+Villain081 sits out
+Villain029 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jc 7s]
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Villain028 folds
+Hero calls $0.05
+Villain029 checks
+*** FLOP *** [Kh 2s 2h]
+Main pot $0.19 | Rake $0.01
+Hero checks
+Villain029 checks
+*** TURN *** [Kh 2s 2h] [3c]
+Main pot $0.19 | Rake $0.01
+Hero checks
+Villain029 checks
+*** RIVER *** [Kh 2s 2h 3c] [5s]
+Main pot $0.19 | Rake $0.01
+Hero checks
+Villain029 bets $1.43
+Hero folds
+Uncalled bet ($1.43) returned to Villain029
+Villain029 does not show
+*** SUMMARY ***
+Total pot $0.19 | Rake $0.01
+Board [Kh 2s 2h 3c 5s]
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 (button) folded on the Pre-Flop
+Seat 3: Hero (small blind) folded on the River
+Seat 5: Villain029 did not show and won $0.19
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000170 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:54:30 UTC
+Wheat Ridge 9-max Seat #3 is the button
+Seat 1: Villain059 ($10.77)
+Seat 2: Villain028 ($9.70)
+Seat 3: Hero ($9.80)
+Seat 4: Villain004 will be allowed to play after the button
+Seat 5: Villain029 ($11.33)
+Seat 6: Villain003 ($11.42)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.23)
+Seat 9: Villain083 ($16.89)
+Villain029 posts the small blind $0.05
+Villain003 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [6d 4h]
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Villain028 folds
+Hero folds
+Villain029 folds
+Villain003 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero (button) folded on the Pre-Flop
+Seat 5: Villain029 (small blind) folded on the Pre-Flop
+Seat 6: Villain003 did not show and won $0.15
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000172 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:55:44 UTC
+Wheat Ridge 9-max Seat #6 is the button
+Seat 1: Villain059 ($10.77)
+Seat 2: Villain028 ($9.95)
+Seat 3: Hero ($9.80)
+Seat 4: Villain004 ($9.90)
+Seat 5: Villain029 ($11.28)
+Seat 6: Villain003 ($11.42)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.23)
+Seat 9: Villain083 ($16.89)
+Villain019 posts the small blind $0.05
+Villain050 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [3h 8s]
+Villain083 raises $0.25 to $0.25
+Villain059 folds
+Villain028 folds
+Hero folds
+Villain004 folds
+Villain029 folds
+Villain003 folds
+Villain019 folds
+Villain050 calls $0.15
+*** FLOP *** [5s Tc 4d]
+Main pot $0.53 | Rake $0.02
+Villain050 checks
+Villain083 bets $0.27
+Villain050 folds
+Uncalled bet ($0.27) returned to Villain083
+Villain083 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Board [5s Tc 4d]
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 (button) folded on the Pre-Flop
+Seat 7: Villain019 (small blind) folded on the Pre-Flop
+Seat 8: Villain050 (big blind) folded on the Flop
+Seat 9: Villain083 did not show and won $0.53
+
+Hand #2800000173 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:56:53 UTC
+Wheat Ridge 9-max Seat #7 is the button
+Seat 1: Villain059 ($10.77)
+Seat 2: Villain028 ($9.95)
+Seat 3: Hero ($9.80)
+Seat 4: Villain004 ($9.90)
+Seat 5: Villain029 ($11.28)
+Seat 6: Villain003 ($11.42)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.98)
+Seat 9: Villain083 ($17.17)
+Villain050 posts the small blind $0.05
+Villain083 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [7s Ad]
+Villain059 raises $0.35 to $0.35
+Villain028 folds
+Hero calls $0.35
+Villain004 folds
+Villain029 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+*** FLOP *** [5s Js 3c]
+Main pot $0.81 | Rake $0.04
+Villain059 checks
+Hero checks
+*** TURN *** [5s Js 3c] [Kh]
+Main pot $0.81 | Rake $0.04
+Villain059 bets $0.42
+Hero folds
+Uncalled bet ($0.42) returned to Villain059
+Villain059 does not show
+*** SUMMARY ***
+Total pot $0.81 | Rake $0.04
+Board [5s Js 3c Kh]
+Seat 1: Villain059 did not show and won $0.81
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero folded on the Turn
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 (button) folded on the Pre-Flop
+Seat 8: Villain050 (small blind) folded on the Pre-Flop
+Seat 9: Villain083 (big blind) folded on the Pre-Flop
+
+Hand #2800000171 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:55:02 UTC
+Wheat Ridge 9-max Seat #5 is the button
+Seat 1: Villain059 ($10.77)
+Seat 2: Villain028 ($9.70)
+Seat 3: Hero ($9.80)
+Seat 4: Villain004 ($10.00)
+Seat 5: Villain029 ($11.28)
+Seat 6: Villain003 ($11.47)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.23)
+Seat 9: Villain083 ($16.89)
+Villain003 posts the small blind $0.05
+Villain019 posts the big blind $0.10
+Villain004 posts $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qc 7d]
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Villain028 raises $0.45 to $0.45
+Hero folds
+Villain004 folds
+Villain029 folds
+Villain003 folds
+Villain019 folds
+Uncalled bet ($0.35) returned to Villain028
+Villain028 does not show
+*** SUMMARY ***
+Total pot $0.35
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 did not show and won $0.35
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 (button) folded on the Pre-Flop
+Seat 6: Villain003 (small blind) folded on the Pre-Flop
+Seat 7: Villain019 (big blind) folded on the Pre-Flop
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000176 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:58:50 UTC
+Wheat Ridge 9-max Seat #1 is the button
+Seat 1: Villain059 ($11.08)
+Seat 2: Villain028 ($10.00)
+Seat 3: Hero ($9.17)
+Seat 4: Villain004 ($11.05)
+Seat 5: Villain029 ($10.46)
+Seat 6: Villain003 ($11.42)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.93) is sitting out
+Seat 9: Villain083 ($17.02) is sitting out
+Villain028 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5c Ks]
+Villain004 folds
+Villain029 folds
+Villain003 raises $0.24 to $0.24
+Villain019 folds
+Villain059 folds
+Villain028 calls $0.19
+Hero calls $0.14
+*** FLOP *** [Jc 4h 6h]
+Main pot $0.69 | Rake $0.03
+Villain028 bets $0.54
+Hero folds
+Villain003 folds
+Uncalled bet ($0.54) returned to Villain028
+Villain028 does not show
+*** SUMMARY ***
+Total pot $0.69 | Rake $0.03
+Board [Jc 4h 6h]
+Seat 1: Villain059 (button) folded on the Pre-Flop
+Seat 2: Villain028 did not show and won $0.69
+Seat 3: Hero (big blind) folded on the Flop
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Flop
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+
+Hand #2800000178 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:00:40 UTC
+Wheat Ridge 9-max Seat #3 is the button
+Seat 1: Villain059 ($11.08)
+Seat 2: Villain028 ($10.45)
+Seat 3: Hero ($9.13)
+Seat 4: Villain004 ($10.95)
+Seat 5: Villain029 ($10.36)
+Seat 6: Villain003 ($11.18)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.93) is sitting out
+Seat 9: Villain083 ($17.02)
+Villain004 posts the small blind $0.05
+Villain029 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [6d Ah]
+Villain003 folds
+Villain019 folds
+Villain083 folds
+Villain059 folds
+Villain028 folds
+Hero raises $0.28 to $0.28
+Villain004 folds
+Villain029 raises $0.36 to $0.46
+Hero calls $0.18
+*** FLOP *** [7c 3c 5c]
+Main pot $0.93 | Rake $0.04
+Villain029 checks
+Hero bets $0.48
+Villain029 raises $0.96 to $0.96
+Hero calls $0.48
+*** TURN *** [7c 3c 5c] [Jd]
+Main pot $2.75 | Rake $0.14
+Villain029 bets $0.77
+Hero folds
+Uncalled bet ($0.77) returned to Villain029
+Villain029 does not show
+*** SUMMARY ***
+Total pot $2.75 | Rake $0.10 | JP Fee $0.04
+Board [7c 3c 5c Jd]
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero (button) folded on the Turn
+Seat 4: Villain004 (small blind) folded on the Pre-Flop
+Seat 5: Villain029 did not show and won $2.75
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000177 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:59:35 UTC
+Wheat Ridge 9-max Seat #2 is the button
+Seat 1: Villain059 ($11.08)
+Seat 2: Villain028 ($10.45)
+Seat 3: Hero ($8.93)
+Seat 4: Villain004 ($11.05)
+Seat 5: Villain029 ($10.46)
+Seat 6: Villain003 ($11.18)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.93) is sitting out
+Seat 9: Villain083 ($17.02) is sitting out
+Hero posts the small blind $0.05
+Villain004 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qd Qs]
+Villain029 calls $0.10
+Villain003 folds
+Villain019 folds
+Villain059 folds
+Villain028 folds
+Hero raises $0.35 to $0.40
+Villain004 folds
+Villain029 folds
+Uncalled bet ($0.30) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.30
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 (button) folded on the Pre-Flop
+Seat 3: Hero did not show and won $0.30
+Seat 4: Villain004 (big blind) folded on the Pre-Flop
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+
+Hand #2800000179 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:01:35 UTC
+Wheat Ridge 9-max Seat #4 is the button
+Seat 1: Villain059 ($11.08)
+Seat 2: Villain028 ($10.45)
+Seat 3: Hero ($7.71)
+Seat 4: Villain004 ($10.90)
+Seat 5: Villain029 ($11.69)
+Seat 6: Villain003 ($11.18)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.93) is sitting out
+Seat 9: Villain083 ($17.02)
+Villain029 posts the small blind $0.05
+Villain003 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qd Js]
+Villain019 folds
+Villain083 folds
+Villain059 folds
+Villain028 folds
+Hero raises $0.35 to $0.35
+Villain004 calls $0.35
+Villain029 folds
+Villain003 calls $0.25
+*** FLOP *** [As 9s Ks]
+Main pot $1.05 | Rake $0.05
+Villain003 checks
+Hero bets $0.55
+Villain004 folds
+Villain003 folds
+Uncalled bet ($0.55) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $1.05 | Rake $0.05
+Board [As 9s Ks]
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero did not show and won $1.05
+Seat 4: Villain004 (button) folded on the Flop
+Seat 5: Villain029 (small blind) folded on the Pre-Flop
+Seat 6: Villain003 (big blind) folded on the Flop
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000168 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:52:56 UTC
+Wheat Ridge 9-max Seat #1 is the button
+Seat 1: Villain059 ($10.62)
+Seat 2: Villain028 ($9.75)
+Seat 3: Hero ($10.00)
+Seat 4: Villain081 ($8.86)
+Seat 5: Villain029 ($11.24)
+Seat 6: Villain003 ($11.42)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.23)
+Seat 9: Villain083 ($16.89)
+Villain028 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2s 8c]
+Villain081 folds
+Villain029 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 raises $0.25 to $0.25
+Villain028 folds
+Hero folds
+Uncalled bet ($0.15) returned to Villain059
+Villain059 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Villain059 did not show and won $0.25
+Seat 2: Villain028 (small blind) folded on the Pre-Flop
+Seat 3: Hero (big blind) folded on the Pre-Flop
+Seat 4: Villain081 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000180 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:02:04 UTC
+Wheat Ridge 9-max Seat #5 is the button
+Seat 1: Villain059 ($11.08)
+Seat 2: Villain028 ($10.45)
+Seat 3: Hero ($8.41)
+Seat 4: Villain004 ($10.55)
+Seat 5: Villain029 ($11.64)
+Seat 6: Villain003 ($10.83)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.93) is sitting out
+Seat 9: Villain083 ($17.02)
+Villain003 posts the small blind $0.05
+Villain019 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Jh Ac]
+Villain083 folds
+Villain059 folds
+Villain028 folds
+Hero raises $0.35 to $0.35
+Villain004 folds
+Villain029 folds
+Villain003 folds
+Villain019 folds
+Uncalled bet ($0.25) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero did not show and won $0.25
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 (button) folded on the Pre-Flop
+Seat 6: Villain003 (small blind) folded on the Pre-Flop
+Seat 7: Villain019 (big blind) folded on the Pre-Flop
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000182 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:03:11 UTC
+Wheat Ridge 9-max Seat #7 is the button
+Seat 1: Villain059 ($11.08)
+Seat 2: Villain028 ($10.60)
+Seat 3: Hero ($8.56)
+Seat 4: Villain004 ($10.55)
+Seat 5: Villain029 ($11.64)
+Seat 6: Villain003 ($10.78)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.83)
+Seat 9: Villain083 ($17.02)
+Villain050 posts the small blind $0.05
+Villain083 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [3h Kh]
+Villain059 folds
+Villain028 folds
+Hero raises $0.20 to $0.20
+Villain004 folds
+Villain029 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 calls $0.10
+*** FLOP *** [5s 9s 8s]
+Main pot $0.43 | Rake $0.02
+Villain083 checks
+Hero bets $0.10
+Villain083 calls $0.10
+*** TURN *** [5s 9s 8s] [3d]
+Main pot $0.62 | Rake $0.03
+Villain083 checks
+Hero bets $0.48
+Villain083 folds
+Uncalled bet ($0.48) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.62 | Rake $0.03
+Board [5s 9s 8s 3d]
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero did not show and won $0.62
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 (button) folded on the Pre-Flop
+Seat 8: Villain050 (small blind) folded on the Pre-Flop
+Seat 9: Villain083 (big blind) folded on the Turn
+
+Hand #2800000183 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:04:07 UTC
+Wheat Ridge 9-max Seat #8 is the button
+Seat 1: Villain059 ($11.08)
+Seat 2: Villain028 ($10.60)
+Seat 3: Hero ($8.88)
+Seat 4: Villain004 ($10.55)
+Seat 5: Villain029 ($11.64)
+Seat 6: Villain003 ($10.78)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.78)
+Seat 9: Villain083 ($16.72)
+Villain083 posts the small blind $0.05
+Villain059 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [4s Qc]
+Villain028 folds
+Hero folds
+Villain004 folds
+Villain029 folds
+Villain003 raises $0.24 to $0.24
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Uncalled bet ($0.14) returned to Villain003
+Villain003 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Villain059 (big blind) folded on the Pre-Flop
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 did not show and won $0.25
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 (button) folded on the Pre-Flop
+Seat 9: Villain083 (small blind) folded on the Pre-Flop
+
+Hand #2800000181 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:02:32 UTC
+Wheat Ridge 9-max Seat #6 is the button
+Seat 1: Villain059 ($11.08)
+Seat 2: Villain028 ($10.45)
+Seat 3: Hero ($8.56)
+Seat 4: Villain004 ($10.55)
+Seat 5: Villain029 ($11.64)
+Seat 6: Villain003 ($10.78)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.93)
+Seat 9: Villain083 ($17.02)
+Villain019 posts the small blind $0.05
+Villain050 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [8c 5h]
+Villain083 folds
+Villain059 folds
+Villain028 raises $0.25 to $0.25
+Hero folds
+Villain004 folds
+Villain029 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Uncalled bet ($0.15) returned to Villain028
+Villain028 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 2: Villain028 did not show and won $0.25
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 (button) folded on the Pre-Flop
+Seat 7: Villain019 (small blind) folded on the Pre-Flop
+Seat 8: Villain050 (big blind) folded on the Pre-Flop
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000184 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:04:34 UTC
+Wheat Ridge 9-max Seat #9 is the button
+Seat 1: Villain059 ($10.98)
+Seat 2: Villain028 ($10.60)
+Seat 3: Hero ($8.88)
+Seat 4: Villain004 ($10.55)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.93)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.78)
+Seat 9: Villain083 ($16.67)
+Villain059 posts the small blind $0.05
+Villain028 sits out
+Hero posts the big blind $0.10
+Villain055 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [8h Tc]
+Villain004 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Villain059 (small blind) folded on the Pre-Flop
+Seat 3: Hero did not show and won $0.15
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 (button) folded on the Pre-Flop
+
+Hand #2800000174 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:57:35 UTC
+Wheat Ridge 9-max Seat #8 is the button
+Seat 1: Villain059 ($11.23)
+Seat 2: Villain028 ($9.95)
+Seat 3: Hero ($9.45)
+Seat 4: Villain004 ($9.90)
+Seat 5: Villain029 ($11.28)
+Seat 6: Villain003 ($11.42)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.93)
+Seat 9: Villain083 ($17.07)
+Villain083 posts the small blind $0.05
+Villain059 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2s Ah]
+Villain028 folds
+Hero raises $0.28 to $0.28
+Villain004 raises $0.82 to $0.82
+Villain029 calls $0.82
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero folds
+*** FLOP *** [Qh 8s 7h]
+Main pot $1.97 | Rake $0.10
+Villain004 bets $0.98
+Villain029 folds
+Uncalled bet ($0.98) returned to Villain004
+Villain004 does not show
+*** SUMMARY ***
+Total pot $1.97 | Rake $0.08 | JP Fee $0.02
+Board [Qh 8s 7h]
+Seat 1: Villain059 (big blind) folded on the Pre-Flop
+Seat 2: Villain028 folded on the Pre-Flop and did not bet
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 did not show and won $1.97
+Seat 5: Villain029 folded on the Flop
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 (button) folded on the Pre-Flop
+Seat 9: Villain083 (small blind) folded on the Pre-Flop
+
+Hand #2800000185 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:04:49 UTC
+Wheat Ridge 9-max Seat #1 is the button
+Seat 1: Villain059 ($10.93)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($8.93)
+Seat 4: Villain004 ($10.55)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.93)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.78)
+Seat 9: Villain083 ($16.67)
+Hero posts the small blind $0.05
+Villain004 posts the big blind $0.10
+Villain055 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [2d 5d]
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 raises $0.25 to $0.25
+Hero calls $0.20
+Villain004 folds
+*** FLOP *** [Ts Jd Qs]
+Main pot $0.57 | Rake $0.03
+Hero checks
+Villain059 bets $0.30
+Hero folds
+Uncalled bet ($0.30) returned to Villain059
+Villain059 does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [Ts Jd Qs]
+Seat 1: Villain059 did not show and won $0.57
+Seat 3: Hero (small blind) folded on the Flop
+Seat 4: Villain004 (big blind) folded on the Pre-Flop
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000186 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:05:23 UTC
+Wheat Ridge 9-max Seat #3 is the button
+Seat 1: Villain059 ($11.25)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($8.68)
+Seat 4: Villain004 ($10.45)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.93)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.78)
+Seat 9: Villain083 ($16.67)
+Villain004 posts the small blind $0.05
+Villain055 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [5c Ks]
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero folds
+Villain004 folds
+Villain055 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero (button) folded on the Pre-Flop
+Seat 4: Villain004 (small blind) folded on the Pre-Flop
+Seat 5: Villain055 did not show and won $0.15
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000187 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:05:50 UTC
+Wheat Ridge 9-max Seat #4 is the button
+Seat 1: Villain059 ($11.25)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($8.68)
+Seat 4: Villain004 ($10.40)
+Seat 5: Villain055 ($10.05)
+Seat 6: Villain003 ($10.93)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.78)
+Seat 9: Villain083 ($16.67)
+Villain055 posts the small blind $0.05
+Villain003 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [9d 9s]
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero raises $0.35 to $0.35
+Villain004 folds
+Villain055 folds
+Villain003 folds
+Uncalled bet ($0.25) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero did not show and won $0.25
+Seat 4: Villain004 (button) folded on the Pre-Flop
+Seat 5: Villain055 (small blind) folded on the Pre-Flop
+Seat 6: Villain003 (big blind) folded on the Pre-Flop
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000188 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:06:17 UTC
+Wheat Ridge 9-max Seat #5 is the button
+Seat 1: Villain059 ($11.25)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($8.83)
+Seat 4: Villain004 ($10.40)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.83)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.78)
+Seat 9: Villain083 ($16.67)
+Villain003 posts the small blind $0.05
+Villain019 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [2c 6d]
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero folds
+Villain004 folds
+Villain055 raises $0.30 to $0.30
+Villain003 folds
+Villain019 folds
+Uncalled bet ($0.20) returned to Villain055
+Villain055 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain055 did not show and won $0.25
+Seat 6: Villain003 (small blind) folded on the Pre-Flop
+Seat 7: Villain019 (big blind) folded on the Pre-Flop
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000191 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:08:04 UTC
+Wheat Ridge 9-max Seat #8 is the button
+Seat 1: Villain059 ($11.25)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($8.01)
+Seat 4: Villain004 ($11.29)
+Seat 5: Villain055 ($10.15)
+Seat 6: Villain003 ($10.78)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.63)
+Seat 9: Villain083 ($16.72)
+Villain083 posts the small blind $0.05
+Villain059 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [7s 3h]
+Hero folds
+Villain004 folds
+Villain055 folds
+Villain003 raises $0.24 to $0.24
+Villain019 folds
+Villain050 calls $0.24
+Villain083 folds
+Villain059 folds
+*** FLOP *** [9d 8c 6h]
+Main pot $0.60 | Rake $0.03
+Villain003 checks
+Villain050 bets $0.15
+Villain003 calls $0.15
+*** TURN *** [9d 8c 6h] [8d]
+Main pot $0.89 | Rake $0.04
+Villain003 checks
+Villain050 bets $0.46
+Villain003 folds
+Uncalled bet ($0.46) returned to Villain050
+Villain050 does not show
+*** SUMMARY ***
+Total pot $0.89 | Rake $0.04
+Board [9d 8c 6h 8d]
+Seat 1: Villain059 (big blind) folded on the Pre-Flop
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Turn
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 did not show and won $0.89
+Seat 9: Villain083 (small blind) folded on the Pre-Flop
+
+Hand #2800000192 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:08:51 UTC
+Wheat Ridge 9-max Seat #9 is the button
+Seat 1: Villain059 ($11.15)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($8.01)
+Seat 4: Villain004 ($11.29)
+Seat 5: Villain055 ($10.15)
+Seat 6: Villain003 ($10.39)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.13)
+Seat 9: Villain083 ($16.67)
+Villain059 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Kh 9s]
+Villain004 raises $0.22 to $0.22
+Villain055 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero calls $0.12
+*** FLOP *** [Ac 2h Qc]
+Main pot $0.47 | Rake $0.02
+Hero checks
+Villain004 checks
+*** TURN *** [Ac 2h Qc] [Tc]
+Main pot $0.47 | Rake $0.02
+Hero checks
+Villain004 bets $0.23
+Hero calls $0.23
+*** RIVER *** [Ac 2h Qc Tc] [Ks]
+Main pot $0.91 | Rake $0.04
+Hero checks
+Villain004 bets $0.91
+Hero folds
+Uncalled bet ($0.91) returned to Villain004
+Villain004 does not show
+*** SUMMARY ***
+Total pot $0.91 | Rake $0.04
+Board [Ac 2h Qc Tc Ks]
+Seat 1: Villain059 (small blind) folded on the Pre-Flop
+Seat 3: Hero (big blind) folded on the River
+Seat 4: Villain004 did not show and won $0.91
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 (button) folded on the Pre-Flop
+
+Hand #2800000193 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:09:43 UTC
+Wheat Ridge 9-max Seat #1 is the button
+Seat 1: Villain059 ($11.10)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($7.56)
+Seat 4: Villain004 ($11.75)
+Seat 5: Villain055 ($10.15)
+Seat 6: Villain003 ($10.39)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.13)
+Seat 9: Villain083 ($16.67)
+Hero posts the small blind $0.05
+Villain004 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [9d 2h]
+Villain055 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 raises $0.25 to $0.25
+Hero folds
+Villain004 calls $0.15
+*** FLOP *** [Qc Jh 2s]
+Main pot $0.53 | Rake $0.02
+Villain004 checks
+Villain059 checks
+*** TURN *** [Qc Jh 2s] [3d]
+Main pot $0.53 | Rake $0.02
+Villain004 checks
+Villain059 bets $0.27
+Villain004 calls $0.27
+*** RIVER *** [Qc Jh 2s 3d] [8c]
+Main pot $1.04 | Rake $0.05
+Villain004 checks
+Villain059 bets $0.27
+Villain004 folds
+Uncalled bet ($0.27) returned to Villain059
+Villain059 does not show
+*** SUMMARY ***
+Total pot $1.04 | Rake $0.05
+Board [Qc Jh 2s 3d 8c]
+Seat 1: Villain059 did not show and won $1.04
+Seat 3: Hero (small blind) folded on the Pre-Flop
+Seat 4: Villain004 (big blind) folded on the River
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000194 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:10:39 UTC
+Wheat Ridge 9-max Seat #3 is the button
+Seat 1: Villain059 ($11.62)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($7.51)
+Seat 4: Villain004 ($11.23)
+Seat 5: Villain055 ($10.15)
+Seat 6: Villain003 ($10.39)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.13)
+Seat 9: Villain083 ($16.67)
+Villain004 posts the small blind $0.05
+Villain055 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [7c Ad]
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero raises $0.35 to $0.35
+Villain004 calls $0.30
+Villain055 calls $0.25
+*** FLOP *** [Jc 9c Jd]
+Main pot $1.00 | Rake $0.05
+Villain004 checks
+Villain055 checks
+Hero checks
+*** TURN *** [Jc 9c Jd] [8h]
+Main pot $1.00 | Rake $0.05
+Villain004 bets $0.50
+Villain055 calls $0.50
+Hero calls $0.50
+*** RIVER *** [Jc 9c Jd 8h] [Ks]
+Main pot $2.43 | Rake $0.12
+Villain004 bets $1.21
+Villain055 folds
+Hero folds
+Uncalled bet ($1.21) returned to Villain004
+Villain004 does not show
+*** SUMMARY ***
+Total pot $2.43 | Rake $0.08 | JP Fee $0.04
+Board [Jc 9c Jd 8h Ks]
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero (button) folded on the River
+Seat 4: Villain004 did not show and won $2.43
+Seat 5: Villain055 (big blind) folded on the River
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000196 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:12:31 UTC
+Wheat Ridge 9-max Seat #5 is the button
+Seat 1: Villain059 ($11.62)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($7.62)
+Seat 4: Villain004 ($12.81)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.29)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.13)
+Seat 9: Villain083 ($15.77)
+Villain003 posts the small blind $0.05
+Villain019 sits out
+Villain050 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [6s As]
+Villain083 folds
+Villain059 folds
+Hero raises $0.28 to $0.28
+Villain004 folds
+Villain055 folds
+Villain003 folds
+Villain050 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero did not show and won $0.25
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain055 (button) folded on the Pre-Flop
+Seat 6: Villain003 (small blind) folded on the Pre-Flop
+Seat 8: Villain050 (big blind) folded on the Pre-Flop
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000198 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:13:13 UTC
+Wheat Ridge 9-max Seat #8 is the button
+Seat 1: Villain059 ($11.62)
+Seat 3: Hero ($7.77)
+Seat 4: Villain004 ($12.81)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.24)
+Seat 8: Villain050 ($12.98)
+Seat 9: Villain083 ($15.82)
+Villain083 posts the small blind $0.05
+Villain059 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [4h 4s]
+Hero raises $0.35 to $0.35
+Villain004 calls $0.35
+Villain055 folds
+Villain003 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+*** FLOP *** [As 9h 8d]
+Main pot $0.81 | Rake $0.04
+Hero checks
+Villain004 checks
+*** TURN *** [As 9h 8d] [7s]
+Main pot $0.81 | Rake $0.04
+Hero bets $0.42
+Villain004 calls $0.42
+*** RIVER *** [As 9h 8d 7s] [Kh]
+Main pot $1.61 | Rake $0.08
+Hero checks
+Villain004 bets $0.80
+Hero calls $0.80
+*** SHOW DOWN ***
+Main pot $3.13 | Rake $0.16
+Hero shows [4h 4s] (a pair of Fours [4s 4h As Kh 9h])
+Villain004 shows [Jh Qs] (a high card, Ace high [As Kh Qs Jh 9h])
+Hero collected $3.13 from main pot
+*** SUMMARY ***
+Total pot $3.13 | Rake $0.12 | JP Fee $0.04
+Board [As 9h 8d 7s Kh]
+Seat 1: Villain059 (big blind) folded on the Pre-Flop
+Seat 3: Hero showed [4h 4s] and won $3.13 with a pair of Fours [4s 4h As Kh 9h]
+Seat 4: Villain004 showed [Jh Qs] and lost with a high card, Ace high [As Kh Qs Jh 9h]
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 (button) folded on the Pre-Flop
+Seat 9: Villain083 (small blind) folded on the Pre-Flop
+
+Hand #2800000199 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:13:52 UTC
+Wheat Ridge 9-max Seat #9 is the button
+Seat 1: Villain059 ($11.52)
+Seat 3: Hero ($9.33)
+Seat 4: Villain004 ($11.24)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.24)
+Seat 8: Villain050 ($12.98)
+Seat 9: Villain083 ($15.77)
+Villain059 posts the small blind $0.05
+Hero posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Kc 5d]
+Villain004 folds
+Villain055 folds
+Villain003 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Villain059 (small blind) folded on the Pre-Flop
+Seat 3: Hero did not show and won $0.15
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 (button) folded on the Pre-Flop
+
+Hand #2800000200 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:14:05 UTC
+Wheat Ridge 9-max Seat #1 is the button
+Seat 1: Villain059 ($11.47)
+Seat 3: Hero ($9.38)
+Seat 4: Villain004 ($11.24)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.24)
+Seat 7: Villain081 ($10.00)
+Seat 8: Villain050 ($12.98)
+Seat 9: Villain083 ($15.77)
+Hero posts the small blind $0.05
+Villain004 posts the big blind $0.10
+Villain081 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [Ts Jh]
+Villain055 folds
+Villain003 folds
+Villain050 folds
+Villain083 folds
+Villain059 folds
+Hero raises $0.15 to $0.20
+Villain004 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.20
+Seat 1: Villain059 (button) folded on the Pre-Flop
+Seat 3: Hero did not show and won $0.20
+Seat 4: Villain004 (big blind) folded on the Pre-Flop
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000201 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:14:27 UTC
+Wheat Ridge 9-max Seat #3 is the button
+Seat 1: Villain059 ($11.47) is sitting out
+Seat 2: Villain075 ($10.00)
+Seat 3: Hero ($9.48)
+Seat 4: Villain004 ($11.14)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.24)
+Seat 7: Villain081 ($10.00)
+Seat 8: Villain050 ($12.98)
+Seat 9: Villain083 ($15.77)
+Villain004 posts the small blind $0.05
+Villain055 posts the big blind $0.10
+Villain081 waits for big blind
+Villain075 posts $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Kd Kh]
+Villain003 folds
+Villain050 folds
+Villain083 folds
+Villain075 checks
+Hero raises $0.45 to $0.45
+Villain004 folds
+Villain055 folds
+Villain075 folds
+Uncalled bet ($0.35) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.35
+Seat 2: Villain075 folded on the Pre-Flop and did not bet
+Seat 3: Hero did not show and won $0.35
+Seat 4: Villain004 (small blind) folded on the Pre-Flop
+Seat 5: Villain055 (big blind) folded on the Pre-Flop
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000202 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:14:51 UTC
+Wheat Ridge 9-max Seat #4 is the button
+Seat 1: Villain059 ($11.47) is sitting out
+Seat 2: Villain075 ($9.90)
+Seat 3: Hero ($9.73)
+Seat 4: Villain004 ($11.09)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.24)
+Seat 7: Villain081 ($10.00)
+Seat 8: Villain050 ($12.98)
+Seat 9: Villain083 ($15.77)
+Villain055 posts the small blind $0.05
+Villain003 posts the big blind $0.10
+Villain081 waits for big blind
+*** HOLE CARDS ***
+Dealt to Hero [6d Jd]
+Villain050 folds
+Villain083 folds
+Villain075 raises $0.25 to $0.25
+Hero folds
+Villain004 folds
+Villain055 folds
+Villain003 folds
+Uncalled bet ($0.15) returned to Villain075
+Villain075 does not show
+*** SUMMARY ***
+Total pot $0.25
+Seat 2: Villain075 did not show and won $0.25
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 (button) folded on the Pre-Flop
+Seat 5: Villain055 (small blind) folded on the Pre-Flop
+Seat 6: Villain003 (big blind) folded on the Pre-Flop
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000195 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:11:38 UTC
+Wheat Ridge 9-max Seat #4 is the button
+Seat 1: Villain059 ($11.62)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($6.66)
+Seat 4: Villain004 ($12.81)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.39)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($13.13)
+Seat 9: Villain083 ($16.67)
+Villain055 posts the small blind $0.05
+Villain003 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [Qh Qd]
+Villain019 folds
+Villain050 folds
+Villain083 raises $0.25 to $0.25
+Villain059 folds
+Hero raises $0.90 to $0.90
+Villain004 folds
+Villain055 folds
+Villain003 folds
+Villain083 calls $0.65
+*** FLOP *** [7s Kc 2s]
+Main pot $1.86 | Rake $0.09
+Villain083 checks
+Hero bets $1.46
+Villain083 folds
+Uncalled bet ($1.46) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $1.86 | Rake $0.07 | JP Fee $0.02
+Board [7s Kc 2s]
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero did not show and won $1.86
+Seat 4: Villain004 (button) folded on the Pre-Flop
+Seat 5: Villain055 (small blind) folded on the Pre-Flop
+Seat 6: Villain003 (big blind) folded on the Pre-Flop
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 8: Villain050 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 folded on the Flop
+
+Hand #2800000197 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:12:53 UTC
+Wheat Ridge 9-max Seat #6 is the button
+Seat 1: Villain059 ($11.62)
+Seat 3: Hero ($7.77)
+Seat 4: Villain004 ($12.81)
+Seat 5: Villain055 ($10.00)
+Seat 6: Villain003 ($10.24)
+Seat 8: Villain050 ($13.03)
+Seat 9: Villain083 ($15.77)
+Villain050 posts the small blind $0.05
+Villain083 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [8c Jd]
+Villain059 folds
+Hero folds
+Villain004 folds
+Villain055 folds
+Villain003 folds
+Villain050 folds
+Villain083 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 (button) folded on the Pre-Flop
+Seat 8: Villain050 (small blind) folded on the Pre-Flop
+Seat 9: Villain083 did not show and won $0.15
+
+Hand #2800000190 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:07:37 UTC
+Wheat Ridge 9-max Seat #7 is the button
+Seat 1: Villain059 ($11.25)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($8.01)
+Seat 4: Villain004 ($11.29)
+Seat 5: Villain055 ($10.15)
+Seat 6: Villain003 ($10.78)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.68)
+Seat 9: Villain083 ($16.67)
+Villain050 posts the small blind $0.05
+Villain083 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [9c 5s]
+Villain059 folds
+Hero folds
+Villain004 folds
+Villain055 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Villain083 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 (button) folded on the Pre-Flop
+Seat 8: Villain050 (small blind) folded on the Pre-Flop
+Seat 9: Villain083 did not show and won $0.15
+
+Hand #2800000189 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 23:06:43 UTC
+Wheat Ridge 9-max Seat #6 is the button
+Seat 1: Villain059 ($11.25)
+Seat 2: Villain028 ($10.60) is sitting out
+Seat 3: Hero ($8.83)
+Seat 4: Villain004 ($10.40)
+Seat 5: Villain055 ($10.15)
+Seat 6: Villain003 ($10.78)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.78)
+Seat 9: Villain083 ($16.67)
+Villain019 posts the small blind $0.05
+Villain050 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [9c Kc]
+Villain083 folds
+Villain059 folds
+Hero raises $0.28 to $0.28
+Villain004 raises $0.82 to $0.82
+Villain055 folds
+Villain003 folds
+Villain019 folds
+Villain050 folds
+Hero calls $0.54
+*** FLOP *** [2s 4h 5c]
+Main pot $1.71 | Rake $0.08
+Hero checks
+Villain004 bets $0.85
+Hero folds
+Uncalled bet ($0.85) returned to Villain004
+Villain004 does not show
+*** SUMMARY ***
+Total pot $1.71 | Rake $0.06 | JP Fee $0.02
+Board [2s 4h 5c]
+Seat 1: Villain059 folded on the Pre-Flop and did not bet
+Seat 3: Hero folded on the Flop
+Seat 4: Villain004 did not show and won $1.71
+Seat 5: Villain055 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 (button) folded on the Pre-Flop
+Seat 7: Villain019 (small blind) folded on the Pre-Flop
+Seat 8: Villain050 (big blind) folded on the Pre-Flop
+Seat 9: Villain083 folded on the Pre-Flop and did not bet
+
+Hand #2800000175 - Holdem (No Limit) - $0.05/$0.10 - 2026/11/22 22:58:31 UTC
+Wheat Ridge 9-max Seat #9 is the button
+Seat 1: Villain059 ($11.13)
+Seat 2: Villain028 ($9.95)
+Seat 3: Hero ($9.17)
+Seat 4: Villain004 ($11.05)
+Seat 5: Villain029 ($10.46)
+Seat 6: Villain003 ($11.42)
+Seat 7: Villain019 ($10.00)
+Seat 8: Villain050 ($12.93) is sitting out
+Seat 9: Villain083 ($17.02)
+Villain059 posts the small blind $0.05
+Villain028 posts the big blind $0.10
+*** HOLE CARDS ***
+Dealt to Hero [4s 3s]
+Hero folds
+Villain004 folds
+Villain029 folds
+Villain003 folds
+Villain019 folds
+Villain083 folds
+Villain059 folds
+Villain028 does not show
+*** SUMMARY ***
+Total pot $0.15
+Seat 1: Villain059 (small blind) folded on the Pre-Flop
+Seat 2: Villain028 did not show and won $0.15
+Seat 3: Hero folded on the Pre-Flop and did not bet
+Seat 4: Villain004 folded on the Pre-Flop and did not bet
+Seat 5: Villain029 folded on the Pre-Flop and did not bet
+Seat 6: Villain003 folded on the Pre-Flop and did not bet
+Seat 7: Villain019 folded on the Pre-Flop and did not bet
+Seat 9: Villain083 (button) folded on the Pre-Flop
+

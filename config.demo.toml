@@ -1,0 +1,5 @@
+# Try PokerLab on the anonymized sample hands: pokerlab --config config.demo.toml
+hero = "Hero"
+hh_dir = "tests/fixtures"
+db_path = "demo/pokerlab.db"
+out_dir = "demo"

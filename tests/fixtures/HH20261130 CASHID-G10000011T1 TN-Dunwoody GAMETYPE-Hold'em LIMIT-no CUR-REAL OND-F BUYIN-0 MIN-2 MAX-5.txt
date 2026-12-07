@@ -1,0 +1,2394 @@
+Hand #2800000241 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:20:02 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.00)
+Seat 2: Hero ($5.00)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8h Ad]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000244 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:21:05 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.12)
+Seat 2: Hero ($4.87)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3c 6h]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000245 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:21:19 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.14)
+Seat 2: Hero ($4.85)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [6s Tc]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Kh 8h 2d]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [Kh 8h 2d] [9d]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.07
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Kh 8h 2d 9d]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (big blind) folded on the Turn
+
+Hand #2800000247 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:22:24 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.43)
+Seat 2: Hero ($4.53)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Td 2c]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [4h Kd 9c]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [4h Kd 9c] [Kh]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.07
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [4h Kd 9c Kh]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (big blind) folded on the Turn
+
+Hand #2800000248 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:22:50 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.54)
+Seat 2: Hero ($4.41)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qd 2c]
+Hero raises $0.08 to $0.10
+Villain040 calls $0.05
+*** FLOP *** [Ts As 5s]
+Main pot $0.19 | Rake $0.01
+Villain040 checks
+Hero bets $0.15
+Villain040 folds
+Uncalled bet ($0.15) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.19 | Rake $0.01
+Board [Ts As 5s]
+Seat 1: Villain040 (big blind) folded on the Flop
+Seat 2: Hero did not show and won $0.19
+
+Hand #2800000249 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:23:10 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.44)
+Seat 2: Hero ($4.50)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [9h As]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Jh Ks Ad]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.07
+Hero raises $0.35 to $0.35
+Villain040 folds
+Uncalled bet ($0.28) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.37 | Rake $0.01
+Board [Jh Ks Ad]
+Seat 1: Villain040 (button) folded on the Flop
+Seat 2: Hero did not show and won $0.37
+
+Hand #2800000250 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:23:37 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.25)
+Seat 2: Hero ($4.68)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qd Ah]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000246 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:21:56 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.25)
+Seat 2: Hero ($4.73)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Th 8h]
+Hero raises $0.08 to $0.10
+Villain040 calls $0.05
+*** FLOP *** [3s 5c Qc]
+Main pot $0.19 | Rake $0.01
+Villain040 checks
+Hero bets $0.10
+Villain040 raises $0.26 to $0.26
+Hero folds
+Uncalled bet ($0.16) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.38 | Rake $0.02
+Board [3s 5c Qc]
+Seat 1: Villain040 did not show and won $0.38
+Seat 2: Hero (button) folded on the Flop
+
+Hand #2800000243 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:20:52 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.07)
+Seat 2: Hero ($4.92)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8h 3s]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) folded on the Pre-Flop
+
+Hand #2800000242 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:20:14 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($4.98)
+Seat 2: Hero ($5.02)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [5d Kd]
+Hero calls $0.03
+Villain040 checks
+*** FLOP *** [6c As 6d]
+Main pot $0.10 | Rake $0.00
+Villain040 checks
+Hero checks
+*** TURN *** [6c As 6d] [Qd]
+Main pot $0.10 | Rake $0.00
+Villain040 bets $0.05
+Hero calls $0.05
+*** RIVER *** [6c As 6d Qd] [5c]
+Main pot $0.19 | Rake $0.01
+Villain040 bets $0.14
+Hero folds
+Uncalled bet ($0.14) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.19 | Rake $0.01
+Board [6c As 6d Qd 5c]
+Seat 1: Villain040 did not show and won $0.19
+Seat 2: Hero (button) folded on the River
+
+Hand #2800000251 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:23:54 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.20)
+Seat 2: Hero ($4.73)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ac 9c]
+Villain040 raises $0.10 to $0.12
+Hero raises $0.25 to $0.30
+Villain040 calls $0.18
+*** FLOP *** [6c As 5d]
+Main pot $0.57 | Rake $0.03
+Hero bets $0.45
+Villain040 calls $0.45
+*** TURN *** [6c As 5d] [9h]
+Main pot $1.43 | Rake $0.07
+Hero bets $1.12
+Villain040 calls $1.12
+*** RIVER *** [6c As 5d 9h] [8h]
+Main pot $3.61 | Rake $0.13
+Hero bets $2.86 and is all-in
+Villain040 calls $2.86
+*** SHOW DOWN ***
+Main pot $9.33 | Rake $0.13
+Villain040 shows [Qs Ad] (a pair of Aces [As Ad Qs 9h 8h])
+Hero shows [Ac 9c] (two pair, Aces and Nines [As Ac 9h 9c 8h])
+Hero collected $9.33 from main pot
+*** SUMMARY ***
+Total pot $9.33 | Rake $0.09 | JP Fee $0.04
+Board [6c As 5d 9h 8h]
+Seat 1: Villain040 (button) showed [Qs Ad] and lost with a pair of Aces [As Ad Qs 9h 8h]
+Seat 2: Hero (big blind) showed [Ac 9c] and won $9.33 with two pair, Aces and Nines [As Ac 9h 9c 8h]
+
+Hand #2800000252 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:24:38 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($0.47)
+Seat 2: Hero ($9.33)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ac Qh]
+Hero raises $9.31 to $9.33 and is all-in
+Villain040 calls $0.42 and is all-in
+Uncalled bet ($8.86) returned to Hero
+*** FLOP *** [6s 3c 8s]
+Main pot $0.90 | Rake $0.04
+*** TURN *** [6s 3c 8s] [3s]
+Main pot $0.90 | Rake $0.04
+*** RIVER *** [6s 3c 8s 3s] [3h]
+Main pot $0.90 | Rake $0.04
+*** SHOW DOWN ***
+Main pot $0.90 | Rake $0.04
+Villain040 shows [8d Td] (a full house, Threes full of Eights [3s 3h 3c 8s 8d])
+Hero shows [Ac Qh] (three of a kind, Set of Threes [3s 3h 3c Ac Qh])
+Villain040 collected $0.90 from main pot
+*** SUMMARY ***
+Total pot $0.90 | Rake $0.04
+Board [6s 3c 8s 3s 3h]
+Seat 1: Villain040 (big blind) showed [8d Td] and won $0.90 with a full house, Threes full of Eights [3s 3h 3c 8s 8d]
+Seat 2: Hero (button) showed [Ac Qh] and lost with three of a kind, Set of Threes [3s 3h 3c Ac Qh]
+
+Hand #2800000257 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:26:06 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.20)
+Seat 2: Hero ($8.65)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2s Qs]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Jc 9d 3h]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero calls $0.15
+*** TURN *** [Jc 9d 3h] [3d]
+Main pot $0.52 | Rake $0.02
+Hero checks
+Villain040 bets $0.48
+Hero folds
+Uncalled bet ($0.48) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.52 | Rake $0.02
+Board [Jc 9d 3h 3d]
+Seat 1: Villain040 did not show and won $0.52
+Seat 2: Hero (big blind) folded on the Turn
+
+Hand #2800000255 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:25:29 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.07)
+Seat 2: Hero ($8.79)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Jh 8c]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Td Ah 4c]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero folds
+Uncalled bet ($0.15) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Td Ah 4c]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (big blind) folded on the Flop
+
+Hand #2800000258 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:26:36 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.45)
+Seat 2: Hero ($8.38)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Tc 4d]
+Hero calls $0.03
+Villain040 checks
+*** FLOP *** [5h 7h 7s]
+Main pot $0.10 | Rake $0.00
+Villain040 checks
+Hero bets $0.05
+Villain040 calls $0.05
+*** TURN *** [5h 7h 7s] [Kc]
+Main pot $0.19 | Rake $0.01
+Villain040 checks
+Hero bets $0.15
+Villain040 calls $0.15
+*** RIVER *** [5h 7h 7s Kc] [3c]
+Main pot $0.48 | Rake $0.02
+Villain040 checks
+Hero checks
+*** SHOW DOWN ***
+Main pot $0.48 | Rake $0.02
+Villain040 shows [4s Kd] (two pair, Kings and Sevens [Kd Kc 7s 7h 5h])
+Hero shows [Tc 4d] (a pair of Sevens [7s 7h Kc Tc 5h])
+Villain040 collected $0.48 from main pot
+*** SUMMARY ***
+Total pot $0.48 | Rake $0.02
+Board [5h 7h 7s Kc 3c]
+Seat 1: Villain040 (big blind) showed [4s Kd] and won $0.48 with two pair, Kings and Sevens [Kd Kc 7s 7h 5h]
+Seat 2: Hero (button) showed [Tc 4d] and lost with a pair of Sevens [7s 7h Kc Tc 5h]
+
+Hand #2800000260 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:27:35 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.56)
+Seat 2: Hero ($8.24)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ks 6s]
+Hero raises $0.10 to $0.12
+Villain040 folds
+Uncalled bet ($0.07) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000256 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:25:54 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.18)
+Seat 2: Hero ($8.67)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qs 2c]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000261 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:27:50 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.51)
+Seat 2: Hero ($8.29)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qd Ks]
+Villain040 raises $0.10 to $0.12
+Hero raises $0.25 to $0.30
+Villain040 calls $0.18
+*** FLOP *** [7s 5h 6d]
+Main pot $0.57 | Rake $0.03
+Hero checks
+Villain040 checks
+*** TURN *** [7s 5h 6d] [Ad]
+Main pot $0.57 | Rake $0.03
+Hero checks
+Villain040 checks
+*** RIVER *** [7s 5h 6d Ad] [Qh]
+Main pot $0.57 | Rake $0.03
+Hero bets $0.45
+Villain040 folds
+Uncalled bet ($0.45) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [7s 5h 6d Ad Qh]
+Seat 1: Villain040 (button) folded on the River
+Seat 2: Hero did not show and won $0.57
+
+Hand #2800000263 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:28:48 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.26)
+Seat 2: Hero ($8.51)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Kc 6h]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [9d Qd 4c]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [9d Qd 4c] [4s]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** RIVER *** [9d Qd 4c 4s] [2c]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** SHOW DOWN ***
+Main pot $0.23 | Rake $0.01
+Villain040 shows [Kh 8s] (a pair of Fours [4s 4c Kh Qd 9d])
+Hero shows [Kc 6h] (a pair of Fours [4s 4c Kc Qd 9d])
+Villain040 collected $0.12 from main pot
+Hero collected $0.11 from main pot
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [9d Qd 4c 4s 2c]
+Seat 1: Villain040 (button) showed [Kh 8s] and won $0.12 with a pair of Fours [4s 4c Kh Qd 9d]
+Seat 2: Hero (big blind) showed [Kc 6h] and won $0.11 with a pair of Fours [4s 4c Kc Qd 9d]
+
+Hand #2800000262 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:28:25 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.21)
+Seat 2: Hero ($8.56)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Js 2d]
+Hero calls $0.03
+Villain040 checks
+*** FLOP *** [9s 4d 9c]
+Main pot $0.10 | Rake $0.00
+Villain040 checks
+Hero checks
+*** TURN *** [9s 4d 9c] [Kd]
+Main pot $0.10 | Rake $0.00
+Villain040 checks
+Hero checks
+*** RIVER *** [9s 4d 9c Kd] [Ad]
+Main pot $0.10 | Rake $0.00
+Villain040 checks
+Hero checks
+*** SHOW DOWN ***
+Main pot $0.10 | Rake $0.00
+Villain040 shows [As 3h] (two pair, Aces and Nines [As Ad 9s 9c Kd])
+Hero shows [Js 2d] (a pair of Nines [9s 9c Ad Kd Js])
+Villain040 collected $0.10 from main pot
+*** SUMMARY ***
+Total pot $0.10
+Board [9s 4d 9c Kd Ad]
+Seat 1: Villain040 (big blind) showed [As 3h] and won $0.10 with two pair, Aces and Nines [As Ad 9s 9c Kd]
+Seat 2: Hero (button) showed [Js 2d] and lost with a pair of Nines [9s 9c Ad Kd Js]
+
+Hand #2800000266 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:29:57 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.35)
+Seat 2: Hero ($8.40)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Kd Jd]
+Hero raises $0.13 to $0.15
+Villain040 calls $0.10
+*** FLOP *** [Qs Qh Qc]
+Main pot $0.29 | Rake $0.01
+Villain040 checks
+Hero bets $0.22
+Villain040 folds
+Uncalled bet ($0.22) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.29 | Rake $0.01
+Board [Qs Qh Qc]
+Seat 1: Villain040 (big blind) folded on the Flop
+Seat 2: Hero did not show and won $0.29
+
+Hand #2800000264 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:29:12 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.26)
+Seat 2: Hero ($8.50)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2s Qd]
+Hero calls $0.03
+Villain040 checks
+*** FLOP *** [8c 3s Kh]
+Main pot $0.10 | Rake $0.00
+Villain040 checks
+Hero checks
+*** TURN *** [8c 3s Kh] [Jc]
+Main pot $0.10 | Rake $0.00
+Villain040 bets $0.07
+Hero calls $0.07
+*** RIVER *** [8c 3s Kh Jc] [8h]
+Main pot $0.23 | Rake $0.01
+Villain040 bets $0.15
+Hero folds
+Uncalled bet ($0.15) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [8c 3s Kh Jc 8h]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (button) folded on the River
+
+Hand #2800000265 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:29:45 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.37)
+Seat 2: Hero ($8.38)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ts 3h]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000268 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:30:56 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.38)
+Seat 2: Hero ($8.35)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ts Kh]
+Hero raises $0.10 to $0.12
+Villain040 calls $0.07
+*** FLOP *** [Js Tc Jh]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero checks
+*** TURN *** [Js Tc Jh] [Kd]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero bets $0.18
+Villain040 calls $0.18
+*** RIVER *** [Js Tc Jh Kd] [8h]
+Main pot $0.57 | Rake $0.03
+Villain040 checks
+Hero bets $0.60
+Villain040 folds
+Uncalled bet ($0.60) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [Js Tc Jh Kd 8h]
+Seat 1: Villain040 (big blind) folded on the River
+Seat 2: Hero did not show and won $0.57
+
+Hand #2800000254 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:25:17 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.05)
+Seat 2: Hero ($8.81)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [6d 9h]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000259 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:27:07 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.68)
+Seat 2: Hero ($8.13)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8c Jh]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Jd 8d 5c]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [Jd 8d 5c] [9c]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** RIVER *** [Jd 8d 5c 9c] [7s]
+Main pot $0.23 | Rake $0.01
+Hero bets $0.24
+Villain040 folds
+Uncalled bet ($0.24) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Jd 8d 5c 9c 7s]
+Seat 1: Villain040 (button) folded on the River
+Seat 2: Hero did not show and won $0.23
+
+Hand #2800000267 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:30:23 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.20)
+Seat 2: Hero ($8.54)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8d Ac]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Qc Ts 5d]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [Qc Ts 5d] [4h]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.07
+Hero calls $0.07
+*** RIVER *** [Qc Ts 5d 4h] [5s]
+Main pot $0.37 | Rake $0.01
+Hero checks
+Villain040 bets $0.28
+Hero folds
+Uncalled bet ($0.28) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.37 | Rake $0.01
+Board [Qc Ts 5d 4h 5s]
+Seat 1: Villain040 did not show and won $0.37
+Seat 2: Hero (big blind) folded on the River
+
+Hand #2800000253 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:25:02 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.00)
+Seat 2: Hero ($8.86)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2h 7c]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Hero shows [2h 7c]
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) showed [2h 7c] and folded on the Pre-Flop
+
+Hand #2800000269 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:31:31 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.08)
+Seat 2: Hero ($8.62)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [9d 5d]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Jh 9s 6s]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [Jh 9s 6s] [Ah]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero calls $0.15
+*** RIVER *** [Jh 9s 6s Ah] [8d]
+Main pot $0.52 | Rake $0.02
+Hero checks
+Villain040 bets $0.78
+Hero folds
+Uncalled bet ($0.78) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.52 | Rake $0.02
+Board [Jh 9s 6s Ah 8d]
+Seat 1: Villain040 did not show and won $0.52
+Seat 2: Hero (big blind) folded on the River
+
+Hand #2800000270 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:32:07 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.33)
+Seat 2: Hero ($8.35)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3h Td]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000271 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:32:19 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.35)
+Seat 2: Hero ($8.33)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8c Ad]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [9d 3c Jh]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero calls $0.15
+*** TURN *** [9d 3c Jh] [5c]
+Main pot $0.52 | Rake $0.02
+Hero checks
+Villain040 checks
+*** RIVER *** [9d 3c Jh 5c] [Ac]
+Main pot $0.52 | Rake $0.02
+Hero bets $0.54
+Villain040 raises $1.59 to $1.59
+Hero folds
+Uncalled bet ($1.05) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $1.54 | Rake $0.06 | JP Fee $0.02
+Board [9d 3c Jh 5c Ac]
+Seat 1: Villain040 did not show and won $1.54
+Seat 2: Hero (big blind) folded on the River
+
+Hand #2800000272 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:32:59 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($6.08)
+Seat 2: Hero ($7.52)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8h 9h]
+Hero raises $0.10 to $0.12
+Villain040 folds
+Uncalled bet ($0.07) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000277 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:34:31 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.95)
+Seat 2: Hero ($7.63)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Jh Js]
+Villain040 raises $0.10 to $0.12
+Hero raises $0.25 to $0.30
+Villain040 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.24
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.24
+
+Hand #2800000275 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:34:05 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($6.02)
+Seat 2: Hero ($7.56)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Th 7c]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000274 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:33:37 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($6.14)
+Seat 2: Hero ($7.45)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8c 7c]
+Hero raises $0.10 to $0.12
+Villain040 calls $0.07
+*** FLOP *** [2d Ac 3s]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero checks
+*** TURN *** [2d Ac 3s] [5h]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero bets $0.18
+Villain040 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [2d Ac 3s 5h]
+Seat 1: Villain040 (big blind) folded on the Turn
+Seat 2: Hero did not show and won $0.23
+
+Hand #2800000279 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:35:00 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.78)
+Seat 2: Hero ($7.80)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2c 9d]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [As Jh Jc]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [As Jh Jc] [8d]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** RIVER *** [As Jh Jc 8d] [Th]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** SHOW DOWN ***
+Main pot $0.23 | Rake $0.01
+Villain040 shows [Kc 2d] (a pair of Jacks [Jh Jc As Kc Th])
+Hero shows [2c 9d] (a pair of Jacks [Jh Jc As Th 9d])
+Villain040 collected $0.23 from main pot
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [As Jh Jc 8d Th]
+Seat 1: Villain040 (button) showed [Kc 2d] and won $0.23 with a pair of Jacks [Jh Jc As Kc Th] with the kicker King
+Seat 2: Hero (big blind) showed [2c 9d] and lost with a pair of Jacks [Jh Jc As Th 9d]
+
+Hand #2800000280 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:35:23 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.89)
+Seat 2: Hero ($7.68)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [6d 4c]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000281 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:35:34 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($5.91)
+Seat 2: Hero ($7.66)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Th Qc]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [As 7c Jc]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero calls $0.15
+*** TURN *** [As 7c Jc] [9s]
+Main pot $0.52 | Rake $0.02
+Hero checks
+Villain040 bets $0.36
+Hero calls $0.36
+*** RIVER *** [As 7c Jc 9s] [8c]
+Main pot $1.20 | Rake $0.06
+Hero bets $1.26
+Villain040 raises $5.28 to $5.28 and is all-in
+Hero calls $4.02
+*** SHOW DOWN ***
+Main pot $11.69 | Rake $0.13
+Villain040 shows [2c Tc] (a flush, Jack high [Jc Tc 8c 7c 2c])
+Hero shows [Th Qc] (a straight, Queen high [Qc Jc Th 9s 8c])
+Villain040 collected $11.69 from main pot
+*** SUMMARY ***
+Total pot $11.69 | Rake $0.09 | JP Fee $0.04
+Board [As 7c Jc 9s 8c]
+Seat 1: Villain040 (button) showed [2c Tc] and won $11.69 with a flush, Jack high [Jc Tc 8c 7c 2c]
+Seat 2: Hero (big blind) showed [Th Qc] and lost with a straight, Queen high [Qc Jc Th 9s 8c]
+
+Hand #2800000273 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:33:13 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($6.03)
+Seat 2: Hero ($7.57)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qd 8h]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [3c 9c 2c]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [3c 9c 2c] [As]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero folds
+Uncalled bet ($0.15) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [3c 9c 2c As]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (big blind) folded on the Turn
+
+Hand #2800000285 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:37:04 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($13.38)
+Seat 2: Hero ($4.93)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Tc Ks]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Ts Jh Ad]
+Main pot $0.23 | Rake $0.01
+Hero bets $0.18
+Villain040 calls $0.18
+*** TURN *** [Ts Jh Ad] [6d]
+Main pot $0.57 | Rake $0.03
+Hero checks
+Villain040 checks
+*** RIVER *** [Ts Jh Ad 6d] [8s]
+Main pot $0.57 | Rake $0.03
+Hero bets $0.45
+Villain040 calls $0.45
+*** SHOW DOWN ***
+Main pot $1.43 | Rake $0.07
+Villain040 shows [Ac 3d] (a pair of Aces [Ad Ac Jh Ts 8s])
+Hero shows [Tc Ks] (a pair of Tens [Ts Tc Ad Ks Jh])
+Villain040 collected $1.43 from main pot
+*** SUMMARY ***
+Total pot $1.43 | Rake $0.05 | JP Fee $0.02
+Board [Ts Jh Ad 6d 8s]
+Seat 1: Villain040 (button) showed [Ac 3d] and won $1.43 with a pair of Aces [Ad Ac Jh Ts 8s]
+Seat 2: Hero (big blind) showed [Tc Ks] and lost with a pair of Tens [Ts Tc Ad Ks Jh]
+
+Hand #2800000283 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:36:39 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($13.31)
+Seat 2: Hero ($5.00)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2h 9s]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) folded on the Pre-Flop
+
+Hand #2800000284 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:36:51 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($13.36)
+Seat 2: Hero ($4.95)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3s 9h]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000288 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:37:52 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.06)
+Seat 2: Hero ($4.18)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2c 6d]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000287 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:37:42 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.08)
+Seat 2: Hero ($4.16)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ad Jc]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000292 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:39:03 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($13.65)
+Seat 2: Hero ($4.56)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Jd 9h]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000293 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:39:18 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($13.60)
+Seat 2: Hero ($4.61)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3d 4d]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Kd 7h Ah]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [Kd 7h Ah] [7c]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** RIVER *** [Kd 7h Ah 7c] [8d]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** SHOW DOWN ***
+Main pot $0.23 | Rake $0.01
+Villain040 shows [Ts Qc] (a pair of Sevens [7h 7c Ah Kd Qc])
+Hero shows [3d 4d] (a pair of Sevens [7h 7c Ah Kd 8d])
+Villain040 collected $0.23 from main pot
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Kd 7h Ah 7c 8d]
+Seat 1: Villain040 (button) showed [Ts Qc] and won $0.23 with a pair of Sevens [7h 7c Ah Kd Qc] with the kicker Queen
+Seat 2: Hero (big blind) showed [3d 4d] and lost with a pair of Sevens [7h 7c Ah Kd 8d]
+
+Hand #2800000289 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:38:04 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.08)
+Seat 2: Hero ($4.16)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8s Qd]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000290 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:38:15 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.06)
+Seat 2: Hero ($4.18)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [As 9h]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000295 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:40:01 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($13.66)
+Seat 2: Hero ($4.54)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8c Qc]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Qd 2h Td]
+Main pot $0.23 | Rake $0.01
+Hero bets $0.18
+Villain040 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Qd 2h Td]
+Seat 1: Villain040 (button) folded on the Flop
+Seat 2: Hero did not show and won $0.23
+
+Hand #2800000291 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:38:31 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.01)
+Seat 2: Hero ($4.23)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [7c Qd]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [4h 8c Qh]
+Main pot $0.23 | Rake $0.01
+Hero bets $0.24
+Villain040 calls $0.24
+*** TURN *** [4h 8c Qh] [Kh]
+Main pot $0.69 | Rake $0.03
+Hero checks
+Villain040 checks
+*** RIVER *** [4h 8c Qh Kh] [6h]
+Main pot $0.69 | Rake $0.03
+Hero bets $0.36
+Villain040 folds
+Uncalled bet ($0.36) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.69 | Rake $0.03
+Board [4h 8c Qh Kh 6h]
+Seat 1: Villain040 (button) folded on the River
+Seat 2: Hero did not show and won $0.69
+
+Hand #2800000298 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:41:12 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.42)
+Seat 2: Hero ($3.68)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ac 7d]
+Hero raises $3.66 to $3.68 and is all-in
+Villain040 folds
+Uncalled bet ($3.63) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000296 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:40:22 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($13.54)
+Seat 2: Hero ($4.65)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [As Td]
+Hero raises $0.13 to $0.15
+Villain040 calls $0.10
+*** FLOP *** [Ac 5c 6c]
+Main pot $0.29 | Rake $0.01
+Villain040 checks
+Hero bets $0.22
+Villain040 calls $0.22
+*** TURN *** [Ac 5c 6c] [3s]
+Main pot $0.71 | Rake $0.03
+Villain040 checks
+Hero bets $0.55
+Villain040 raises $13.17 to $13.17 and is all-in
+Hero folds
+Uncalled bet ($12.62) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $1.75 | Rake $0.07 | JP Fee $0.02
+Board [Ac 5c 6c 3s]
+Seat 1: Villain040 did not show and won $1.75
+Seat 2: Hero (button) folded on the Turn
+
+Hand #2800000299 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:41:27 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.37)
+Seat 2: Hero ($3.73)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [6d 3c]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) folded on the Pre-Flop
+
+Hand #2800000300 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:41:42 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.42)
+Seat 2: Hero ($3.68)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ad 5s]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000301 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:42:11 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.37)
+Seat 2: Hero ($3.73)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [5c 9c]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Td Kc Ts]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero folds
+Uncalled bet ($0.15) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Td Kc Ts]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (big blind) folded on the Flop
+
+Hand #2800000297 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:41:00 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.37)
+Seat 2: Hero ($3.73)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [4d 9s]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) folded on the Pre-Flop
+
+Hand #2800000286 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:37:30 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.06)
+Seat 2: Hero ($4.18)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2h Ks]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000278 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:34:47 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($5.83)
+Seat 2: Hero ($7.75)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qc Kd]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000302 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:42:30 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.48)
+Seat 2: Hero ($3.61)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ac 4d]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000282 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:36:13 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($11.69)
+Seat 2: Hero ($1.75)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ah 9h]
+Hero raises $1.73 to $1.75 and is all-in
+Villain040 calls $1.70
+*** FLOP *** [As Qc 6c]
+Main pot $3.37 | Rake $0.13
+*** TURN *** [As Qc 6c] [Kh]
+Main pot $3.37 | Rake $0.13
+*** RIVER *** [As Qc 6c Kh] [3c]
+Main pot $3.37 | Rake $0.13
+*** SHOW DOWN ***
+Main pot $3.37 | Rake $0.13
+Villain040 shows [Ac Ad] (three of a kind, Set of Aces [As Ad Ac Kh Qc])
+Hero shows [Ah 9h] (a pair of Aces [As Ah Kh Qc 9h])
+Villain040 collected $3.37 from main pot
+*** SUMMARY ***
+Total pot $3.37 | Rake $0.09 | JP Fee $0.04
+Board [As Qc 6c Kh 3c]
+Seat 1: Villain040 (big blind) showed [Ac Ad] and won $3.37 with three of a kind, Set of Aces [As Ad Ac Kh Qc]
+Seat 2: Hero (button) showed [Ah 9h] and lost with a pair of Aces [As Ah Kh Qc 9h]
+
+Hand #2800000276 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:34:16 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($6.00)
+Seat 2: Hero ($7.58)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Jc 5s]
+Hero raises $0.08 to $0.10
+Villain040 folds
+Uncalled bet ($0.05) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000294 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:39:43 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($13.71)
+Seat 2: Hero ($4.49)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [7d Kc]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000304 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:43:23 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.37)
+Seat 2: Hero ($3.59)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2c Tc]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000307 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:44:10 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.22)
+Seat 2: Hero ($3.73)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3d 2s]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) folded on the Pre-Flop
+
+Hand #2800000310 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:44:57 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.40)
+Seat 2: Hero ($3.54)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8d 9c]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000309 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:44:36 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.29)
+Seat 2: Hero ($3.66)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3h Qd]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [6h Kc Kh]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.07
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [6h Kc Kh]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (big blind) folded on the Flop
+
+Hand #2800000308 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:44:23 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.27)
+Seat 2: Hero ($3.68)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2c 9c]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000311 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:45:09 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.42)
+Seat 2: Hero ($3.52)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8d 7c]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000312 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:45:20 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.40)
+Seat 2: Hero ($3.54)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3h Jc]
+Hero raises $0.10 to $0.12
+Villain040 folds
+Uncalled bet ($0.07) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000315 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:46:40 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.34)
+Seat 2: Hero ($3.58)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3c 8d]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000319 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:47:44 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.20)
+Seat 2: Hero ($3.71)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ks Jc]
+Villain040 raises $0.10 to $0.12
+Hero raises $0.31 to $0.36
+Villain040 folds
+Uncalled bet ($0.24) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.24
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.24
+
+Hand #2800000316 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:46:52 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.32)
+Seat 2: Hero ($3.60)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qc 4h]
+Hero raises $0.10 to $0.12
+Villain040 calls $0.07
+*** FLOP *** [Qh 2s 7c]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero bets $0.18
+Villain040 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Qh 2s 7c]
+Seat 1: Villain040 (big blind) folded on the Flop
+Seat 2: Hero did not show and won $0.23
+
+Hand #2800000313 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:45:34 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.35)
+Seat 2: Hero ($3.59)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [9d Td]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [7c 6s Jh]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [7c 6s Jh] [Js]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** RIVER *** [7c 6s Jh Js] [8s]
+Main pot $0.23 | Rake $0.01
+Hero bets $3.47 and is all-in
+Villain040 folds
+Uncalled bet ($3.47) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [7c 6s Jh Js 8s]
+Seat 1: Villain040 (button) folded on the River
+Seat 2: Hero did not show and won $0.23
+
+Hand #2800000314 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:46:00 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.23)
+Seat 2: Hero ($3.70)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [6s 3s]
+Hero raises $0.10 to $0.12
+Villain040 calls $0.07
+*** FLOP *** [Ac Jd 4h]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero checks
+*** TURN *** [Ac Jd 4h] [Tc]
+Main pot $0.23 | Rake $0.01
+Villain040 bets $0.15
+Hero folds
+Uncalled bet ($0.15) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Ac Jd 4h Tc]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (button) folded on the Turn
+
+Hand #2800000320 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:47:59 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.08)
+Seat 2: Hero ($3.83)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Th 8d]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000318 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:47:29 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.25)
+Seat 2: Hero ($3.66)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Ac Qd]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000323 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:48:41 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($13.96)
+Seat 2: Hero ($3.95)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2d Ah]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [6c Tc 3s]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [6c Tc 3s] [2s]
+Main pot $0.23 | Rake $0.01
+Hero bets $0.18
+Villain040 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [6c Tc 3s 2s]
+Seat 1: Villain040 (button) folded on the Turn
+Seat 2: Hero did not show and won $0.23
+
+Hand #2800000317 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:47:15 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.20)
+Seat 2: Hero ($3.71)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2h Ts]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) folded on the Pre-Flop
+
+Hand #2800000322 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:48:24 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.01)
+Seat 2: Hero ($3.90)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [4d Td]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000321 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:48:13 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.03)
+Seat 2: Hero ($3.88)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3d 8h]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000305 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:43:38 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.32)
+Seat 2: Hero ($3.64)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qc 2s]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [2d Qd 9d]
+Main pot $0.23 | Rake $0.01
+Hero bets $0.18
+Villain040 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [2d Qd 9d]
+Seat 1: Villain040 (button) folded on the Flop
+Seat 2: Hero did not show and won $0.23
+
+Hand #2800000324 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:49:05 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($13.84)
+Seat 2: Hero ($4.06)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [As Jd]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000328 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:50:23 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($12.63)
+Seat 2: Hero ($5.16)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3d Jh]
+Hero raises $0.10 to $0.12
+Villain040 calls $0.07
+*** FLOP *** [4s 2c 7c]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero checks
+*** TURN *** [4s 2c 7c] [8d]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero bets $0.12
+Villain040 calls $0.12
+*** RIVER *** [4s 2c 7c 8d] [6c]
+Main pot $0.46 | Rake $0.02
+Villain040 checks
+Hero bets $0.36
+Villain040 folds
+Uncalled bet ($0.36) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.46 | Rake $0.02
+Board [4s 2c 7c 8d 6c]
+Seat 1: Villain040 (big blind) folded on the River
+Seat 2: Hero did not show and won $0.46
+
+Hand #2800000330 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:51:09 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($12.37)
+Seat 2: Hero ($5.40)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [9h Ad]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000326 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:49:30 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($13.77)
+Seat 2: Hero ($4.13)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Kh 2h]
+Hero raises $0.13 to $0.15
+Villain040 raises $0.40 to $0.45
+Hero calls $0.30
+*** FLOP *** [7h 4s 6h]
+Main pot $0.86 | Rake $0.04
+Villain040 checks
+Hero checks
+*** TURN *** [7h 4s 6h] [Kc]
+Main pot $0.86 | Rake $0.04
+Villain040 checks
+Hero bets $0.67
+Villain040 calls $0.67
+*** RIVER *** [7h 4s 6h Kc] [2s]
+Main pot $2.13 | Rake $0.11
+Villain040 checks
+Hero bets $3.01 and is all-in
+Villain040 folds
+Uncalled bet ($3.01) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $2.13 | Rake $0.09 | JP Fee $0.02
+Board [7h 4s 6h Kc 2s]
+Seat 1: Villain040 (big blind) folded on the River
+Seat 2: Hero did not show and won $2.13
+
+Hand #2800000327 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:50:12 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($12.65)
+Seat 2: Hero ($5.14)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qs 2s]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000332 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:51:52 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($12.43)
+Seat 2: Hero ($5.33)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Qd Tc]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000331 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:51:23 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($12.32)
+Seat 2: Hero ($5.45)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Kc 9s]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [4h 4d 8h]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** TURN *** [4h 4d 8h] [Qd]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 checks
+*** RIVER *** [4h 4d 8h Qd] [Ad]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero folds
+Uncalled bet ($0.15) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [4h 4d 8h Qd Ad]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (big blind) folded on the River
+
+Hand #2800000336 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:52:59 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($12.32)
+Seat 2: Hero ($5.43)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [4s As]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000329 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:50:58 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($12.39)
+Seat 2: Hero ($5.38)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Th 7c]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000337 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:53:13 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($12.27)
+Seat 2: Hero ($5.48)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [6s 5s]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000335 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:52:40 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($12.21)
+Seat 2: Hero ($5.55)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Kc 6s]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [9c Ad 9s]
+Main pot $0.23 | Rake $0.01
+Hero checks
+Villain040 bets $0.15
+Hero folds
+Uncalled bet ($0.15) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [9c Ad 9s]
+Seat 1: Villain040 did not show and won $0.23
+Seat 2: Hero (big blind) folded on the Flop
+
+Hand #2800000333 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:52:06 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($12.38)
+Seat 2: Hero ($5.38)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [5d 5c]
+Villain040 raises $0.10 to $0.12
+Hero raises $0.31 to $0.36
+Villain040 folds
+Uncalled bet ($0.24) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.24
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.24
+
+Hand #2800000303 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:42:52 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($14.43)
+Seat 2: Hero ($3.66)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Tc 3c]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [Td 8d Jc]
+Main pot $0.23 | Rake $0.01
+Hero bets $0.18
+Villain040 calls $0.18
+*** TURN *** [Td 8d Jc] [7c]
+Main pot $0.57 | Rake $0.03
+Hero bets $0.45
+Villain040 raises $14.13 to $14.13 and is all-in
+Hero calls $2.91 and is all-in
+Uncalled bet ($10.77) returned to Villain040
+*** RIVER *** [Td 8d Jc 7c] [9d]
+Main pot $7.19 | Rake $0.13
+*** SHOW DOWN ***
+Main pot $7.19 | Rake $0.13
+Villain040 shows [4s 9s] (a straight, Jack high [Jc Td 9s 8d 7c])
+Hero shows [Tc 3c] (a straight, Jack high [Jc Td 9d 8d 7c])
+Villain040 collected $3.60 from main pot
+Hero collected $3.59 from main pot
+*** SUMMARY ***
+Total pot $7.19 | Rake $0.09 | JP Fee $0.04
+Board [Td 8d Jc 7c 9d]
+Seat 1: Villain040 (button) showed [4s 9s] and won $3.60 with a straight, Jack high [Jc Td 9s 8d 7c]
+Seat 2: Hero (big blind) showed [Tc 3c] and won $3.59 with a straight, Jack high [Jc Td 9d 8d 7c]
+
+Hand #2800000334 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:52:27 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($12.26)
+Seat 2: Hero ($5.50)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Kc 3s]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000306 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:43:58 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($14.20)
+Seat 2: Hero ($3.75)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [7h 4s]
+Hero folds
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 did not show and won $0.07
+Seat 2: Hero (button) folded on the Pre-Flop
+
+Hand #2800000343 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:55:27 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($11.39)
+Seat 2: Hero ($6.30)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [2d Qs]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) folded on the Pre-Flop
+
+Hand #2800000338 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:53:25 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($12.25)
+Seat 2: Hero ($5.50)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3d 3s]
+Hero raises $0.13 to $0.15
+Villain040 folds
+Uncalled bet ($0.10) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 (big blind) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.10
+
+Hand #2800000344 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:55:42 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($11.44)
+Seat 2: Hero ($6.25)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Jd Kd]
+Hero raises $0.13 to $0.15
+Villain040 calls $0.10
+*** FLOP *** [Qc As Ac]
+Main pot $0.29 | Rake $0.01
+Villain040 checks
+Hero bets $0.22
+Villain040 calls $0.22
+*** TURN *** [Qc As Ac] [Th]
+Main pot $0.71 | Rake $0.03
+Villain040 checks
+Hero bets $0.74
+Villain040 folds
+Uncalled bet ($0.74) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.71 | Rake $0.03
+Board [Qc As Ac Th]
+Seat 1: Villain040 (big blind) folded on the Turn
+Seat 2: Hero did not show and won $0.71
+
+Hand #2800000341 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:54:33 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($11.88)
+Seat 2: Hero ($5.84)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [5c 5s]
+Villain040 raises $0.10 to $0.12
+Hero raises $0.31 to $0.36
+Villain040 folds
+Uncalled bet ($0.24) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.24
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.24
+
+Hand #2800000345 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:56:16 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($11.07)
+Seat 2: Hero ($6.59)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8s Qc]
+Villain040 raises $0.10 to $0.12
+Hero folds
+Uncalled bet ($0.07) returned to Villain040
+Villain040 does not show
+*** SUMMARY ***
+Total pot $0.10
+Seat 1: Villain040 did not show and won $0.10
+Seat 2: Hero (big blind) folded on the Pre-Flop
+
+Hand #2800000347 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:57:09 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($11.80)
+Seat 2: Hero ($5.79)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [9s Qc]
+Villain040 raises $0.10 to $0.12
+Hero calls $0.07
+*** FLOP *** [6d 7h Qs]
+Main pot $0.23 | Rake $0.01
+Hero bets $0.18
+Villain040 folds
+Uncalled bet ($0.18) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [6d 7h Qs]
+Seat 1: Villain040 (button) folded on the Flop
+Seat 2: Hero did not show and won $0.23
+
+Hand #2800000340 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:53:50 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($12.18)
+Seat 2: Hero ($5.57)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [5h Qc]
+Hero raises $0.13 to $0.15
+Villain040 calls $0.10
+*** FLOP *** [4s 4d Jc]
+Main pot $0.29 | Rake $0.01
+Villain040 checks
+Hero checks
+*** TURN *** [4s 4d Jc] [Js]
+Main pot $0.29 | Rake $0.01
+Villain040 checks
+Hero bets $0.15
+Villain040 calls $0.15
+*** RIVER *** [4s 4d Jc Js] [6d]
+Main pot $0.57 | Rake $0.03
+Villain040 checks
+Hero bets $0.60
+Villain040 folds
+Uncalled bet ($0.60) returned to Hero
+Hero does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Board [4s 4d Jc Js 6d]
+Seat 1: Villain040 (big blind) folded on the River
+Seat 2: Hero did not show and won $0.57
+
+Hand #2800000342 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:54:52 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($11.76)
+Seat 2: Hero ($5.96)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [6c Qc]
+Hero raises $0.13 to $0.15
+Villain040 calls $0.10
+*** FLOP *** [8d 7h Td]
+Main pot $0.29 | Rake $0.01
+Villain040 checks
+Hero checks
+*** TURN *** [8d 7h Td] [Qd]
+Main pot $0.29 | Rake $0.01
+Villain040 checks
+Hero bets $0.22
+Villain040 calls $0.22
+*** RIVER *** [8d 7h Td Qd] [2h]
+Main pot $0.71 | Rake $0.03
+Villain040 checks
+Hero checks
+*** SHOW DOWN ***
+Main pot $0.71 | Rake $0.03
+Villain040 shows [Kd 8h] (a pair of Eights [8h 8d Kd Qd Td])
+Hero shows [6c Qc] (a pair of Queens [Qd Qc Td 8d 7h])
+Hero collected $0.71 from main pot
+*** SUMMARY ***
+Total pot $0.71 | Rake $0.03
+Board [8d 7h Td Qd 2h]
+Seat 1: Villain040 (big blind) showed [Kd 8h] and lost with a pair of Eights [8h 8d Kd Qd Td]
+Seat 2: Hero (button) showed [6c Qc] and won $0.71 with a pair of Queens [Qd Qc Td 8d 7h]
+
+Hand #2800000349 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:57:52 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($11.79)
+Seat 2: Hero ($5.78)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [7h 8d]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000346 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:56:30 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($11.12)
+Seat 2: Hero ($6.54)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [8s Jh]
+Hero raises $0.10 to $0.12
+Villain040 calls $0.07
+*** FLOP *** [Jc 4c Kc]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero bets $0.18
+Villain040 calls $0.18
+*** TURN *** [Jc 4c Kc] [Qd]
+Main pot $0.57 | Rake $0.03
+Villain040 checks
+Hero bets $0.45
+Villain040 calls $0.45
+*** RIVER *** [Jc 4c Kc Qd] [Th]
+Main pot $1.43 | Rake $0.07
+Villain040 checks
+Hero checks
+*** SHOW DOWN ***
+Main pot $1.43 | Rake $0.07
+Villain040 shows [Ac 4h] (a straight, Ace high [Ac Kc Qd Jc Th])
+Hero shows [8s Jh] (a pair of Jacks [Jh Jc Kc Qd Th])
+Villain040 collected $1.43 from main pot
+*** SUMMARY ***
+Total pot $1.43 | Rake $0.05 | JP Fee $0.02
+Board [Jc 4c Kc Qd Th]
+Seat 1: Villain040 (big blind) showed [Ac 4h] and won $1.43 with a straight, Ace high [Ac Kc Qd Jc Th]
+Seat 2: Hero (button) showed [8s Jh] and lost with a pair of Jacks [Jh Jc Kc Qd Th]
+
+Hand #2800000339 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:53:39 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($12.20)
+Seat 2: Hero ($5.55)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Kd Kc]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+
+Hand #2800000348 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:57:28 UTC
+Dunwoody 2-max Seat #2 is the button
+Seat 1: Villain040 ($11.68)
+Seat 2: Hero ($5.90)
+Hero posts the small blind $0.02
+Villain040 posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [3s Kh]
+Hero raises $0.10 to $0.12
+Villain040 calls $0.07
+*** FLOP *** [Qd 9d 9h]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero checks
+*** TURN *** [Qd 9d 9h] [6s]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero checks
+*** RIVER *** [Qd 9d 9h 6s] [8s]
+Main pot $0.23 | Rake $0.01
+Villain040 checks
+Hero checks
+*** SHOW DOWN ***
+Main pot $0.23 | Rake $0.01
+Villain040 shows [9s 5s] (three of a kind, Set of Nines [9s 9h 9d Qd 8s])
+Hero shows [3s Kh] (a pair of Nines [9h 9d Kh Qd 8s])
+Villain040 collected $0.23 from main pot
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01
+Board [Qd 9d 9h 6s 8s]
+Seat 1: Villain040 (big blind) showed [9s 5s] and won $0.23 with three of a kind, Set of Nines [9s 9h 9d Qd 8s]
+Seat 2: Hero (button) showed [3s Kh] and lost with a pair of Nines [9h 9d Kh Qd 8s]
+
+Hand #2800000325 - Holdem (No Limit) - $0.02/$0.05 - 2026/12/01 03:49:19 UTC
+Dunwoody 2-max Seat #1 is the button
+Seat 1: Villain040 ($13.79)
+Seat 2: Hero ($4.11)
+Villain040 posts the small blind $0.02
+Hero posts the big blind $0.05
+*** HOLE CARDS ***
+Dealt to Hero [Js 7c]
+Villain040 folds
+Hero does not show
+*** SUMMARY ***
+Total pot $0.07
+Seat 1: Villain040 (button) folded on the Pre-Flop
+Seat 2: Hero did not show and won $0.07
+

@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>PokerLab</title>
+<style>/*@@UPLOT_CSS@@*/</style>
+<style>
+:root {
+  --bg: #F5F5F7; --card: #FFFFFF; --text: #1D1D1F; --text2: rgba(60,60,67,.6); --hair: rgba(0,0,0,.06);
+  --blue: #007AFF; --green: #34C759; --red: #FF3B30; --orange: #FF9F0A; --gray: #8E8E93;
+  --grid: rgba(0,0,0,.06); --zero: rgba(0,0,0,.28); --cross: rgba(0,0,0,.25);
+  --sidebar: rgba(236,236,240,.72); --fill: rgba(118,118,128,.12); --thumb: #FFFFFF; --hover: rgba(0,0,0,.035);
+  --shadow: 0 1px 2px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.04); --tile: #FFFFFF; --spade: #1D1D1F;
+  --heart: #FF3B30; --diamond: #007AFF; --club: #28A745; --band: rgba(0,122,255,.16); --overlay: rgba(0,0,0,.28);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000; --card: #1C1C1E; --text: #F5F5F7; --text2: rgba(235,235,245,.6); --hair: rgba(255,255,255,.08);
+    --blue: #0A84FF; --grid: rgba(255,255,255,.08); --zero: rgba(255,255,255,.32); --cross: rgba(255,255,255,.3);
+    --sidebar: rgba(28,28,30,.72); --fill: rgba(118,118,128,.24); --thumb: #636366; --hover: rgba(255,255,255,.05);
+    --shadow: 0 1px 2px rgba(0,0,0,.3); --tile: #2C2C2E; --spade: #F5F5F7; --heart: #FF453A; --diamond: #0A84FF;
+    --club: #30D158; --band: rgba(10,132,255,.24); --overlay: rgba(0,0,0,.55);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #000000; --card: #1C1C1E; --text: #F5F5F7; --text2: rgba(235,235,245,.6); --hair: rgba(255,255,255,.08);
+  --blue: #0A84FF; --grid: rgba(255,255,255,.08); --zero: rgba(255,255,255,.32); --cross: rgba(255,255,255,.3);
+  --sidebar: rgba(28,28,30,.72); --fill: rgba(118,118,128,.24); --thumb: #636366; --hover: rgba(255,255,255,.05);
+  --shadow: 0 1px 2px rgba(0,0,0,.3); --tile: #2C2C2E; --spade: #F5F5F7; --heart: #FF453A; --diamond: #0A84FF;
+  --club: #30D158; --band: rgba(10,132,255,.24); --overlay: rgba(0,0,0,.55);
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); }
+body {
+  font: 15px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased;
+}
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid color-mix(in srgb, var(--blue) 55%, transparent); outline-offset: 1px; border-radius: 8px; }
+svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* sidebar */
+.sidebar {
+  position: fixed; inset: 0 auto 0 0; width: 216px; padding: 20px 12px; display: flex; flex-direction: column; gap: 2px;
+  background: var(--sidebar); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-right: 1px solid var(--hair); z-index: 5;
+}
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 17px; padding: 0 10px 18px; }
+.brand svg { width: 22px; height: 22px; color: var(--blue); }
+.nav { display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 10px; border: 0; border-radius: 8px;
+  background: transparent; text-align: left; cursor: pointer; font-size: 14px; }
+.nav svg { color: var(--blue); }
+.nav:hover { background: var(--hover); }
+.nav[aria-current="page"] { background: var(--fill); font-weight: 600; }
+.side-foot { margin-top: auto; padding: 0 10px; font-size: 12px; color: var(--text2); line-height: 1.5; }
+
+/* layout */
+main { margin-left: 216px; padding: 24px; }
+.wrap { max-width: 1280px; margin: 0 auto; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-bottom: 24px; }
+h1 { font-size: 28px; font-weight: 600; margin: 0; letter-spacing: -.01em; flex: 1 1 auto; }
+.label { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; opacity: .6; margin: 0 0 8px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 24px; width: 100%; }
+.chips { display: flex; align-items: center; gap: 6px; }
+.chips > span { font-size: 12px; color: var(--text2); margin-right: 2px; }
+.chip { border: 1px solid var(--hair); background: var(--card); border-radius: 999px; padding: 4px 12px; font-size: 13px; cursor: pointer; }
+.chip:hover { background: var(--hover); }
+.chip[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+.seg { position: relative; display: inline-flex; background: var(--fill); border-radius: 999px; padding: 2px; }
+.seg button { position: relative; z-index: 1; border: 0; background: transparent; padding: 4px 14px; font-size: 13px; border-radius: 999px; cursor: pointer; }
+.seg button[aria-pressed="true"] { font-weight: 600; }
+.seg .thumb { position: absolute; top: 2px; bottom: 2px; left: 2px; border-radius: 999px; background: var(--thumb);
+  box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px rgba(0,0,0,.04); transition: left .18s ease-out, width .18s ease-out; }
+.page { display: none; }
+.page.on { display: block; animation: fade .18s ease-out; }
+@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.grid { display: grid; gap: 24px; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 24px; }
+.grid.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.span2 { grid-column: span 2; } .span4 { grid-column: 1 / -1; }
+@media (max-width: 1100px) { .grid, .grid.c3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .sidebar { position: static; width: auto; flex-direction: row; flex-wrap: wrap; } .side-foot, .brand { display: none; }
+  main { margin-left: 0; } .grid, .grid.c2, .grid.c3 { grid-template-columns: minmax(0, 1fr); } .span2 { grid-column: auto; }
+}
+.card { background: var(--card); border: 1px solid var(--hair); border-radius: 14px; box-shadow: var(--shadow); padding: 16px; min-width: 0; }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.card-head .label { margin: 0; }
+.kpi .v { font-size: 34px; font-weight: 600; letter-spacing: -.02em; line-height: 1.15; }
+.kpi .s { font-size: 13px; color: var(--text2); margin-top: 2px; }
+.pos { color: var(--green); } .neg { color: var(--red); } .muted { color: var(--text2); }
+.legend { display: flex; gap: 16px; font-size: 12px; color: var(--text2); }
+.legend i { display: inline-block; width: 18px; height: 0; border-top: 1.5px solid var(--blue); vertical-align: middle; margin-right: 6px; }
+.legend i.ev { border-top: 1.5px dashed var(--gray); }
+.chart { width: 100%; min-height: 40px; }
+.empty { color: var(--text2); padding: 32px 0; text-align: center; }
+code { font: 13px ui-monospace, "SF Mono", Menlo, monospace; background: var(--fill); padding: 1px 6px; border-radius: 6px; }
+
+/* tables */
+.tbl-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--text2); text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--hair); white-space: nowrap; }
+td { padding: 7px 8px; border-bottom: 1px solid var(--hair); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+th.num, td.num { text-align: right; }
+tbody tr[data-hand], tbody tr[data-session], tbody tr[data-leak], tbody tr[data-river] { cursor: pointer; }
+tbody tr[data-hand]:hover, tbody tr[data-session]:hover, tbody tr[data-leak]:hover, tbody tr[data-river]:hover { background: var(--hover); }
+.more { margin-top: 12px; text-align: center; }
+.btn { border: 1px solid var(--hair); background: var(--card); border-radius: 8px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+.btn:hover { background: var(--hover); }
+.btn.link { border: 0; background: none; color: var(--blue); padding: 0; }
+
+/* leak + stat cards */
+.flag { display: flex; align-items: center; gap: 8px; }
+.flag svg { color: var(--orange); } .flag.ok svg { color: var(--gray); }
+.stat .v { font-size: 28px; font-weight: 600; }
+.stat .tgt { font-size: 13px; color: var(--text2); }
+.badge { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; }
+.badge svg { width: 14px; height: 14px; }
+.badge.green { color: var(--green); } .badge.amber { color: var(--orange); } .badge.red { color: var(--red); } .badge.none { color: var(--gray); }
+.band { position: relative; height: 6px; border-radius: 3px; background: var(--fill); margin: 12px 0 4px; }
+.band b { position: absolute; top: 0; bottom: 0; background: var(--band); border-radius: 3px; }
+.band i { position: absolute; top: -4px; width: 3px; height: 14px; margin-left: -1.5px; border-radius: 2px; background: var(--text); }
+
+/* hand filters */
+.hfilters { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
+.search { position: relative; }
+.search svg { position: absolute; left: 9px; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; color: var(--text2); }
+.hfilters .search input { width: 220px; padding-left: 30px; }
+.hfilters input, .hfilters select { border: 1px solid var(--hair); background: var(--fill); border-radius: 8px; padding: 5px 10px; font-size: 13px; }
+.hfilters input[type=number] { width: 90px; }
+.hfilters label { font-size: 12px; color: var(--text2); display: flex; align-items: center; gap: 6px; }
+
+/* cards (playing) */
+.pc { display: inline-flex; align-items: baseline; gap: 1px; padding: 0 4px; margin: 0 1px; border-radius: 5px; background: var(--tile);
+  border: 1px solid var(--hair); font-weight: 600; font-size: 13px; line-height: 20px; box-shadow: 0 1px 1px rgba(0,0,0,.05); }
+.pc.s { color: var(--spade); } .pc.h { color: var(--heart); } .pc.d { color: var(--diamond); } .pc.c { color: var(--club); }
+
+/* modal + replay */
+.modal { position: fixed; inset: 0; background: var(--overlay); display: flex; align-items: flex-start; justify-content: center; padding: 48px 24px; z-index: 20; overflow-y: auto; }
+.modal[hidden] { display: none; }
+.sheet { background: var(--card); border: 1px solid var(--hair); border-radius: 14px; width: min(860px, 100%); padding: 24px; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+.sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.sheet-head h2 { font-size: 20px; font-weight: 600; margin: 0; }
+.sheet-head .sub { font-size: 13px; color: var(--text2); margin-top: 4px; }
+.close { border: 0; background: var(--fill); border-radius: 999px; width: 28px; height: 28px; cursor: pointer; display: grid; place-items: center; }
+.replay { font: 13px/1.65 ui-monospace, "SF Mono", Menlo, monospace; white-space: pre-wrap; word-break: break-word; }
+.replay .st { display: block; margin: 10px 0 2px; font: 600 12px -apple-system, BlinkMacSystemFont, sans-serif; text-transform: uppercase; letter-spacing: .06em; color: var(--text2); }
+.replay .me { font-weight: 700; }
+.mini { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 16px; margin: 16px 0; }
+.mini div { font-size: 12px; color: var(--text2); } .mini b { display: block; font-size: 17px; font-weight: 600; color: var(--text); }
+
+/* charts */
+.u-cursor-x, .u-cursor-y { border-color: var(--cross) !important; border-style: solid !important; }
+.tip { position: fixed; z-index: 30; pointer-events: none; background: var(--card); border: 1px solid var(--hair); border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.14); padding: 8px 10px; font-size: 12px; line-height: 1.5; min-width: 120px; }
+.tip[hidden] { display: none; }
+.tip b { font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+<aside class="sidebar" aria-label="Sections">
+  <div class="brand"><svg class="i" viewBox="0 0 24 24"><path d="M12 3c3 3.2 7 6 7 10a4 4 0 0 1-6.3 3.3L13.5 21h-3l.8-4.7A4 4 0 0 1 5 13c0-4 4-6.8 7-10z"/></svg>PokerLab</div>
+  <button class="nav" data-page="overview"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.8"/><rect x="13" y="4" width="7" height="7" rx="1.8"/><rect x="4" y="13" width="7" height="7" rx="1.8"/><rect x="13" y="13" width="7" height="7" rx="1.8"/></svg>Overview</button>
+  <button class="nav" data-page="sessions"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Sessions</button>
+  <button class="nav" data-page="leaks"><svg class="i" viewBox="0 0 24 24"><path d="M12 4 3 19.5h18z"/><path d="M12 10v4.5M12 17.2v.1"/></svg>Leaks</button>
+  <button class="nav" data-page="hands"><svg class="i" viewBox="0 0 24 24"><rect x="7" y="3.5" width="12" height="16" rx="2" transform="rotate(8 13 11.5)"/><rect x="4.5" y="5" width="12" height="16" rx="2"/><path d="M10.5 10.5c1.2 1.3 2.8 2.2 2.8 3.6a1.6 1.6 0 0 1-2.8 1 1.6 1.6 0 0 1-2.8-1c0-1.4 1.6-2.3 2.8-3.6z"/></svg>Hands</button>
+  <div class="side-foot" id="foot"></div>
+</aside>
+
+<main><div class="wrap">
+  <header class="toolbar">
+    <h1 id="title">Overview</h1>
+    <div class="seg" id="seg-game" role="group" aria-label="Game type"></div>
+    <div class="filters" id="filters"></div>
+  </header>
+
+  <section class="page" id="page-overview">
+    <div class="grid" id="kpis"></div>
+    <div class="card" style="margin-bottom:24px">
+      <div class="card-head">
+        <p class="label">Cumulative results</p>
+        <div class="legend"><span><i></i>Net</span><span><i class="ev"></i>All-in EV</span></div>
+        <div class="seg" id="seg-unit" role="group" aria-label="Units"></div>
+      </div>
+      <div class="chart" id="chart-results"></div>
+    </div>
+    <div class="grid c2">
+      <div class="card"><div class="card-head"><p class="label">bb/100 by session</p><span class="muted" id="spark-note"></span></div><div class="chart" id="chart-spark"></div></div>
+      <div class="card"><div class="card-head"><p class="label">All-in hands</p><span class="muted" id="allin-note"></span></div><div class="tbl-wrap" id="allin"></div></div>
+    </div>
+  </section>
+
+  <section class="page" id="page-sessions">
+    <div class="card"><div class="tbl-wrap" id="sessions"></div></div>
+  </section>
+
+  <section class="page" id="page-leaks">
+    <p class="label">Stats against targets</p>
+    <div class="grid" id="statcards"></div>
+    <div class="card" style="margin-bottom:24px"><div class="card-head"><p class="label">Leak flags · sorted by $ impact</p></div><div class="tbl-wrap" id="leaks"></div></div>
+    <div class="grid c2">
+      <div class="card"><p class="label">By position</p><div class="tbl-wrap" id="positions"></div></div>
+      <div class="card"><p class="label">Preflop category</p><div class="tbl-wrap" id="categories"></div></div>
+    </div>
+    <div class="card"><p class="label">River decisions</p><div class="tbl-wrap" id="river"></div></div>
+  </section>
+
+  <section class="page" id="page-hands">
+    <div class="hfilters" id="hfilters">
+      <div class="search"><svg class="i" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+        <input type="search" id="f-cards" placeholder="Cards (AKs, Ah, TT) or hand #" aria-label="Search cards or hand id"></div>
+      <label>Position <select id="f-pos"></select></label>
+      <label>Category <select id="f-cat"></select></label>
+      <label>Flag <select id="f-flag"></select></label>
+      <label>Net $ <input type="number" id="f-min" step="0.5" placeholder="min" aria-label="Minimum net"> – <input type="number" id="f-max" step="0.5" placeholder="max" aria-label="Maximum net"></label>
+      <button class="btn" id="f-reset">Reset</button>
+    </div>
+    <div class="card"><div class="card-head"><p class="label">Hands</p><span class="muted" id="hand-count"></span></div><div class="tbl-wrap" id="hands"></div></div>
+  </section>
+</div></main>
+
+<div class="modal" id="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="sheet-head"><div><h2 id="m-title"></h2><div class="sub" id="m-sub"></div></div>
+    <button class="close" id="m-close" aria-label="Close"><svg class="i" viewBox="0 0 24 24" style="width:14px;height:14px"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div id="m-body"></div>
+</div></div>
+<div class="tip" id="tip" hidden></div>
+
+<script type="application/json" id="pl-data">/*@@DATA@@*/</script>
+<script>/*@@UPLOT_JS@@*/</script>
+<script id="pl-app">
+"use strict";
+/* ---------------------------------------------------------------- pure helpers (no DOM; tested with deno) */
+const PL = (() => {
+  const SEATS = { "9max": 9, "6max": 6, "HU": 2 };
+  const RANKS = "23456789TJQKA";
+
+  function rowsOf(data) {
+    const cols = data.hand_cols;
+    return data.hands.map(a => { const o = {}; cols.forEach((k, i) => { o[k] = a[i]; }); return o; });
+  }
+  function viewKey(st) { return [st.game, st.fmt, st.stake, st.date].join("|"); }
+  function summaryFor(data, st) { const i = data.views[viewKey(st)]; return i == null ? null : data.summaries[i]; }
+  function dateFrom(data, preset) { const d = data.dims.dates.find(x => x.key === preset); return d ? d.date_from : null; }
+
+  /* same rules as stats._where: UTC ts, game_type, max_seats, bb */
+  function filterHands(rows, data, st) {
+    const df = dateFrom(data, st.date);
+    const bb = st.stake === "all" ? null : data.dims.stakes.find(s => s.key === st.stake).bb;
+    return rows.filter(h => (st.game === "all" || h.game === st.game)
+      && (st.fmt === "all" || h.seats === SEATS[st.fmt])
+      && (bb === null || Math.abs(h.bb - bb) < 1e-4)
+      && (!df || h.ts >= df));
+  }
+
+  function curve(rows, unit) {
+    const x = [0], net = [0], ev = [0];
+    let a = 0, b = 0;
+    rows.forEach((h, i) => {
+      const e = h.ev == null ? h.net : h.ev;
+      a += unit === "bb" ? h.net_bb : h.net;
+      b += unit === "bb" ? e / h.bb : e;
+      x.push(i + 1); net.push(Math.round(a * 100) / 100); ev.push(Math.round(b * 100) / 100);
+    });
+    return { x, net, ev };
+  }
+
+  function bySession(rows, sessions) {
+    const g = new Map();
+    rows.forEach(h => { if (!g.has(h.sid)) g.set(h.sid, []); g.get(h.sid).push(h); });
+    return sessions.filter(s => g.has(s.id)).map(s => {
+      const hs = g.get(s.id), nb = hs.reduce((t, h) => t + h.net_bb, 0);
+      return { session: s, hands: hs, n: hs.length, net: hs.reduce((t, h) => t + h.net, 0), bb100: 100 * nb / hs.length };
+    });
+  }
+
+  function allins(rows) {
+    return rows.filter(h => h.ast).map(h => ({ ...h, luck: Math.round((h.net - h.ev) * 100) / 100 }));
+  }
+
+  function parseCard(t) { return /^[2-9TJQKA][shdc]$/.test(t) ? t : null; }
+  function cardsMatch(cards, q) {
+    if (!cards) return false;
+    const cs = cards.split(" ");
+    const r = cs.map(c => c[0]), s = cs.map(c => c[1]);
+    if (/^[2-9tjqka][shdc]$/i.test(q)) { const t = q[0].toUpperCase() + q[1].toLowerCase(); return cs.includes(t); }
+    const m = /^([2-9tjqka])([2-9tjqka])([so])?$/i.exec(q);
+    if (m && cs.length === 2) {
+      const a = m[1].toUpperCase(), b = m[2].toUpperCase();
+      if (!((r[0] === a && r[1] === b) || (r[0] === b && r[1] === a))) return false;
+      if (m[3]) return (m[3].toLowerCase() === "s") === (s[0] === s[1]);
+      return true;
+    }
+    return false;
+  }
+  /* f: {q, pos, cat, flag ('', 'any', 'none', key), min, max} */
+  function handFilter(rows, f) {
+    const qs = (f.q || "").trim().split(/[\s,]+/).filter(Boolean);
+    return rows.filter(h => {
+      if (f.pos && h.pos !== f.pos) return false;
+      if (f.cat && h.cat !== f.cat) return false;
+      if (f.flag === "any" && !h.flags.length) return false;
+      if (f.flag === "none" && h.flags.length) return false;
+      if (f.flag && f.flag !== "any" && f.flag !== "none" && !h.flags.includes(f.flag)) return false;
+      if (f.min !== "" && f.min != null && h.net < Number(f.min)) return false;
+      if (f.max !== "" && f.max != null && h.net > Number(f.max)) return false;
+      for (const q of qs) {
+        if (/^\d{4,}$/.test(q)) { if (!h.id.includes(q)) return false; }
+        else if (!cardsMatch(h.cards, q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function sum(rows, k) { return rows.reduce((t, h) => t + (h[k] || 0), 0); }
+  return { SEATS, RANKS, rowsOf, viewKey, summaryFor, dateFrom, filterHands, curve, bySession, allins, cardsMatch,
+           handFilter, parseCard, sum };
+})();
+
+/* ---------------------------------------------------------------- formatting */
+const MINUS = "−";
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+function sign(v) { return v > 0.004 ? "+" : v < -0.004 ? MINUS : ""; }
+function money(v) { return v == null ? "—" : sign(v) + "$" + Math.abs(v).toFixed(2); }
+function num(v, d = 1) { return v == null ? "—" : sign(v) + Math.abs(v).toFixed(d); }
+function pct(v) { return v == null ? "—" : v.toFixed(1) + "%"; }
+function cls(v) { return v == null ? "" : v > 0.004 ? "pos" : v < -0.004 ? "neg" : ""; }
+function mtd(v, f = money) { return `<td class="num ${cls(v)}">${f(v)}</td>`; }
+function nl(bb) { return (Math.round(bb * 10000) / 100) + "NL"; }
+function fmtSeats(n) { return n === 2 ? "HU" : n + "-max"; }
+function when(ts, withTime = true) {
+  const d = new Date(ts);
+  const o = withTime ? { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" } : { month: "short", day: "numeric", year: "numeric" };
+  return d.toLocaleString(undefined, o);
+}
+function dur(a, b) { const m = Math.round((new Date(b) - new Date(a)) / 60000); return m >= 60 ? `${Math.floor(m / 60)}h ${m % 60}m` : `${m}m`; }
+const SUIT = { s: "♠", h: "♥", d: "♦", c: "♣" };
+function card(t) { return `<span class="pc ${t[1]}">${esc(t[0] === "T" ? "10" : t[0])}<i>${SUIT[t[1]]}</i></span>`; }
+function cards(str) { return str ? str.split(" ").map(t => PL.parseCard(t) ? card(t) : esc(t)).join("") : "—"; }
+const ICON = {
+  warn: '<svg class="i" viewBox="0 0 24 24"><path d="M12 4 3 19.5h18z"/><path d="M12 10v4.5M12 17.2v.1"/></svg>',
+  ok: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m8.5 12.2 2.4 2.4 4.6-4.9"/></svg>',
+  bad: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m9 9 6 6M15 9l-6 6"/></svg>',
+  dash: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12h7"/></svg>',
+};
+const RIVER_LABEL = { bet_fold_win: "Bet, all folded", bet_called: "Bet, called", called: "Called a bet",
+  folded: "Folded to a bet", checked_down: "Checked down" };
+const FMT_LABEL = { "9max": "9-max", "6max": "6-max", HU: "HU" };
+
+/* ---------------------------------------------------------------- app */
+if (typeof document !== "undefined") boot();
+
+function boot() {
+  const DATA = JSON.parse(document.getElementById("pl-data").textContent);
+  const ROWS = PL.rowsOf(DATA);
+  const BY_ID = new Map(ROWS.map(h => [h.id, h]));
+  const SESS = new Map(DATA.sessions.map(s => [s.id, s]));
+  const LEAK_TITLE = {};
+  DATA.summaries.forEach(s => s.leaks.forEach(l => { LEAK_TITLE[l.key] = l.title; }));
+  const theme = new URLSearchParams(location.search).get("theme");
+  if (theme === "dark" || theme === "light") document.documentElement.dataset.theme = theme;
+
+  const st = { page: "overview", game: "all", fmt: "all", stake: "all", date: "all", unit: "$",
+               hf: { q: "", pos: "", cat: "", flag: "", min: "", max: "" }, limit: 200 };
+  let charts = [];
+  const $ = id => document.getElementById(id);
+
+  /* ----- controls */
+  function seg(el, items, get, set) {
+    el.innerHTML = '<span class="thumb"></span>' + items.map(([k, l]) => `<button data-k="${esc(k)}">${esc(l)}</button>`).join("");
+    const sync = () => {
+      let on = null;
+      el.querySelectorAll("button").forEach(b => { const a = b.dataset.k === get(); b.setAttribute("aria-pressed", a); if (a) on = b; });
+      const th = el.querySelector(".thumb");
+      if (on && on.offsetWidth) { th.style.left = on.offsetLeft + "px"; th.style.width = on.offsetWidth + "px"; }
+    };
+    el.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { set(b.dataset.k); sync(); } });
+    sync();
+    return sync;
+  }
+  const segSync = [];
+  segSync.push(seg($("seg-game"), [["all", "All"], ["cash", "Cash"], ["mtt", "Tournaments"]], () => st.game, k => { st.game = k; render(); }));
+  segSync.push(seg($("seg-unit"), [["$", "$"], ["bb", "bb"]], () => st.unit, k => { st.unit = k; render(); }));
+
+  function chipGroup(label, key, items) {
+    return `<div class="chips" role="group" aria-label="${esc(label)}"><span>${esc(label)}</span>` +
+      items.map(([k, l]) => `<button class="chip" data-f="${key}" data-k="${esc(k)}">${esc(l)}</button>`).join("") + "</div>";
+  }
+  $("filters").innerHTML =
+    chipGroup("Format", "fmt", [["all", "All"], ...DATA.dims.fmts.map(f => [f, FMT_LABEL[f] || f])]) +
+    chipGroup("Stake", "stake", [["all", "All"], ...DATA.dims.stakes.map(s => [s.key, s.label])]) +
+    chipGroup("Date", "date", DATA.dims.dates.map(d => [d.key, d.key === "all" ? "All time" : d.label]));
+  $("filters").addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    st[b.dataset.f] = b.dataset.k; render();
+  });
+
+  document.querySelectorAll(".nav").forEach(b => b.addEventListener("click", () => { st.page = b.dataset.page; render(); }));
+
+  /* hand filters */
+  const opts = (arr, any) => `<option value="">${any}</option>` + arr.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
+  const positions = [...new Set(ROWS.map(h => h.pos).filter(Boolean))];
+  const ORDER = ["UTG", "UTG1", "MP", "LJ", "HJ", "CO", "BTN", "SB", "BB", "SB/BTN"];
+  positions.sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99));
+  $("f-pos").innerHTML = opts(positions.map(p => [p, p]), "Any");
+  $("f-cat").innerHTML = opts([...new Set(ROWS.map(h => h.cat).filter(Boolean))].sort().map(c => [c, c]), "Any");
+  $("f-flag").innerHTML = opts([["any", "Any flag"], ["none", "Not flagged"], ...Object.entries(LEAK_TITLE)], "All hands");
+  const hfIds = { q: "f-cards", pos: "f-pos", cat: "f-cat", flag: "f-flag", min: "f-min", max: "f-max" };
+  Object.entries(hfIds).forEach(([k, id]) => $(id).addEventListener("input", () => { st.hf[k] = $(id).value; st.limit = 200; render(); }));
+  $("f-reset").addEventListener("click", () => { Object.keys(hfIds).forEach(k => { st.hf[k] = ""; }); render(); });
+  function syncHandInputs() { Object.entries(hfIds).forEach(([k, id]) => { if ($(id).value !== st.hf[k]) $(id).value = st.hf[k]; }); }
+
+  /* ----- charts */
+  function cssVar(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
+  const tip = $("tip");
+  function lineChart(el, x, series, o) {
+    const th = { grid: cssVar("--grid"), axis: cssVar("--text2"), zero: cssVar("--zero"), blue: cssVar("--blue"), gray: cssVar("--gray") };
+    const font = '11px -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif';
+    const width = Math.max(200, el.clientWidth);
+    const axes = o.axes === false ? [{ show: false }, { show: false }] : [
+      { stroke: th.axis, font, grid: { show: false }, ticks: { show: false }, size: 28 },
+      { stroke: th.axis, font, grid: { stroke: th.grid, width: 1 }, ticks: { show: false }, size: 64,
+        values: (u, vs) => vs.map(v => o.yfmt(v)) },
+    ];
+    const opts = {
+      width, height: o.height, legend: { show: false }, padding: [10, 8, 0, 4],
+      scales: { x: { time: false } },
+      cursor: { points: { show: false }, drag: { x: false, y: false, setScale: false } },
+      axes,
+      series: [{}, ...series.map((s, i) => ({ stroke: i === 0 ? th.blue : th.gray, width: 1.5, dash: i === 0 ? undefined : [5, 4], points: { show: false } }))],
+      hooks: {
+        drawAxes: [u => {
+          const y = Math.round(u.valToPos(0, "y", true));
+          if (y < u.bbox.top || y > u.bbox.top + u.bbox.height) return;
+          const c = u.ctx; c.save(); c.strokeStyle = th.zero; c.lineWidth = Math.max(1, devicePixelRatio);
+          c.beginPath(); c.moveTo(u.bbox.left, y); c.lineTo(u.bbox.left + u.bbox.width, y); c.stroke(); c.restore();
+        }],
+        setCursor: [u => {
+          const i = u.cursor.idx;
+          if (i == null || u.cursor.left < 0) { tip.hidden = true; return; }
+          tip.innerHTML = o.tip(i); tip.hidden = false;
+          const r = u.over.getBoundingClientRect();
+          let left = r.left + u.cursor.left + 14, top = r.top + u.cursor.top + 14;
+          if (left + tip.offsetWidth > innerWidth - 8) left = r.left + u.cursor.left - tip.offsetWidth - 14;
+          if (top + tip.offsetHeight > innerHeight - 8) top = r.top + u.cursor.top - tip.offsetHeight - 14;
+          tip.style.left = left + "px"; tip.style.top = top + "px";
+        }],
+      },
+    };
+    el.innerHTML = "";
+    const u = new uPlot(opts, [x, ...series], el);
+    u.over.addEventListener("mouseleave", () => { tip.hidden = true; });
+    charts.push({ u, el });
+    return u;
+  }
+  function clearCharts() { charts.forEach(c => c.u.destroy()); charts = []; tip.hidden = true; }
+  new ResizeObserver(() => charts.forEach(c => { if (c.el.clientWidth) c.u.setSize({ width: c.el.clientWidth, height: c.u.height }); }))
+    .observe(document.querySelector("main"));
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => render());
+
+  /* ----- empty state */
+  function emptyMsg() {
+    if (!ROWS.length) return 'No hands yet — run <code>pokerlab import</code>, then <code>pokerlab build</code>.';
+    if (st.game === "mtt" && !ROWS.some(h => h.game === "mtt")) return 'No tournaments yet — run <code>pokerlab import</code> after your first MTT.';
+    return "No hands match these filters.";
+  }
+  function setEmpty(ids, html) { ids.forEach(id => { $(id).innerHTML = `<div class="empty">${html}</div>`; }); }
+
+  /* ----- tables */
+  function table(head, rows) {
+    return `<table><thead><tr>${head.map(h => `<th class="${h[1] ? "num" : ""}">${h[0]}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`;
+  }
+  function handRows(hs, limit) {
+    const rows = hs.slice(0, limit).map(h => `<tr data-hand="${esc(h.id)}"><td>${esc(when(h.ts))}</td><td>${esc(fmtSeats(h.seats))} ${esc(nl(h.bb))}</td><td>${esc(h.pos || "—")}</td><td>${cards(h.cards)}</td><td>${esc(h.cat || "")}</td>${mtd(h.net)}${mtd(h.net_bb, v => num(v, 1))}<td>${h.flags.length ? `<span class="flag">${ICON.warn}${h.flags.length}</span>` : ""}</td></tr>`);
+    return table([["Date"], ["Game"], ["Pos"], ["Cards"], ["Category"], ["Net", 1], ["bb", 1], ["Flags"]], rows);
+  }
+
+  /* ----- pages */
+  function renderOverview(hs, sm) {
+    if (!sm) { setEmpty(["kpis", "chart-results", "chart-spark", "allin"], emptyMsg()); $("spark-note").textContent = ""; $("allin-note").textContent = ""; return; }
+    const k = sm.kpis, p = sm.preflop;
+    const tiles = [
+      ["Net won", `<span class="${cls(k.net)}">${money(k.net)}</span>`, `${num(k.net_bb, 1)} bb`],
+      ["bb/100", `<span class="${cls(k.bb100)}">${num(k.bb100, 2)}</span>`, `All-in EV ${num(k.allin_adj_bb100, 2)}`],
+      ["Hands", k.hands.toLocaleString(), `${k.sessions} session${k.sessions === 1 ? "" : "s"}`],
+      ["All-in EV net", `<span class="${cls(k.allin_adj_net)}">${money(k.allin_adj_net)}</span>`, `Luck ${money(k.net - k.allin_adj_net)}`],
+      ["VPIP / PFR", `${p.vpip == null ? "—" : p.vpip.toFixed(1)} / ${p.pfr == null ? "—" : p.pfr.toFixed(1)}`, `3-bet ${pct(p.three_bet)}`],
+      ["W$SD", pct(sm.postflop.wsd), `WTSD ${pct(sm.postflop.wtsd)}`],
+      ["C-bet", pct(sm.postflop.cbet), `${sm.postflop.cbet_n} of ${sm.postflop.cbet_opp}`],
+      ["Busts", String(k.busts), `${hs.filter(h => h.ast).length} all-in hands`],
+    ];
+    $("kpis").innerHTML = tiles.map(([l, v, s]) => `<div class="card kpi"><p class="label">${l}</p><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+
+    const unit = st.unit, c = PL.curve(hs, unit);
+    const f = unit === "bb" ? v => num(v, 1) + " bb" : money;
+    lineChart($("chart-results"), c.x, [c.net, c.ev], {
+      height: 280, yfmt: unit === "bb" ? v => num(v, 0) : v => sign(v) + "$" + Math.abs(v).toFixed(Math.abs(v) < 10 ? 2 : 0),
+      tip: i => {
+        const h = hs[i - 1];
+        return `<b>Hand ${i}</b>${h ? " · " + esc(when(h.ts)) : ""}<br>Net <b class="${cls(c.net[i])}">${f(c.net[i])}</b><br>All-in EV <b>${f(c.ev[i])}</b>`;
+      },
+    });
+
+    const bs = PL.bySession(hs, DATA.sessions);
+    $("spark-note").textContent = `${bs.length} session${bs.length === 1 ? "" : "s"}`;
+    if (bs.length < 2) setEmpty(["chart-spark"], "Needs two or more sessions.");
+    else lineChart($("chart-spark"), bs.map((_, i) => i + 1), [bs.map(b => Math.round(b.bb100 * 10) / 10)], {
+      height: 96, axes: false, yfmt: v => v,
+      tip: i => { const b = bs[i]; return `<b>${esc(b.session.table)}</b> · ${esc(when(b.session.start, false))}<br>${b.n} hands · <b class="${cls(b.bb100)}">${num(b.bb100, 1)}</b> bb/100`; },
+    });
+
+    const ai = PL.allins(hs);
+    $("allin-note").textContent = ai.length ? `luck ${money(PL.sum(ai, "luck"))}` : "";
+    $("allin").innerHTML = ai.length ? table([["Hero"], ["Villain"], ["St"], ["Equity", 1], ["Net", 1], ["EV", 1]],
+      ai.map(h => `<tr data-hand="${esc(h.id)}"><td>${cards(h.cards)}</td><td>${cards(h.vil)}</td><td>${esc(h.ast)}</td><td class="num">${h.eq == null ? "—" : (h.eq * 100).toFixed(0) + "%"}</td>${mtd(h.net)}${mtd(h.ev)}</tr>`))
+      : '<div class="empty">No all-in hands with cards shown.</div>';
+  }
+
+  function renderSessions(hs) {
+    const bs = PL.bySession(hs, DATA.sessions).reverse();
+    if (!bs.length) return setEmpty(["sessions"], emptyMsg());
+    $("sessions").innerHTML = table([["Date"], ["Table"], ["Format"], ["Stake"], ["Hands", 1], ["Duration", 1], ["Net", 1], ["Rebuys", 1], ["Busted"]],
+      bs.map(({ session: s, n }) => `<tr data-session="${s.id}"><td>${esc(when(s.start))}</td><td>${esc(s.table)}</td><td>${esc(fmtSeats(s.seats))}</td><td>${esc(nl(s.bb))}</td>` +
+        `<td class="num">${n === s.hands ? s.hands : `${n} <span class="muted">/ ${s.hands}</span>`}</td><td class="num">${dur(s.start, s.end)}</td>${mtd(s.net)}<td class="num">${s.rebuys}</td>` +
+        `<td>${s.busted ? `<span class="flag">${ICON.warn}Busted</span>` : '<span class="muted">—</span>'}</td></tr>`));
+  }
+
+  function renderLeaks(hs, sm) {
+    if (!sm) return setEmpty(["statcards", "leaks", "positions", "categories", "river"], emptyMsg());
+    const seats = st.fmt === "6max" ? "6max" : "9max", T = DATA.targets;
+    const BADGE = { green: [ICON.ok, "On target"], amber: [ICON.warn, "Near target"], red: [ICON.bad, "Off target"] };
+    const cardsDef = [
+      ["VPIP", sm.preflop.vpip, T["vpip_" + seats], sm.targets.vpip],
+      ["PFR", sm.preflop.pfr, T["pfr_" + seats], sm.targets.pfr],
+      ["3-bet", sm.preflop.three_bet, T.threebet, sm.targets.threebet, `${sm.preflop.three_bet_n} of ${sm.preflop.three_bet_opp}`],
+      ["C-bet", sm.postflop.cbet, T.cbet, sm.targets.cbet, `${sm.postflop.cbet_n} of ${sm.postflop.cbet_opp}`],
+      ["W$SD", sm.postflop.wsd, T.wsd, sm.targets.wsd, `${sm.postflop.won_sd} of ${sm.postflop.showdowns}`],
+      ["WTSD", sm.postflop.wtsd, null, null, `${sm.postflop.showdowns} of ${sm.postflop.saw_flop} flops`],
+      ["Limp", sm.preflop.limp, null, null],
+      ["Fold to 3-bet", sm.preflop.fold_to_3bet, null, null, `${sm.preflop.fold_to_3bet_opp} spots`],
+    ];
+    $("statcards").innerHTML = cardsDef.map(([l, v, rng, status, sub]) => {
+      const b = BADGE[status] || [ICON.dash, "No target"];
+      const band = rng ? `<div class="band"><b style="left:${rng[0]}%;width:${rng[1] - rng[0]}%"></b>${v == null ? "" : `<i style="left:${Math.min(100, v)}%"></i>`}</div>` : '<div class="band"></div>';
+      return `<div class="card stat"><p class="label">${esc(l)}</p><div class="v">${pct(v)}</div>${band}` +
+        `<div class="tgt"><span class="badge ${status || "none"}">${b[0]}${b[1]}</span>${rng ? ` · target ${rng[0]}–${rng[1]}%` : ""}${sub ? ` · ${esc(sub)}` : ""}</div></div>`;
+    }).join("");
+
+    const ls = [...sm.leaks].sort((a, b) => a.impact - b.impact || b.count - a.count);
+    $("leaks").innerHTML = table([["#"], ["Leak"], ["Hands", 1], ["$ impact", 1], [""]],
+      ls.map(l => `<tr data-leak="${esc(l.key)}"><td class="muted">${l.n}</td><td><span class="flag ${l.count ? "" : "ok"}">${l.count ? ICON.warn : ICON.ok}${esc(l.title)}</span></td>` +
+        `<td class="num">${l.count}</td>${mtd(l.impact)}<td class="num"><button class="btn link" data-show-leak="${esc(l.key)}">Show hands</button></td></tr>`));
+
+    $("positions").innerHTML = table([["Pos"], ["Hands", 1], ["Net", 1], ["bb/100", 1], ["VPIP", 1], ["PFR", 1]],
+      sm.by_position.map(r => `<tr><td>${esc(r.position)}</td><td class="num">${r.hands}</td>${mtd(r.net)}${mtd(r.hands ? 100 * r.net_bb / r.hands : null, v => num(v, 1))}<td class="num">${pct(r.vpip)}</td><td class="num">${pct(r.pfr)}</td></tr>`));
+    $("categories").innerHTML = table([["Category"], ["Hands", 1], ["Net", 1], ["Net bb", 1]],
+      sm.by_category.map(r => `<tr><td>${esc(r.category)}</td><td class="num">${r.count}</td>${mtd(r.net)}${mtd(r.net_bb, v => num(v, 1))}</tr>`));
+    $("river").innerHTML = sm.river.length ? table([["Decision"], ["Hands", 1], ["Won", 1], ["Net", 1]],
+      sm.river.map(r => `<tr data-river="${esc(r.decision)}"><td>${esc(RIVER_LABEL[r.decision] || r.decision)}</td><td class="num">${r.count}</td><td class="num">${pct(r.win)}</td>${mtd(r.net)}</tr>`))
+      : '<div class="empty">No river decisions in this filter.</div>';
+  }
+
+  function renderHands(hs) {
+    syncHandInputs();
+    if (!hs.length) { $("hand-count").textContent = ""; return setEmpty(["hands"], emptyMsg()); }
+    const list = PL.handFilter(hs, st.hf).slice().reverse();
+    $("hand-count").textContent = `${list.length.toLocaleString()} of ${hs.length.toLocaleString()} · net ${money(PL.sum(list, "net"))}`;
+    $("hands").innerHTML = list.length ? handRows(list, st.limit) + (list.length > st.limit ? `<div class="more"><button class="btn" id="more">Show ${Math.min(200, list.length - st.limit)} more</button></div>` : "")
+      : '<div class="empty">No hands match — try fewer hand filters.</div>';
+    const more = $("more"); if (more) more.addEventListener("click", () => { st.limit += 200; render(); });
+  }
+
+  const TITLES = { overview: "Overview", sessions: "Sessions", leaks: "Leaks", hands: "Hands" };
+  function render() {
+    clearCharts();
+    document.querySelectorAll(".nav").forEach(b => b.toggleAttribute("aria-current", false));
+    document.querySelector(`.nav[data-page="${st.page}"]`).setAttribute("aria-current", "page");
+    document.querySelectorAll(".page").forEach(p => p.classList.toggle("on", p.id === "page-" + st.page));
+    document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", st[b.dataset.f] === b.dataset.k));
+    $("title").textContent = TITLES[st.page];
+    segSync.forEach(f => f());
+    const hs = PL.filterHands(ROWS, DATA, st), sm = PL.summaryFor(DATA, st);
+    ({ overview: () => renderOverview(hs, sm), sessions: () => renderSessions(hs), leaks: () => renderLeaks(hs, sm), hands: () => renderHands(hs) })[st.page]();
+  }
+
+  /* ----- modal: replay, session detail, hand lists */
+  let lastFocus = null;
+  function openModal(title, sub, body) {
+    lastFocus = document.activeElement;
+    $("m-title").textContent = title; $("m-sub").innerHTML = sub; $("m-body").innerHTML = body;
+    $("modal").hidden = false; $("m-close").focus();
+  }
+  function closeModal() {
+    charts = charts.filter(c => { if ($("m-body").contains(c.el)) { c.u.destroy(); return false; } return true; });
+    $("modal").hidden = true; tip.hidden = true; if (lastFocus) lastFocus.focus();
+  }
+  $("m-close").addEventListener("click", closeModal);
+  $("modal").addEventListener("click", e => { if (e.target === $("modal")) closeModal(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("modal").hidden) closeModal(); });
+
+  function replayHtml(text) {
+    return text.split("\n").map(line => {
+      let l = esc(line).replace(/\[([2-9TJQKA][shdc](?: [2-9TJQKA][shdc])*)\]/g, (_, cs) => cs.split(" ").map(card).join(""));
+      if (/^\*\*\* .* \*\*\*/.test(line)) return `<span class="st">${l.replace(/\*\*\*/g, "").trim()}</span>`;
+      if (line.startsWith(DATA.hero) || line.includes(" " + DATA.hero + " ") || line.includes("to " + DATA.hero)) l = `<span class="me">${l}</span>`;
+      return l;
+    }).join("\n");
+  }
+  function showHand(id) {
+    const h = BY_ID.get(id); if (!h) return;
+    const s = SESS.get(h.sid);
+    const flags = h.flags.map(k => `<span class="flag">${ICON.warn}${esc(LEAK_TITLE[k] || k)}</span>`).join("");
+    const text = DATA.texts[id];
+    const body = (flags ? `<div style="display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:12px;font-size:13px">${flags}</div>` : "") +
+      (text ? `<div class="replay">${replayHtml(text)}</div>`
+            : '<div class="empty">Hand text was left out to keep the dashboard under 2 MB (only flagged hands keep it). See the hand in your ACR history by its number.</div>');
+    openModal(`Hand #${id}`, `${esc(s ? s.table : "")} · ${esc(fmtSeats(h.seats))} ${esc(nl(h.bb))} · ${esc(h.pos || "")} · ${cards(h.cards)} · <span class="${cls(h.net)}">${money(h.net)}</span> · ${esc(when(h.ts))}`, body);
+  }
+  function showHandList(title, sub, hs) {
+    openModal(title, sub, hs.length ? `<div class="tbl-wrap">${handRows(hs, 500)}</div>` : '<div class="empty">No hands in the current filter.</div>');
+  }
+  function showSession(id) {
+    const s = SESS.get(id); const hs = ROWS.filter(h => h.sid === id); const x = s.stats;
+    const flagged = hs.filter(h => h.flags.length);
+    const mini = [["Hands", s.hands], ["Net", `<span class="${cls(s.net)}">${money(s.net)}</span>`], ["bb/100", num(x.bb100, 1)], ["All-in EV net", money(x.allin_adj_net)],
+      ["VPIP / PFR", `${pct(x.vpip)} / ${pct(x.pfr)}`], ["3-bet", pct(x.three_bet)], ["C-bet", pct(x.cbet)], ["WTSD / W$SD", `${pct(x.wtsd)} / ${pct(x.wsd)}`]];
+    openModal(s.table, `${esc(when(s.start))} · ${esc(fmtSeats(s.seats))} ${esc(nl(s.bb))} · ${dur(s.start, s.end)} · ${s.rebuys} rebuy${s.rebuys === 1 ? "" : "s"}${s.busted ? " · busted" : ""}`,
+      `<div class="chart" id="m-chart"></div><div class="mini">${mini.map(([l, v]) => `<div>${l}<b>${v}</b></div>`).join("")}</div>` +
+      `<p class="label">Flagged hands · ${flagged.length}</p>` + (flagged.length ? `<div class="tbl-wrap">${handRows(flagged, 500)}</div>` : '<div class="empty">No flagged hands in this session.</div>'));
+    const c = PL.curve(hs, "$");
+    lineChart($("m-chart"), c.x, [c.net, c.ev], { height: 160, yfmt: v => sign(v) + "$" + Math.abs(v).toFixed(2),
+      tip: i => `<b>Hand ${i}</b><br>Net <b class="${cls(c.net[i])}">${money(c.net[i])}</b><br>All-in EV <b>${money(c.ev[i])}</b>` });
+  }
+
+  document.addEventListener("click", e => {
+    const show = e.target.closest("[data-show-leak]");
+    if (show) { e.stopPropagation(); st.hf = { q: "", pos: "", cat: "", flag: show.dataset.showLeak, min: "", max: "" }; st.page = "hands"; st.limit = 200; return render(); }
+    const t = e.target.closest("[data-hand],[data-session],[data-leak],[data-river]"); if (!t) return;
+    if (t.dataset.hand) { if (!$("modal").hidden) closeModal(); return showHand(t.dataset.hand); }
+    if (t.dataset.session) return showSession(Number(t.dataset.session));
+    const hs = PL.filterHands(ROWS, DATA, st);
+    if (t.dataset.leak) { const k = t.dataset.leak; return showHandList(LEAK_TITLE[k] || k, "Hands in the current filter", hs.filter(h => h.flags.includes(k))); }
+    if (t.dataset.river) { const k = t.dataset.river; return showHandList(`River: ${RIVER_LABEL[k] || k}`, "Hands in the current filter", hs.filter(h => h.rd === k)); }
+  });
+
+  const first = DATA.hands.length ? DATA.hands[0][2] : null;
+  $("foot").innerHTML = `${esc(DATA.hero)}<br>${ROWS.length.toLocaleString()} hands${first ? `<br>${esc(when(first, false))} – ${esc(when(DATA.hands[DATA.hands.length - 1][2], false))}` : ""}<br>Built ${esc(when(DATA.generated))}`;
+  render();
+}
+</script>
+</body>
+</html>

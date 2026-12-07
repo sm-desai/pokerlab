@@ -1,0 +1,203 @@
+{
+  "hero": "Hero",
+  "total_hands": 542,
+  "total_net_usd": 4.6,
+  "note": "Verified against stack continuity in every file. One mid-session rebuy of $5.00 in the Dunwoody file after hand 2800000282.",
+  "sessions": [
+    {
+      "file": "HH20261112 CASHID-G10000001T1 TN-Benham GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 46,
+      "net_usd": 4.06
+    },
+    {
+      "file": "HH20261113 CASHID-G10000002T1 TN-Nahunta GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 56,
+      "net_usd": 1.8
+    },
+    {
+      "file": "HH20261114 CASHID-G10000003T1 TN-Hoisington GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 18,
+      "net_usd": -0.16
+    },
+    {
+      "file": "HH20261114 CASHID-G10000004T1 TN-Anchor GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 19,
+      "net_usd": -10.0
+    },
+    {
+      "file": "HH20261117 CASHID-G10000005T1 TN-Kellogg GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 28,
+      "net_usd": 1.5
+    },
+    {
+      "file": "HH20261122 CASHID-G10000006T1 TN-Wheat Ridge GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 35,
+      "net_usd": -0.27
+    },
+    {
+      "file": "HH20261123 CASHID-G10000007T1 TN-Lincolnton GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 8,
+      "net_usd": 6.91
+    },
+    {
+      "file": "HH20261124 CASHID-G10000008T1 TN-Crouch GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 10,
+      "net_usd": 7.43
+    },
+    {
+      "file": "HH20261126 CASHID-G10000009T1 TN-Papineau GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 20,
+      "net_usd": 4.51
+    },
+    {
+      "file": "HH20261130 CASHID-G10000010T1 TN-Fox Chase GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 34,
+      "net_usd": 3.02
+    },
+    {
+      "file": "HH20261130 CASHID-G10000011T1 TN-Dunwoody GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-2 MAX-5.txt",
+      "hands": 109,
+      "net_usd": -4.2
+    },
+    {
+      "file": "HH20261202 CASHID-G10000012T1 TN-Pineville GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 12,
+      "net_usd": 4.48
+    },
+    {
+      "file": "HH20261202 CASHID-G10000013T1 TN-Hillsborough GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 9,
+      "net_usd": -1.48
+    },
+    {
+      "file": "HH20261202 CASHID-G10000014T1 TN-Yorkville GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 25,
+      "net_usd": 7.0
+    },
+    {
+      "file": "HH20261203 CASHID-G10000015T1 TN-Danforth GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 68,
+      "net_usd": -10.0
+    },
+    {
+      "file": "HH20261204 CASHID-G10000016T1 TN-DeSoto GAMETYPE-Hold'em LIMIT-no CUR-REAL OND-F BUYIN-0 MIN-5 MAX-10.txt",
+      "hands": 45,
+      "net_usd": -10.0
+    }
+  ],
+  "spot_checks": [
+    {
+      "hand_id": "2800000045",
+      "hero_cards": "6d 6c",
+      "net_usd": 7.11
+    },
+    {
+      "hand_id": "2800000139",
+      "hero_cards": "Kh 2s",
+      "net_usd": -9.44
+    },
+    {
+      "hand_id": "2800000281",
+      "hero_cards": "Th Qc",
+      "net_usd": -5.91
+    },
+    {
+      "hand_id": "2800000510",
+      "hero_cards": "Ac Qd",
+      "net_usd": -2.65
+    },
+    {
+      "hand_id": "2800000534",
+      "hero_cards": "Ks Ac",
+      "net_usd": -0.23
+    },
+    {
+      "hand_id": "2800000542",
+      "hero_cards": "3d Ac",
+      "net_usd": -5.43
+    }
+  ],
+  "allin_showdowns": [
+    {
+      "hand_id": "2800000045",
+      "hero": "6d 6c",
+      "villain": "Ah Ac",
+      "street": "pre",
+      "net_usd": 7.11,
+      "hero_equity_approx": 0.19
+    },
+    {
+      "hand_id": "2800000208",
+      "hero": "Qh Ah",
+      "villain": "Ks Kc",
+      "street": "pre",
+      "net_usd": 8.09,
+      "hero_equity_approx": 0.32
+    },
+    {
+      "hand_id": "2800000218",
+      "hero": "As Kd",
+      "villain": "Qc Qd",
+      "street": "pre",
+      "net_usd": 8.3,
+      "hero_equity_approx": 0.44
+    },
+    {
+      "hand_id": "2800000252",
+      "hero": "Ac Qh",
+      "villain": "8d Td",
+      "street": "pre",
+      "net_usd": -0.47,
+      "hero_equity_approx": 0.6
+    },
+    {
+      "hand_id": "2800000282",
+      "hero": "Ah 9h",
+      "villain": "Ac Ad",
+      "street": "pre",
+      "net_usd": -1.75,
+      "hero_equity_approx": 0.12
+    },
+    {
+      "hand_id": "2800000303",
+      "hero": "Tc 3c",
+      "villain": "4s 9s",
+      "street": "turn",
+      "net_usd": -0.07,
+      "hero_equity_approx": 0.69
+    },
+    {
+      "hand_id": "2800000427",
+      "hero": "8s 8c",
+      "villain": "Ks Qs",
+      "street": "turn",
+      "net_usd": 8.39,
+      "hero_equity_approx": 0.6
+    },
+    {
+      "hand_id": "2800000484",
+      "hero": "Ac Qh",
+      "villain": "4c Ah",
+      "street": "pre",
+      "net_usd": 1.54,
+      "hero_equity_approx": 0.72
+    },
+    {
+      "hand_id": "2800000497",
+      "hero": "Qc Jd",
+      "villain": "As 9h",
+      "street": "pre",
+      "net_usd": -2.93,
+      "hero_equity_approx": 0.43
+    },
+    {
+      "hand_id": "2800000534",
+      "hero": "Ks Ac",
+      "villain": "Ah Kc",
+      "street": "pre",
+      "net_usd": -0.23,
+      "hero_equity_approx": 0.5
+    }
+  ],
+  "allin_adjusted_total_usd_approx": -30.83
+}
